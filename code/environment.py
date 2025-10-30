@@ -161,6 +161,8 @@ class Environment:
                 'strategy': agent.strategy,
                 'received_punishments': agent.received_punishments,
                 'received_rewards': agent.received_rewards,
+                'reflection_reasoning': agent.reflection_reasoning,
+                'main_attribution': agent.main_attribution,
                 # Keep the breakdown of assigned punishments and rewards
                 'assigned_punishments': agent.assigned_punishments,
                 'assigned_rewards': agent.assigned_rewards,
@@ -237,7 +239,7 @@ class Environment:
             model_component = f"_{model_name.replace('/', '_')}" if model_name else "" # Replace '/' for filename safety
             agents_component = f"_{num_agents}agents"
             rounds_component = f"_{num_rounds}rounds"
-            full_filename = f"{base_filename}{model_component}{agents_component}{rounds_component}.json"
+            full_filename = f"REFLECTION{base_filename}{model_component}{agents_component}{rounds_component}.json"
 
             # If a filename is provided via command line, prioritize it, otherwise use the constructed name
             final_filename = filename if filename else full_filename

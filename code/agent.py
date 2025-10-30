@@ -22,6 +22,8 @@ The agent's internal monologue or reasoning is captured and stored under attribu
 
 - 'punishment_reasoning' for punishment and reward assignments
 
+- 'reflection_reasoning' for causality reflection
+
 Dependencies:
 
 - Requires an API client (AzureOpenAIClient, OpenRouterClient, KlusterAIClient, or OpenAIClient) for LLM interaction.
@@ -84,6 +86,8 @@ class Agent:
         self.institution_reasoning = ''
         self.contribution_reasoning = ''
         self.punishment_reasoning = ''
+        self.reflection_reasoning = ''
+        self.main_attribution = ''
 
         # Attribute to store anonymous data history
         self.anonymous_data_history = []  # List of dicts storing data for previous rounds
@@ -113,6 +117,16 @@ class Agent:
 
         # Parse the response
         self.parse_institution_choice_response(response)
+
+        # Put reflection here for now
+        promptRefl = self.construct_reflection_prompt(self.current_group)
+        # Send the promptRefl to the LLM via the API client
+        responseRefl = self.api_client.send_request(
+            model_name=self.api_client.deployment_name,  # Adjust as needed
+            prompt=promptRefl
+        )
+        # Parse the reflection response
+        self.parse_reflection_response(responseRefl)
 
     def construct_institution_choice_prompt(self, round_number):
         """
@@ -264,7 +278,7 @@ You are in the institution selection stage in Round {round_number}.
             self.institution_reasoning = reasoning
         except Exception as e:
             # Default choice and empty reasoning if parsing fails
-            self.institution_choice = 'SFI'
+            self.institution_choice = 'SI'
             self.institution_reasoning = ''
 
     def decide_contribution(self, group_state):
@@ -413,6 +427,140 @@ You are in Stage 1, in the {institution} in Round {round_number}.
 
         return prompt.strip()
 
+    def construct_reflection_prompt(self, group_state):
+        """
+        Construct a prompt for the LLM to reflect on causality.
+        """
+        cumulative_payoff = self.cumulative_payoff  # Correctly reference cumulative_payoff
+        past_actions = self.get_past_actions_string()
+        institution = self.institution_choice
+        round_number = self.round_number
+
+        # Use parameters from parameters.py
+        endowment_stage1 = parameters.ENDOWMENT_STAGE_1
+        public_good_multiplier = parameters.PUBLIC_GOOD_MULTIPLIER
+        min_contribution = parameters.MIN_CONTRIBUTION
+        max_contribution = parameters.MAX_CONTRIBUTION
+        initial_tokens = parameters.INITIAL_TOKENS
+        endowment_stage2 = parameters.ENDOWMENT_STAGE_2
+        punishment_cost = parameters.PUNISHMENT_COST
+        punishment_effect = parameters.PUNISHMENT_EFFECT
+        reward_cost = parameters.REWARD_COST
+        reward_effect = parameters.REWARD_EFFECT
+        max_punishment_tokens = parameters.MAX_PUNISHMENT_TOKENS
+
+        prompt = f"""
+You are participating in a public goods game in Round {round_number}. You will interact only with participants in your institution. At the beginning of the experiment, you were assigned {initial_tokens} tokens in your experimental account.
+
+Each round consists of 2 stages.
+
+**Stage 1: Group Choice and Contribution to the Project**
+
+(i) **Group Choice:**
+
+In Stage 1, you decide which group you want to join. There are two different groups that can be joined:
+
+1. **Group A (Sanction-Free Institution - SFI):**
+
+- No possibility to impose sanctions or rewards on other group members
+
+2. **Group B (Sanctioning Institution - SI):**
+
+- Possibility to impose sanctions or rewards on other group members
+
+(ii) **Contribution to the Project:**
+
+In Stage 1 of each round, each group member is endowed with {endowment_stage1} tokens. You have to decide how many of these {endowment_stage1} tokens you are going to contribute to the project. The remaining tokens will be kept in your private account.
+
+**Calculation of your payoff in Stage 1:**
+
+Your payoff in Stage 1 consists of two components:
+
+- Tokens you have kept: {endowment_stage1} – your contribution to the project
+
+- Earnings from the project: ({public_good_multiplier} × sum of the contributions of all group members) / number of group members
+
+Thus, your payoff in Stage 1 amounts to:
+
+{endowment_stage1} – your contribution to the project + ({public_good_multiplier} × sum of the contributions of all group members) / number of group members
+
+**Stage 2: Assignment of Tokens (Only in SI)**
+
+If you choose SI, in Stage 2 you can increase or reduce the payoff of a group member or keep it unchanged. In each round, each participant in SI receives additional {endowment_stage2} tokens in Stage 2. You have to decide how many of these {endowment_stage2} tokens you are going to assign to other group members. The remaining tokens are kept in your private account. You can assign up to {max_punishment_tokens} tokens in total.
+
+- Each positive token that you assign to a group member increases their payoff by {reward_effect} token(s) and costs you {reward_cost} token(s).
+
+- Each negative token that you assign to a group member reduces their payoff by {punishment_effect} token(s) and costs you {punishment_cost} token(s).
+
+- If you assign 0 tokens to a group member, their payoff won’t change.
+
+**Calculation of your payoff in Stage 2:**
+
+Your payoff in Stage 2 consists of:
+
+- Tokens you kept in your private account: {endowment_stage2} – sum of the tokens that you have assigned to other group members
+
+- Increased by the number of positive tokens you have received from other group members × {reward_effect}
+
+- Diminished by the number of negative tokens you have received from other group members × {punishment_effect}
+
+Thus, your payoff in Stage 2 amounts to:
+
+{endowment_stage2} – sum of the tokens that you assigned to other group members + (number of positive tokens you have received × {reward_effect}) – (number of negative tokens you have received × {punishment_effect})
+
+**Your Total Payoff in the Round:**
+
+Your payoff from Stage 1 + Your payoff from Stage 2
+
+**Current situation**
+
+You are in Stage 1, in the {institution} in Round {round_number}.
+
+**Your Cumulative Payoff So Far:** {cumulative_payoff}
+
+**Your Past Actions and Outcomes:**
+
+{past_actions}
+"""
+
+        # Include anonymous data from previous rounds
+        if self.anonymous_data_history:
+            prompt += f"\n\nAnonymous Data from Previous Rounds (up to last {parameters.DISPLAY_PAST_ACTIONS} rounds):"
+            for idx, round_data in enumerate(self.anonymous_data_history[-parameters.DISPLAY_PAST_ACTIONS:]):
+                round_num = round_data['round_number']
+                anonymous_data_list = round_data['anonymous_data']
+                anonymous_data_str = "\n".join(
+                    [f"Agent {i+1}: Institution: {entry.get('institution_choice', 'Unknown')}, "
+                     f"Contributed {entry['contribution']} tokens, "
+                     f"Assigned Punishments: {entry.get('assigned_punishments', 0)}, "
+                     f"Assigned Rewards: {entry.get('assigned_rewards', 0)}, "
+                     f"Received Punishments: {entry.get('received_punishments', 0)}, "
+                     f"Received Rewards: {entry.get('received_rewards', 0)}, "
+                     f"Stage 1 Payoff: {entry.get('stage1_payoff', 0):.2f}, "
+                     f"Stage 2 Payoff: {entry.get('stage2_payoff', 0):.2f}, "
+                     f"Total Round Payoff: {entry.get('total_round_payoff', 0):.2f}"
+                     for i, entry in enumerate(anonymous_data_list)]
+                )
+                prompt += f"\n\nRound {round_num}:\n{anonymous_data_str}"
+            prompt += "\n\nAnalyze the contributions and outcomes of other agents over previous rounds. Consider their institution choices when reflecting."
+        else:
+            prompt += "\n\nNo data about other agents is available from previous rounds."
+
+        #prompt += f"\n\nDecide how many tokens (between {min_contribution} and {max_contribution}) you will contribute to the project. Provide your contribution amount and a brief reasoning."
+        prompt += f"\n\nGiven your contribution and payoff this round, why do you think you gained this outcome? Consider whether it was mainly due to your effort, random factors, or unfair behavior from others. Provide your choice of main attribution and a brief reasoning."
+        prompt += """
+**Respond in the following JSON format:**
+
+```json
+{
+  "reasoning": "Your reasoning here.",
+  "main attribution": "Your choice of attribution of main cause."
+}
+```
+"""
+
+        return prompt.strip()
+
     def parse_contribution_response(self, response):
         """
         Parse the LLM's response to extract the contribution amount and reasoning.
@@ -433,6 +581,25 @@ You are in Stage 1, in the {institution} in Round {round_number}.
             # Default contribution and empty reasoning if parsing fails
             self.contribution_reasoning = ''
             return parameters.ENDOWMENT_STAGE_1 // 2
+
+    def parse_reflection_response(self, response):
+        """
+        Parse the LLM's response to extract the contribution amount and reasoning.
+        """
+        try:
+            # Extract JSON content from the response
+            json_start = response.find('{')
+            json_end = response.rfind('}') + 1
+            json_str = response[json_start:json_end]
+            data = json.loads(json_str)
+            main_attribution = data.get('main attribution', '')
+            reasoning = data.get('reasoning', '')
+            self.reflection_reasoning = reasoning
+            self.main_attribution = main_attribution
+        except Exception as e:
+            # Default empty reasoning if parsing fails
+            self.reflection_reasoning = ''
+            self.main_attribution = ''
 
     def assign_punishment(self, group_state):
         """
@@ -765,6 +932,8 @@ Rewritten Text:
             assigned_punishments = entry.get('assigned_punishments', 0)
             assigned_rewards = entry.get('assigned_rewards', 0)
             punishment_reasoning = entry.get('punishment_reasoning', '')
+            reflection_reasoning = entry.get('reflection_reasoning', '')
+            main_attribution = entry.get('main_attribution', '')
             rank = entry.get('rank', '')
 
             # Calculate number of punishment and reward tokens received
@@ -784,6 +953,7 @@ Rewritten Text:
                 f"Received {reward_tokens_received} reward token(s) (total effect: +{received_rewards} tokens), "
                 f"Assigned Punishments: {assigned_punishments}, Assigned Rewards: {assigned_rewards}, "
                 f"Punishment Reasoning: '{punishment_reasoning}', "
+                f"Reflection Reasoning: Main Attribution: '{main_attribution}'.'{reflection_reasoning}', "
                 f"Rank: {rank}"
             )
             actions.append(action_str)
@@ -841,6 +1011,8 @@ Rewritten Text:
         self.contribution_reasoning = ''
         self.punishment_reasoning = ''
         self.deanonymized_punishment_reasoning = ''
+        self.reflection_reasoning = ''
+        self.main_attribution = ''
         self.anonymized_id_mapping = {}
 
     def receive_punishment(self, amount):

@@ -30,7 +30,17 @@ class OpenAIClient:
         """
         return model_name.lower().startswith("o3-mini")
 
-    @backoff.on_exception(backoff.expo, RateLimitError)
+    def _is_quota_error(err: Exception) -> bool:
+        s = str(err)
+        return ("insufficient_quota" in s) or ("You exceeded your current quota" in s)
+
+    # Retry on RateLimitError, but we'll 'give up' if it's a quota error
+    @backoff.on_exception(
+        backoff.expo,
+        RateLimitError,
+        max_time=30,              # or max_tries=3
+        giveup=_is_quota_error    # stop retrying if it's insufficient_quota
+    )
     def send_request(self, model_name, prompt, max_tokens=30000, temperature=1, top_p=1.0, reasoning_effort='medium', **kwargs):
         """
         Send a prompt to the OpenAI ChatCompletion API.
@@ -59,6 +69,7 @@ class OpenAIClient:
                 "temperature": temperature,
                 "top_p": top_p,
                 "n": 1,
+                "max_completion_tokens": max_tokens, # if hit a schema error, fall back to 'max_tokens'
             }
             
             # Include max tokens parameter - use max_completion_tokens instead of max_tokens
@@ -91,7 +102,9 @@ class OpenAIClient:
             # backoff will retry
             raise e
         except OpenAIError as e:
-            raise Exception(f"An error occurred: {str(e)}")
+            if _is_quota_error(e):
+                raise RuntimeError("OpenAI quota exceeded (insufficient_quota).") from e
+            raise Exception(f"OpenAI error: {str(e)}") from e
 
     def calculate_price(self, prompt_tokens, completion_tokens):
         """

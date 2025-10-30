@@ -1,4 +1,10 @@
 import os
+from dotenv import load_dotenv
+from pathlib import Path
+#--- Load environment variables from .env file ---
+load_dotenv(Path(__file__).resolve().parent / ".env")
+print("DEBUG BASE_URL:", os.getenv("OPENAI_BASE_URL"))
+
 import argparse
 from agent import Agent
 from environment import Environment
@@ -7,8 +13,15 @@ from azure_openai_client import AzureOpenAIClient
 from openrouter_client import OpenRouterClient
 from kluster_ai_client import KlusterAIClient
 from openai_client import OpenAIClient
+from rtpt import RTPT
+		
 
 def main():
+
+    #--- Initialize RTPT for progress tracking ---
+    rtpt = RTPT(name_initials='laschnuer', experiment_name='BachelorThesis', max_iterations=10)
+    rtpt.start()
+
     parser = argparse.ArgumentParser(
         description="Run the public goods game simulation with configurable API clients."
     )
