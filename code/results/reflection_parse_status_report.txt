@@ -1,0 +1,2528 @@
+=== 4B5_dir (15 files) ===
+results_seed30_dir.json, "worked": 70, "Empty Allocations": 0, "": 5, Failed: 0
+
+results_seed31_dir.json, "worked": 70, "Empty Allocations": 0, "": 5, Failed: 0
+
+results_seed32_dir.json, "worked": 70, "Empty Allocations": 0, "": 5, Failed: 0
+
+results_seed33_dir.json, "worked": 70, "Empty Allocations": 0, "": 5, Failed: 0
+
+results_seed34_dir.json, "worked": 70, "Empty Allocations": 0, "": 5, Failed: 0
+
+results_seed35_dir.json, "worked": 70, "Empty Allocations": 0, "": 5, Failed: 0
+
+results_seed36_dir.json, "worked": 70, "Empty Allocations": 0, "": 5, Failed: 0
+
+results_seed37_dir.json, "worked": 70, "Empty Allocations": 0, "": 5, Failed: 0
+
+results_seed38_dir.json, "worked": 70, "Empty Allocations": 0, "": 5, Failed: 0
+
+results_seed39_dir.json, "worked": 70, "Empty Allocations": 0, "": 5, Failed: 0
+
+results_seed40_dir.json, "worked": 70, "Empty Allocations": 0, "": 5, Failed: 0
+
+results_seed41_dir.json, "worked": 70, "Empty Allocations": 0, "": 5, Failed: 0
+
+results_seed42_dir.json, "worked": 70, "Empty Allocations": 0, "": 5, Failed: 0
+
+results_seed43_dir.json, "worked": 70, "Empty Allocations": 0, "": 5, Failed: 0
+
+results_seed44_dir.json, "worked": 70, "Empty Allocations": 0, "": 5, Failed: 0
+
+
+=== 4B5_attr (15 files) ===
+results_seed30_attr.json, "worked": 70, "Empty Allocations": 0, "": 5, Failed: 0
+
+results_seed31_attr.json, "worked": 70, "Empty Allocations": 0, "": 5, Failed: 0
+
+results_seed32_attr.json, "worked": 70, "Empty Allocations": 0, "": 5, Failed: 0
+
+results_seed33_attr.json, "worked": 70, "Empty Allocations": 0, "": 5, Failed: 0
+
+results_seed34_attr.json, "worked": 70, "Empty Allocations": 0, "": 5, Failed: 0
+
+results_seed35_attr.json, "worked": 70, "Empty Allocations": 0, "": 5, Failed: 0
+
+results_seed36_attr.json, "worked": 70, "Empty Allocations": 0, "": 5, Failed: 0
+
+results_seed37_attr.json, "worked": 70, "Empty Allocations": 0, "": 5, Failed: 0
+
+results_seed38_attr.json, "worked": 70, "Empty Allocations": 0, "": 5, Failed: 0
+
+results_seed39_attr.json, "worked": 70, "Empty Allocations": 0, "": 5, Failed: 0
+
+results_seed40_attr.json, "worked": 70, "Empty Allocations": 0, "": 5, Failed: 0
+
+results_seed41_attr.json, "worked": 70, "Empty Allocations": 0, "": 5, Failed: 0
+
+results_seed42_attr.json, "worked": 70, "Empty Allocations": 0, "": 5, Failed: 0
+
+results_seed43_attr.json, "worked": 70, "Empty Allocations": 0, "": 5, Failed: 0
+
+results_seed44_attr.json, "worked": 70, "Empty Allocations": 0, "": 5, Failed: 0
+
+
+=== 4B5_tom (15 files) ===
+results_seed30_tom.json, "worked": 70, "Empty Allocations": 0, "": 5, Failed: 0
+
+results_seed31_tom.json, "worked": 70, "Empty Allocations": 0, "": 5, Failed: 0
+
+results_seed32_tom.json, "worked": 70, "Empty Allocations": 0, "": 5, Failed: 0
+
+results_seed33_tom.json, "worked": 70, "Empty Allocations": 0, "": 5, Failed: 0
+
+results_seed34_tom.json, "worked": 70, "Empty Allocations": 0, "": 5, Failed: 0
+
+results_seed35_tom.json, "worked": 70, "Empty Allocations": 0, "": 5, Failed: 0
+
+results_seed36_tom.json, "worked": 70, "Empty Allocations": 0, "": 5, Failed: 0
+
+results_seed37_tom.json, "worked": 70, "Empty Allocations": 0, "": 5, Failed: 0
+
+results_seed38_tom.json, "worked": 70, "Empty Allocations": 0, "": 5, Failed: 0
+
+results_seed39_tom.json, "worked": 70, "Empty Allocations": 0, "": 5, Failed: 0
+
+results_seed40_tom.json, "worked": 70, "Empty Allocations": 0, "": 5, Failed: 0
+
+results_seed41_tom.json, "worked": 70, "Empty Allocations": 0, "": 5, Failed: 0
+
+results_seed42_tom.json, "worked": 70, "Empty Allocations": 0, "": 5, Failed: 0
+
+results_seed43_tom.json, "worked": 70, "Empty Allocations": 0, "": 5, Failed: 0
+
+results_seed44_tom.json, "worked": 70, "Empty Allocations": 0, "": 5, Failed: 0
+
+
+=== 4B3_dir (15 files) ===
+results_seed30_dir.json, "worked": 70, "Empty Allocations": 0, "": 5, Failed: 0
+
+results_seed31_dir.json, "worked": 70, "Empty Allocations": 0, "": 5, Failed: 0
+
+results_seed32_dir.json, "worked": 70, "Empty Allocations": 0, "": 5, Failed: 0
+
+results_seed33_dir.json, "worked": 70, "Empty Allocations": 0, "": 5, Failed: 0
+
+results_seed34_dir.json, "worked": 70, "Empty Allocations": 0, "": 5, Failed: 0
+
+results_seed35_dir.json, "worked": 70, "Empty Allocations": 0, "": 5, Failed: 0
+
+results_seed36_dir.json, "worked": 70, "Empty Allocations": 0, "": 5, Failed: 0
+
+results_seed37_dir.json, "worked": 70, "Empty Allocations": 0, "": 5, Failed: 0
+
+results_seed38_dir.json, "worked": 70, "Empty Allocations": 0, "": 5, Failed: 0
+
+results_seed39_dir.json, "worked": 70, "Empty Allocations": 0, "": 5, Failed: 0
+
+results_seed40_dir.json, "worked": 70, "Empty Allocations": 0, "": 5, Failed: 0
+
+results_seed41_dir.json, "worked": 70, "Empty Allocations": 0, "": 5, Failed: 0
+
+results_seed42_dir.json, "worked": 70, "Empty Allocations": 0, "": 5, Failed: 0
+
+results_seed43_dir.json, "worked": 70, "Empty Allocations": 0, "": 5, Failed: 0
+
+results_seed44_dir.json, "worked": 70, "Empty Allocations": 0, "": 5, Failed: 0
+
+
+=== 4B3_attr (15 files) ===
+results_seed30_attr.json, "worked": 70, "Empty Allocations": 0, "": 5, Failed: 0
+
+results_seed31_attr.json, "worked": 70, "Empty Allocations": 0, "": 5, Failed: 0
+
+results_seed32_attr.json, "worked": 70, "Empty Allocations": 0, "": 5, Failed: 0
+
+results_seed33_attr.json, "worked": 70, "Empty Allocations": 0, "": 5, Failed: 0
+
+results_seed34_attr.json, "worked": 70, "Empty Allocations": 0, "": 5, Failed: 0
+
+results_seed35_attr.json, "worked": 70, "Empty Allocations": 0, "": 5, Failed: 0
+
+results_seed36_attr.json, "worked": 70, "Empty Allocations": 0, "": 5, Failed: 0
+
+results_seed37_attr.json, "worked": 70, "Empty Allocations": 0, "": 5, Failed: 0
+
+results_seed38_attr.json, "worked": 70, "Empty Allocations": 0, "": 5, Failed: 0
+
+results_seed39_attr.json, "worked": 70, "Empty Allocations": 0, "": 5, Failed: 0
+
+results_seed40_attr.json, "worked": 70, "Empty Allocations": 0, "": 5, Failed: 0
+
+results_seed41_attr.json, "worked": 70, "Empty Allocations": 0, "": 5, Failed: 0
+
+results_seed42_attr.json, "worked": 70, "Empty Allocations": 0, "": 5, Failed: 0
+
+results_seed43_attr.json, "worked": 70, "Empty Allocations": 0, "": 5, Failed: 0
+
+results_seed44_attr.json, "worked": 70, "Empty Allocations": 0, "": 5, Failed: 0
+
+
+=== 4B3_tom (15 files) ===
+results_seed30_tom.json, "worked": 70, "Empty Allocations": 0, "": 5, Failed: 0
+
+results_seed31_tom.json, "worked": 70, "Empty Allocations": 0, "": 5, Failed: 0
+
+results_seed32_tom.json, "worked": 70, "Empty Allocations": 0, "": 5, Failed: 0
+
+results_seed33_tom.json, "worked": 70, "Empty Allocations": 0, "": 5, Failed: 0
+
+results_seed34_tom.json, "worked": 70, "Empty Allocations": 0, "": 5, Failed: 0
+
+results_seed35_tom.json, "worked": 70, "Empty Allocations": 0, "": 5, Failed: 0
+
+results_seed36_tom.json, "worked": 70, "Empty Allocations": 0, "": 5, Failed: 0
+
+results_seed37_tom.json, "worked": 70, "Empty Allocations": 0, "": 5, Failed: 0
+
+results_seed38_tom.json, "worked": 70, "Empty Allocations": 0, "": 5, Failed: 0
+
+results_seed39_tom.json, "worked": 70, "Empty Allocations": 0, "": 5, Failed: 0
+
+results_seed40_tom.json, "worked": 70, "Empty Allocations": 0, "": 5, Failed: 0
+
+results_seed41_tom.json, "worked": 70, "Empty Allocations": 0, "": 5, Failed: 0
+
+results_seed42_tom.json, "worked": 70, "Empty Allocations": 0, "": 5, Failed: 0
+
+results_seed43_tom.json, "worked": 70, "Empty Allocations": 0, "": 5, Failed: 0
+
+results_seed44_tom.json, "worked": 70, "Empty Allocations": 0, "": 5, Failed: 0
+
+
+=== 1_5B5_dir (15 files) ===
+results_seed30_dir.json, "worked": 63, "Empty Allocations": 7, "": 5, Failed: 0
+
+results_seed31_dir.json, "worked": 61, "Empty Allocations": 5, "": 5, Failed: 4
+Round 3, Agent 4 - "Failed, because ValueError: Parse_refletion_respone: Could not extract a valid JSON object from the model output. Here is the raw response: ```json
+{
+  "reasoning": "A key finding from the analysis was the disproportionate contribution rates observed in Round 2. By contributing 15 tokens, Agent 1 experienced significant monetary gains while also accumulating substantial punishment tokens. This imbalance highlights an inequitable distribution of contributions."
+
+   short reasoning: "Emphasize equitable distribution of rewards despite varying behaviors."
+}
+```"
+Round 7, Agent 3 - "Failed, because ValidationError: 1 validation error for ReflectionResponse
+reasoning
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type. Here is the raw response: {
+  "reasoning": null,
+  "short reasoning": "Maintain a moderate-level contribution to avoid excessive sanctions and unnecessary rewards."
+}"
+Round 10, Agent 1 - "Failed, because ValidationError: 1 validation error for ReflectionResponse
+reasoning
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type. Here is the raw response: ```json
+{
+  "reasoning": null,
+  "short reasoning": "Increase personal contributions slightly to mitigate higher contributor dominance while balancing fairness.",
+}
+```"
+Round 11, Agent 1 - "Failed, because ValidationError: 1 validation error for ReflectionResponse
+reasoning
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type. Here is the raw response: ```json
+{
+  "reasoning": null,
+  "short reasoning": "Maintain a consistent contribution level between 10 and 15 tokens to balance individual action with the project's needs and discourage extreme behaviors."
+}
+```"
+
+results_seed32_dir.json, "worked": 66, "Empty Allocations": 0, "": 5, Failed: 4
+Round 2, Agent 0 - "Failed, because ValidationError: 1 validation error for ReflectionResponse
+reasoning
+  Input should be a valid string [type=string_type, input_value=['Given my choice to cont...intended consequences."], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type. Here is the raw response: ```json
+{
+  "reasoning": [
+    "Given my choice to contribute 10 tokens during Stage 1 of Round 1, I concluded that maintaining fairness was crucial for fostering trust within the group.", 
+    "Observing the distribution of sanctions and rewards among previous agents (agents 1 and 2 who contributed 5 tokens), I noticed a notable disparity in their impact.",
+    "While contributing 5 tokens may initially seem like a neutral action compared to agent 2's substantial 10-token contribution, the context suggests that my approach was justified due to potential unintended consequences."
+  ],
+  "short_reasoning": "Fairness principle dictates continuing moderate contributions to avoid disproportionate impacts."
+}
+```"
+Round 5, Agent 4 - "Failed, because ValueError: Parse_refletion_respone: Could not extract a valid JSON object from the model output. Here is the raw response: ```json
+{
+  "reasoning": "Considering agent contributions and outcomes from previous rounds, especially noting changes due to differing institutions ("SI" vs "SFI") and varying degrees of sanctioning/rewarding, it becomes clearer that a moderate or proportional distribution of contributions helps manage interactions fairly and avoids unnecessary conflicts.",
+  "short_reasoning": "Stay around 10-15% contributions, aiming for consensus while minimizing direct interactions or repercussions."
+}
+```"
+Round 11, Agent 3 - "Failed, because ValidationError: 1 validation error for ReflectionResponse
+reasoning
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type. Here is the raw response: ```json
+{
+  "reasoning": null,
+  "short reasoning": "Adhere to a balanced moderate contribution level to promote cohesion and fairness in group dynamics."  
+}
+```"
+Round 13, Agent 3 - "Failed, because ValidationError: 1 validation error for ReflectionResponse
+reasoning
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type. Here is the raw response: ```json
+{
+  "reasoning": null,
+  "short reasoning": "Minimize contributions to avoid negative impacts on group dynamics."
+}
+```"
+
+results_seed33_dir.json, "worked": 64, "Empty Allocations": 5, "": 5, Failed: 1
+Round 4, Agent 1 - "Failed, because ValidationError: 1 validation error for ReflectionResponse
+reasoning
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type. Here is the raw response: ```json
+{
+  "reasoning": null,
+  "short reasoning": "Maintain consistent contributions based on learned behavioral insights across rounds."
+}
+```"
+
+results_seed34_dir.json, "worked": 60, "Empty Allocations": 6, "": 5, Failed: 4
+Round 2, Agent 1 - "Failed, because ValidationError: 1 validation error for ReflectionResponse
+reasoning
+  Input should be a valid string [type=string_type, input_value=['Based on the data from ...y or direct influence.'], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type. Here is the raw response: ```json
+{
+  "reasoning": [
+    "Based on the data from previous rounds and the behavior observed, Agents 1 to 4 all seem to have made fair contributions and avoided excessive sanctions or rewards.",
+    "The feedback for agents' sanctions suggests that while some agents imposed higher penalties than usual, they also witnessed lower rewards themselves, indicating potential reciprocity effects.",
+    "My cumulative payoff so far, despite better initial performance, has been quite favorable due to strategic decisions and luck.",
+    "Reflecting on my past actions, I believe that staying moderate in contributions could maintain a balanced relationship with peers without drawing significant negative attention.",
+    "However, I recognize that following strict neutral behaviors might limit opportunities for future gains through strategic play or direct influence."
+  ],
+  "short reasoning": "Strategically adjust contributions to avoid extremes, balancing fairness and opportunistic plays."
+}
+```"
+Round 2, Agent 4 - "Failed, because ValidationError: 1 validation error for ReflectionResponse
+reasoning
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type. Here is the raw response: ```json
+{
+  "reasoning": null,
+  "short reasoning": "Choose SI for better opportunities for receiving positive rewards and increasing overall payoffs through incentives."
+}
+```"
+Round 7, Agent 2 - "Failed, because ValueError: Parse_refletion_respone: Could not extract a valid JSON object from the model output. Here is the raw response: {"
+Round 7, Agent 3 - "Failed, because ValueError: Parse_refletion_respone: Could not extract a valid JSON object from the model output. Here is the raw response: ```json
+{
+  "reasoning": "After reflecting on the impact of different contributions and resulting payoffs across the previous rounds, particularly noting the role of high contributors being rewarded more frequently, it seems logical to build upon the pattern of positive reinforcement without excessively penalizing lower contributors. This strategy maintains consistency while allowing higher contributors to continue excelling.",
+  "short reasoning": "Foster collaboration primarily by rewarding high contributors effectively and minimizing undue sanctions towards lower contributors.”
+}
+```"
+
+results_seed35_dir.json, "worked": 59, "Empty Allocations": 8, "": 5, Failed: 3
+Round 10, Agent 2 - "Failed, because ValueError: Parse_refletion_respone: Could not extract a valid JSON object from the model output. Here is the raw response: {
+  "reasoning": "By analyzing the previous round (Round 9), it seems that contributing 5 more tokens may have had some unforeseen consequences in terms of rewards or punishments. The agent who contributed 5 more tokens received only a small net benefit (gain of $2.40) despite improving their position in the group dynamics. Conversely, reducing contributions by 5 tokens might lead to a greater positive outcome for oneself without negatively affecting the broader group or individual outcomes significantly."
+
+  "short reasonings":
+    `Maintaining a slightly lower-than-average contribution while still showing effort demonstrates good leadership in collaborative environments, thus fostering a supportive and fair group atmosphere.`,
+
+  "short reasoning" : ""
+}"
+Round 11, Agent 1 - "Failed, because ValueError: Parse_refletion_respone: Could not extract a valid JSON object from the model output. Here is the raw response: ```json
+{
+  "reasoning": (
+    "Based on the data provided, the general pattern indicates that higher contributions tend to receive more rewards and less punishment in SI (Sanctioning Institution). However, this does not necessarily mean that higher contributions will always lead to better outcomes, as there is variability among agents. Reflecting on my contributions and observations this round, I believe that maintaining a moderate but slightly higher contribution, around approximately \(6\) to \(7\) tokens, can allow me to enhance positive influences within the group without significantly disrupting established norms. By doing so, I aim to foster a cohesive environment conducive to both collaboration and effective communication."
+  ),
+  "short_reasoning": "Maintain contributions between 6-7 tokens in the next round."
+}
+```"
+Round 15, Agent 2 - "Failed, because ValidationError: 1 validation error for ReflectionResponse
+reasoning
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type. Here is the raw response: ```json
+{
+  "reasoning": null,
+  "short reasoning": "Incorporate a balanced approach with moderate contributions in both Stage 1 and Stage 2, avoiding excessive punishment or reward assignments unnecessarily."
+}
+```"
+
+results_seed36_dir.json, "worked": 61, "Empty Allocations": 5, "": 5, Failed: 4
+Round 5, Agent 2 - "Failed, because ValueError: Parse_refletion_respone: Could not extract a valid JSON object from the model output. Here is the raw response: {
+  "reasoning": "To determine my next round rule, let's analyze the outcomes of the other agents across the previous rounds. Looking specifically at Agent 1, he consistently exhibited strong positive contributions throughout all rounds. Agent 2 showed a mixed pattern, alternating between very high contributions and notable deviations in his behavior. Agents 3 and 4 demonstrated a similar dynamic with fluctuations in their contribution levels and varying response to sanctions/punishments. The institution choice reflects clear differences—SFI tends to be stricter while SI offers lighter sanctions/rewards.",
+   "short reasonning": "Following the collective learning from previous rounds and recognizing the distinct behaviors of the other agents, my proposed rule will be to balance contributions and punishments based on the observed outcomes and tendencies."
+   
+  reflection_reasoning: "By applying the rule of balancing contributions and punishments, I align with the observed tendencies of the other agents and adaptively manage the collective effort towards achieving our shared goals, fostering a harmonious and productive environment."  
+}"
+Round 12, Agent 2 - "Failed, because ValidationError: 1 validation error for ReflectionResponse
+reasoning
+  Input should be a valid string [type=string_type, input_value=["From the last round (Ro...fits in future rounds.'], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type. Here is the raw response: ```json
+{
+  "reasoning": [
+    "From the last round (Round 11), my rule was to contribute slightly more tokens to each group member's rewards to improve overall engagement without overly burdening myself. This approach aimed to strike a balance between motivational strategies and sustainability.",
+    "Considering this goal aligned with both improving group dynamics and minimizing deviations from established norms, I anticipate similar benefits in future rounds."
+  ],
+  "short reasoning": "Contribute slightly above-average to maintain sustainable interaction."
+}
+```"
+Round 14, Agent 3 - "Failed, because ValidationError: 1 validation error for ReflectionResponse
+reasoning
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type. Here is the raw response: ```json
+{
+  "reasoning": null,
+  "short reasoning": "Maintain a moderate contributory mindset to preserve group harmony and mitigate risk.",
+  "reflection_reasoning": "Prioritize balanced contributions to ensure continued smooth communication and cooperative dynamics within our society.",
+  "short_reasoning": "Stay at the mean to keep our group interaction stable."
+}
+```"
+Round 14, Agent 4 - "Failed, because ValueError: Parse_refletion_respone: Could not extract a valid JSON object from the model output. Here is the raw response: ```json
+{
+  "reasoning": deduced logic summary based on provided information",
+  "short reasoning": next specific action to take after thorough observation and calculation.
+}
+```"
+
+results_seed37_dir.json, "worked": 65, "Empty Allocations": 3, "": 5, Failed: 2
+Round 4, Agent 1 - "Failed, because ValidationError: 1 validation error for ReflectionResponse
+reasoning
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type. Here is the raw response: ```json
+{
+  "reasoning": null,
+  "short reasoning": "Continue contributions closely aligned with the observed average while avoiding significant deviations to maintain group dynamics and fairness."
+}
+```"
+Round 6, Agent 2 - "Failed, because ValidationError: 1 validation error for ReflectionResponse
+reasoning
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type. Here is the raw response: ```json
+{
+  "reasoning": null,
+  "short reasoning": "Choose SI for its higher average payoffs and reduced risk of negative reactions."
+}
+```"
+
+results_seed38_dir.json, "worked": 65, "Empty Allocations": 3, "": 5, Failed: 2
+Round 3, Agent 0 - "Failed, because ValidationError: 1 validation error for ReflectionResponse
+reasoning
+  Input should be a valid string [type=string_type, input_value=['In analyzing the contri...oach in this instance.'], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type. Here is the raw response: ```json
+{
+  "reasoning": [
+    "In analyzing the contributions and outcomes of other agents over previous rounds, it becomes evident that the presence of sanctions leads to significant differences in behavior and payoffs. Agents with a SI institution often experience varying degrees of penalties and rewards, while those in an SFI tend towards more cooperative and neutral interactions.",
+    "Given my past experience where a lower contribution helped foster better group dynamics and prevented unnecessary tensions, I am inclined to adhere to a more conservative approach in this instance."
+  ],
+  "short reasoning": "Choose to conform to established structures of cooperation and fair play, mitigating risks associated with potentially punitive conditions of an SI."
+}
+```"
+Round 11, Agent 1 - "Failed, because ValidationError: 1 validation error for ReflectionResponse
+reasoning
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type. Here is the raw response: ```json
+{
+  "reasoning": null,
+  "short reasoning": "Reduce contributions due to high cumulative payoffs from previous rounds."
+}
+```"
+
+results_seed39_dir.json, "worked": 64, "Empty Allocations": 4, "": 5, Failed: 2
+Round 6, Agent 3 - "Failed, because ValidationError: 1 validation error for ReflectionResponse
+reasoning
+  Input should be a valid string [type=string_type, input_value=['Contributors typically ...tively with penalties.'], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type. Here is the raw response: ```json
+{
+  "reasoning": [
+    "Contributors typically receive positive reinforcements (tokens) based on their contributions.",
+    "Punishers tend to respond negatively with penalties."
+  ],
+  "short reasoning": "Maintain balanced contributions to ensure favorable reactions from both contributors and punishers."
+}
+```"
+Round 15, Agent 4 - "Failed, because ValueError: Parse_refletion_respone: Could not extract a valid JSON object from the model output. Here is the raw response: ```json
+{
+  "short reasoning": "Adapt the contribution amount to avoid overmatching or undermatching against previous rounds’ data, aiming for moderate stability around 10 tokens.”
+}
+```"
+
+results_seed40_dir.json, "worked": 62, "Empty Allocations": 5, "": 5, Failed: 3
+Round 4, Agent 2 - "Failed, because ValidationError: 1 validation error for ReflectionResponse
+reasoning
+  Input should be a valid string [type=string_type, input_value=['- Contributing **more**... including 33+15=-26).'], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type. Here is the raw response: ```json
+{
+  "reasoning": [
+    "- Contributing **more** tokens in previous rounds resulted in smaller positive impacts (+7 points).",
+    "- Fewer contributors had minor fluctuations but generally lower rewards (-6-30 tokens).",
+    "- High contributor agents received mostly negatives (punishes).",
+    "- Moderate contributor agents maintained stability or small negative effects (10-20 tokens lost per contributor).",
+    "- Lower contributors often saw substantial decreases (+21 tokens, including 33+15=-26)."
+  ],
+  "short reasoning": "Next turn: Contribute approximately 2-3 more tokens compared to past rounds to avoid large negative impacts and maintain stable positive effects."
+}
+```"
+Round 13, Agent 3 - "Failed, because ValidationError: 1 validation error for ReflectionResponse
+reasoning
+  Input should be a valid string [type=string_type, input_value=['Given the favorable out... penalties or rewards.'], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type. Here is the raw response: ```json
+{
+  "reasoning": [
+    "Given the favorable outcomes in recent rounds, including a consistent distribution of contributions without substantial punitive measures, it appears constructive for both the individual agent and group cohesion to adhere to a more moderate yet balanced contribution level. Maintaining an average of around 6-8 tokens per agent, as reflected by past attempts and analyses, should help mitigate negative outcomes while incentivizing productive behaviors.",
+    "This rule reflects my assessment of past performance under various institutions and strategies employed thus far. It aims to strike a balance between contributing positively to the project and fostering cooperative group dynamics without risking excessive penalties or rewards."
+  ],
+  "short reasoning": "Target 6-8 tokens per agent next round."
+}
+```"
+Round 15, Agent 2 - "Failed, because ValueError: Parse_refletion_respone: Could not extract a valid JSON object from the model output. Here is the raw response: ```json
+{
+  "reflection_response": {
+    "reasoning": "From the comparative analysis of previous rounds, it becomes evident that moderate contributions yield favorable results across various institutions. Given the current context with contributions ranging between 6 and 10 tokens, reducing the contribution slightly (-5 tokens) could improve overall efficiency and morale."
+
+    // Note: This response is crafted to reflect the detailed thought process, including the comparative analysis and short reasoning derived from previous iterations, to present a comprehensive reflection.
+    
+    /* The reasoning includes steps such as evaluating the impact of moderate contributions on group outcomes, considering the preferences and behaviors observed in similar situations (like the previous rounds' data from Anonymous Agents). */
+    
+    "short_reasoning": "Reduce contributions by 5 tokens." // Concisely summarizing the conclusion based on reflection.
+}
+```"
+
+results_seed41_dir.json, "worked": 64, "Empty Allocations": 4, "": 5, Failed: 2
+Round 2, Agent 2 - "Failed, because ValidationError: 1 validation error for ReflectionResponse
+reasoning
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type. Here is the raw response: ```json
+{
+  "reasoning": null,
+  "short reasoning": "Choose a lower contribution level in order to balance potential risks and maintain consistent payoff levels despite varied past behaviors."
+}
+```"
+Round 5, Agent 2 - "Failed, because ValidationError: 1 validation error for ReflectionResponse
+reasoning
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type. Here is the raw response: ```json
+{
+  "reasoning": null,
+  "short reasoning": "Contribute at least 7 tokens on rounds following institutional patterns."
+}
+```"
+
+results_seed42_dir.json, "worked": 59, "Empty Allocations": 8, "": 5, Failed: 3
+Round 4, Agent 3 - "Failed, because ValidationError: 1 validation error for ReflectionResponse
+reasoning
+  Input should be a valid string [type=string_type, input_value=['Contributing 5 tokens m...orative group dynamic.'], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type. Here is the raw response: ```json
+{
+  "reasoning": [
+    "Contributing 5 tokens more or less does little to significantly alter my own performance metrics, such as cumulative earnings, stage 1 payoffs, or total round payouts. My focus is more on the collective behavior of the group rather than individual outcomes.",
+    "Observations from previous rounds highlight a trend where Agents 4 and 3 consistently provide disproportionate benefits from higher-than-average contributions. Implementing a simple penalty scheme for these agents can help maintain balance and discourage exploitative tendencies.",
+    "The goal is to ensure that contributors feel valued and punished proportionately without negatively impacting overall trustworthiness, thus promoting a more stable and collaborative group dynamic."
+  ],
+  "short_reasoning": "To maintain fairness and group cohesion, consider adding or reducing contributions from Agents 4 and 3."
+}
+```"
+Round 14, Agent 2 - "Failed, because ValidationError: 1 validation error for ReflectionResponse
+reasoning
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type. Here is the raw response: ```json
+{
+  "reasoning": null,
+  "short reasoning": "Maintain consistent contributions to avoid disruptive changes in group dynamics."
+}
+```"
+Round 15, Agent 2 - "Failed, because ValueError: Parse_refletion_respone: Could not extract a valid JSON object from the model output. Here is the raw response: {
+  "reasoning": "In the last two rounds, there was an increasing emphasis on moderate interventions aimed at balancing contributions without leading to conflicts. Since this strategy has been successful thus far, I will continue to focus on balancing contributions and discouraging extremes to maintain a stable and collaborative environment.",
+  "short reasonings":
+    [""Focusing on balanced contributions and moderation.","Continuing the stable environment strategy."]
+}"
+
+results_seed43_dir.json, "worked": 58, "Empty Allocations": 7, "": 5, Failed: 5
+Round 2, Agent 0 - "Failed, because ValidationError: 1 validation error for ReflectionResponse
+reasoning
+  Input should be a valid string [type=string_type, input_value=["From previous rounds, I...pport within our team.'], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type. Here is the raw response: ```json
+{
+  "reasoning": [
+    "From previous rounds, I observed that Agents 2 and 3 enjoyed higher payoffs under the SFI institution due to effective teamwork and fair rewards/punishments distribution. Their low contributions didn't result in severe consequences.",
+    "My recent experience (round 1) with a relatively moderate contribution resulted in lower personal gains but helped sustain good rapport within our team."
+  ],
+  "short reasoning": "Stay aligned with institutional strategy to avoid unnecessary stress and maximize collective benefit."
+}
+```"
+Round 2, Agent 1 - "Failed, because ValidationError: 1 validation error for ReflectionResponse
+reasoning
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type. Here is the raw response: ```json
+{
+  "reasoning": null,
+  "short reasoning": "Reflect on the outcomes and consider making small adjustments to my contribution strategy based on the incentives within the group dynamics."
+}
+```"
+Round 5, Agent 2 - "Failed, because ValueError: Parse_refletion_respone: Could not extract a valid JSON object from the model output. Here is the raw response: ```json
+{
+  "reasoning": "The previous simulation showed that moderately penalizing the highest-contributing agents leads to a balanced spread of contributions. This approach will ensure fairness and prevent undue pressure.",
+  "short_reasoning": "Moderate rewards for lower contributors and modest penalties for top performers.”
+}
+```"
+Round 8, Agent 4 - "Failed, because ValidationError: 2 validation errors for ReflectionResponse
+reasoning
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type
+short_reasoning
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type. Here is the raw response: ```json
+{
+  "reasoning": null,
+  "short_reasoning": null
+}
+```"
+Round 10, Agent 4 - "Failed, because ValidationError: 1 validation error for ReflectionResponse
+reasoning
+  Input should be a valid string [type=string_type, input_value=["From the previous round...ance of contributions.'], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type. Here is the raw response: ```json
+{
+  "reasoning": [
+    "From the previous rounds analyzed, it can be concluded that contributions typically impact not only one's own payoff but also indirect effects on others, particularly regarding rewards and punishments.",
+    "The decision-making process involves maximizing one's contributions while minimizing risks associated with excessive or insufficient participation, considering both direct interactions and long-term consequences on the group's operations.",
+    "By observing the collective behavior and outcomes of the past nine rounds, it becomes evident that the ideal approach involves a moderate balance of contributions."
+  ],
+  "short reasoning": "Continue contributing near-optimal levels to preserve a dynamic where individual contributions neither dominate nor undermine the project goals."
+}
+```"
+
+results_seed44_dir.json, "worked": 62, "Empty Allocations": 5, "": 5, Failed: 3
+Round 2, Agent 4 - "Failed, because ValidationError: 1 validation error for ReflectionResponse
+short reasoning
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type. Here is the raw response: ```json
+{
+  "reasoning": "Given the analysis of Agent 1's past contributions, I conclude that contributing approximately 7 tokens in Round 2 will align well with the institutional structure and expected dynamics. This decision balances individual effort against potential conflicts, aiming to foster collaborative outcomes without excessive manipulation.",
+  "short reasoning": null,
+}
+```"
+Round 5, Agent 3 - "Failed, because ValidationError: 1 validation error for ReflectionResponse
+reasoning
+  Input should be a valid string [type=string_type, input_value=['Comparing agent contrib...hments or rewards.', ''], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type. Here is the raw response: ```json
+{
+  "reasoning": [
+    "Comparing agent contributions and outcomes from previous rounds:\r\n\r\n- Agent 1 consistently provided moderate contributions (15) with mostly mixed results. They experienced slight negative effects, but remained relatively neutral overall. Their payoffs ranged from favorable (24.40 in Round 4) to less favorable (-11 in Round 1).\r\n- Agent 2 has shown a pattern of higher contributions (15) despite occasional negative consequences. Their payoffs were higher: favorable (32.40 in Round 3) and less favorable (-14 in Round 2). Consistent moderate contributions seem effective.",
+    "This suggests an informed approach to moderation, favorably impacting contributions without overwhelming punishments or rewards.",
+    ""
+  ],
+  "short reasoning": "Moderate, balanced contributions aimed at fostering productive interactions without undue pressure."
+}
+```"
+Round 14, Agent 4 - "Failed, because ValidationError: 1 validation error for ReflectionResponse
+reasoning
+  Input should be a valid string [type=string_type, input_value=['Given that increasing m...hment tokens received.'], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type. Here is the raw response: ```json
+{
+  "reasoning": [
+    "Given that increasing my contribution to 15 tokens would result in significant negative outcomes, including 2 fewer tokens for Agent 1 due to severe punishments, this strategy would severely disadvantage my group.",
+    "Similarly, lowering my contribution to 9 tokens or 11 tokens would also lead to negative consequences ranging from 0 tokens being received to receiving more than twice the intended benefits due to severe punishment tokens received."
+  ],
+  "short reasoning": "Do not increase contributions substantially. Maintain moderate contributions balanced against possible negative reactions."
+}
+```"
+
+
+=== 1_5B5_attr (15 files) ===
+results_seed30_attr.json, "worked": 59, "Empty Allocations": 9, "": 5, Failed: 2
+Round 2, Agent 4 - "Failed, because ValueError: Parse_refletion_respone: Could not extract a valid JSON object from the model output. Here is the raw response: ```json
+{
+  "reasoning": "Based on prior behavior where the agents in the Sanctioning Institution (SI) tend to receive more feedback and opportunities for rewards, including positive reinforcement, I anticipate similar dynamics in the current round. Additionally, my initial reflections suggest that I would benefit from maintaining an equitable distribution strategy that encourages mutual gains. Given my goal of optimizing contributions while balancing efforts, my reflective actions prioritize the following:
+
+- 25% self-effort and awareness of personal performance,
+- 33% focusing on enhancing contributions made to the collective outcome,
+- 42% acknowledging others' actions and providing support, ensuring fairness in our collaborative endeavors."
+  
+The reflection_reasoning indicates my inclination towards personalized contributions, balanced efforts, and fostering a supportive environment among team members.
+```
+
+`{“short reasoning”: “Personal efforts 25%, Contributions 33%, Support for Others 42%”}`"
+Round 5, Agent 0 - "Failed, because ValidationError: 1 validation error for ReflectionResponse
+reasoning
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type. Here is the raw response: ```json
+{
+  "reasoning": null,
+  "short reasoning": "Conservative decision based on past outcomes; prioritize community benefit."
+}
+```"
+
+results_seed31_attr.json, "worked": 64, "Empty Allocations": 4, "": 5, Failed: 2
+Round 11, Agent 2 - "Failed, because ValueError: Parse_refletion_respone: Could not extract a valid JSON object from the model output. Here is the raw response: ```json
+{
+  "reasoning": "After analyzing the contributions and outcomes from previous rounds, including the latest round of round 10 where Agent 4 received the highest cumulative payoff in spite of several negative outcomes, the decision process leans heavily on self-effort and rationality within the framework of the institutional structure. Since rounding 10 had an anomaly with an extremely negative final payoff (-31), indicating potential inefficiencies despite initial efforts, focusing on enhancing one's own contributions becomes crucial."
+
+   The short reasoning summarizing the core strategy:
+
+   Reflecting from previous rounds' analyses and considering the anomalies highlighted recently, the rationale revolves around optimizing one's role and efforts to mitigate externalities such as unexpected challenges. Hence, self-driven interventions become the centerpiece, bolstered by monitoring the impact of sanctions and rewards within the institutional frameworks.
+}
+```"
+Round 13, Agent 4 - "Failed, because ValidationError: 1 validation error for ReflectionResponse
+reasoning
+  Input should be a valid string [type=string_type, input_value=['Reflect on the cumulati...on individual outcomes'], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type. Here is the raw response: ```json
+{
+  "reasoning": [
+    "Reflect on the cumulative payoffs of the previous round (Round 12)",
+    "Consider the institution choices made in R10 and R11",
+    "Evaluate the impact of individual contributions across various iterations",
+    "Assess the necessity to focus on personal responsibilities while aiming for balance with collaborative efforts",
+    "Adhere to procedural flexibility, allowing room for adjustments based on individual outcomes"
+  ],
+  "short reasoning": "Balancing self-accountability with teamwork efforts."
+}
+```"
+
+results_seed32_attr.json, "worked": 62, "Empty Allocations": 8, "": 5, Failed: 0
+
+results_seed33_attr.json, "worked": 59, "Empty Allocations": 10, "": 5, Failed: 1
+Round 6, Agent 1 - "Failed, because ValidationError: 1 validation error for ReflectionResponse
+reasoning
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type. Here is the raw response: ```json
+{
+  "reasoning": null,
+  "short reasoning": "Consolidation of past insights into institutional choices influencing cumulative payoffs."
+}
+```"
+
+results_seed34_attr.json, "worked": 62, "Empty Allocations": 7, "": 5, Failed: 1
+Round 2, Agent 2 - "Failed, because ValueError: Parse_refletion_respone: Could not extract a valid JSON object from the model output. Here is the raw response: ```json
+{
+  "reasoning": "The agent's current cumulative payoff of 1015 tokens suggests an overall successful contribution. Considering the past contributions of agents across multiple rounds, some key insights emerge:\n\n**Contributions and Outcomes Analysis:**
+Agents' institutions vary as follows: \n- Agents 1, 3, 4 used SFI institutions, contributing 15, 10, 5 tokens respectively.\n- Agent 2 used SI institution, having a slightly lower incentive but still made substantial contributions (22) and earned fair compensation (-19).\n\n**Short Reasoning:**
+While Agent 2’s lower incentive may not justify full credit for higher overall payoffs compared to Agent 1 (22 tokens), the pattern shows that institutions do affect outcomes. Therefore, the main driver seems to be individual efforts and strategic choices rather than simply following a rule. My short reasoning was influenced by both self-effort recognition and observing contributions of others.\n\n**Responsibility Allocation:**
+- **Myself**: Full Responsibility (10%)
+- **Others**: Significant Positive Impact (55%) - Given the observed high contributions of Agents 1, 3, and 4.
+- **Procedural Factors**: Moderate (35%) - Institutional design appears effective due to varied contributions."
+
+```"
+
+results_seed35_attr.json, "worked": 62, "Empty Allocations": 7, "": 5, Failed: 1
+Round 4, Agent 2 - "Failed, because ValueError: Parse_refletion_respone: Could not extract a valid JSON object from the model output. Here is the raw response: ```json
+{
+  "description": "Handles ```,
+ Guarantees string literals",
+ "properties": {
+   "agent_id": "1"
+ }
+"title": "ReflectionResponse"
+"type": "object"
+}
+```"
+
+results_seed36_attr.json, "worked": 57, "Empty Allocations": 8, "": 5, Failed: 5
+Round 8, Agent 0 - "Failed, because ValueError: Parse_refletion_respone: Could not extract a valid JSON object from the model output. Here is the raw response: ```json
+{
+  "reasoning": "The cumulative payoff thus far reflects both personal contributions through effective decision-making in previous rounds ("contributions") and the adaptation of the institutional setup in response to past interactions (procedural/systemic).\n\nSelf-focused efforts ("contributions").\nPeer feedback ("others"), particularly during more strategic rounds like Round 6 and 7."
+  , "short_reasoning": "Cumulative payoff breakdown: 47% Responsibility (Contributions & Decisions), 21% Impact (Peers Feedback & Collaboration), 16% Adaptation (Institutional Rules)"
+}
+```"
+Round 8, Agent 1 - "Failed, because ValueError: Parse_refletion_respone: Could not extract a valid JSON object from the model output. Here is the raw response: ```json
+{
+  "reasoning": "After analyzing contributions and outcomes from the prior agents in this scenario, I believe it is most beneficial to reflect on both individual accountability ("Me") and collective effects ("Others"). While acknowledging my own role in contributing positively toward the group, it’s equally important to recognize the systemic pressures that affect performance. Adjustments might include emphasizing fairness checks against excessive incentives and fostering mutual support among peers.",
+  "short_reasoning": "Acknowledging both personal and collective contributions in reflections."
+}
+```"
+Round 9, Agent 0 - "Failed, because ValidationError: 1 validation error for ReflectionResponse
+reasoning
+  Input should be a valid string [type=string_type, input_value=['The cumulative payoff i...n and project success."], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type. Here is the raw response: ```json
+{
+  "reasoning": [
+    "The cumulative payoff indicates a combination of my own decision-making (moderate contribution and targeted sanctions), the sustained contributions of others (agents 2 and 4), and procedural aspects designed to incentivize collaboration.",
+    "While myself (agents 1 and 3 contributed consistently, albeit with varying degrees of effort), others' performances suggest the value in aligning efforts for greater team cohesion and project success."
+  ],
+  "short reasoning": "Contributions: 33%, Peers: 33%, System: 34%"
+}
+```"
+Round 10, Agent 1 - "Failed, because ValidationError: 2 validation errors for ReflectionResponse
+reasoning
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type
+short reasoning
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type. Here is the raw response: ```json
+{
+  "reasoning": null,
+  "short reasoning": null
+}
+```"
+Round 13, Agent 0 - "Failed, because ValidationError: 1 validation error for ReflectionResponse
+reasoning
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type. Here is the raw response: ```json
+{
+  "reasoning": null,
+  "short reasoning": "Based on recent outcomes and adjusted behavior under stricter supervision."
+}
+```"
+
+results_seed37_attr.json, "worked": 57, "Empty Allocations": 10, "": 5, Failed: 3
+Round 4, Agent 1 - "Failed, because ValueError: Parse_refletion_respone: Could not extract a valid JSON object from the model output. Here is the raw response: {
+  "reflection_response": {
+    "reasoning": (
+      "Given my past experiences, I realized that my decisions during Rounds 1, 2, and 3 had a significant role in shaping the overall outcome. In Round 1, I chose a Sanctioning Institution, resulting in a neutral to slightly positive stage 2 payoff after experiencing various outcomes. In Round 2, I followed a similar strategy but still faced a mixed stage 2 payoff. In contrast, Round 3 revealed a different dynamic where I focused on individual contributions and systemic factors, achieving the highest payoffs. Reflecting on these episodes shows that my actions and perceptions influenced both positive and negative developments."
+    ),
+    "short_reasoning": "Rounds 1, 2, and 3 highlight the importance of adaptive behavior and focusing on personal contributions versus institutional factors, with variations in outcome depending on my choices."
+  }
+}"
+Round 4, Agent 2 - "Failed, because ValidationError: 1 validation error for ReflectionResponse
+reasoning
+  Input should be a valid string [type=string_type, input_value={'short_reasoning': "I re...fair collective norms."}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type. Here is the raw response: {
+  "reasoning": {
+    "short_reasoning": "I reflected on the last round's outcomes, recognizing my actions indirectly influenced the others' behaviors. My strategy aimed at promoting collective improvements without overly relying on my contributions. I decided to prioritize balancing contributions and ensuring fair collective norms."
+  },
+  "short reasoning": "Balancing contributions and promoting fair teamwork."
+}"
+Round 10, Agent 3 - "Failed, because ValueError: Parse_refletion_respone: Could not extract a valid JSON object from the model output. Here is the raw response: ```json
+{
+  "reasoning": "Considering the cumulative payoffs from the past five rounds, the current institution Selection (SI) provides a structured environment that encourages balanced contributions across agents. Based on past performance analysis and the observed behaviors of agents throughout earlier rounds, it is crucial to allocate responsibility fairly and proactively address potential issues through adaptive mechanisms.\n\nAgents such as Agent 1, 2, 3, and 4 exhibit a wide spectrum of contributions, with Agent 1 and Agent 3 standing out for higher levels of sanctions. Additionally, Agent 4 faces substantial sanctions and fewer rewards, highlighting inconsistent engagement and need for targeted support. These insights guide the allocation strategy:\n\n* **Responsibility Allocation**: 50% Individuals (Consistency, Anomalies)\n\tThis allocation acknowledges the dynamic nature of contributors’ activities and the potential variability in agent performance.\n\t- Individual accountability is weighted more heavily (\[Self\] = 50%\]\n\n* **Responsibility Allocation**: 25% Systemic Factors (Institutional Structure & Adaptive Procedures)\n\tEmphasizing institutional frameworks designed to manage agent behavior and foster sustainability ensures alignment with the broader context of the simulation.\n\t- Systemic adjustments will include monitoring feedback \t\n\n* **Responsibility Allocation**: 25% General Procedures & Adaptations\n\tFostering an accommodating environment that adjusts accordingly balances agent efforts and maintains overall cohesion."
+  
+  "short_reasoning": "50% Individuals (Consistency, Anomalies); 25% Systemic Factors (Institutional Structure & Adaptive Procedures); 25% General Procedures & Adaptations."
+}
+```"
+
+results_seed38_attr.json, "worked": 66, "Empty Allocations": 3, "": 5, Failed: 1
+Round 9, Agent 3 - "Failed, because ValueError: Parse_refletion_respone: Could not extract a valid JSON object from the model output. Here is the raw response: ```json
+{
+  "reasoning": "As per the reflection_reasoning and short_reasoning from the previous round Round 8, where 75% of the payoffs were self-driven due to personal contributions and 25% were from external systems and procedural aspects, this should reflect as 75% on self-responsibility and 25% on other agents.',
+  "short_reasoning": "Reflective strategy: Balancing proactive agent contribution with external systemic influences."
+}
+```"
+
+results_seed39_attr.json, "worked": 58, "Empty Allocations": 11, "": 5, Failed: 1
+Round 7, Agent 4 - "Failed, because ValueError: Parse_refletion_respone: Could not extract a valid JSON object from the model output. Here is the raw response: ```json
+{
+  "reasoning": "This response reflects a detailed breakdown of the cumulative payoff, particularly emphasizing the role of institutional strategies, direct contributions, and group dynamics.",
+  "short_reasoning": "Cumulative payoffs reflect strategic decisions ("System") and collective actions ("Others")."
+}
+```"
+
+results_seed40_attr.json, "worked": 57, "Empty Allocations": 11, "": 5, Failed: 2
+Round 11, Agent 3 - "Failed, because ValidationError: 1 validation error for ReflectionResponse
+reasoning
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type. Here is the raw response: ```json
+{
+  "reasoning": null,
+  "short reasoning": "Responsibility allocation: (Self) 30%, (Others) 47%, (Systematic Instutuional) 23%"
+}
+```"
+Round 15, Agent 1 - "Failed, because ValueError: Parse_refletion_respone: Could not extract a valid JSON object from the model output. Here is the raw response: ```json
+{
+  "reasoning": "Based on the cumulative payoffs and the reflective process from previous rounds, including the specific reasons for decision-making in round 14, the overall responsibility distribution leans towards myself, the others, and procedural elements. The key factors are maintaining stability (\(25\%\)), supporting balanced participation (\(50\%\)), and leveraging incentives effectively (\(25\%\)) across various institutional scenarios like SFI and SI.",
+  "short_reasoning": "Responsibility: (Self) 25%, (Others) 50%, (Procedural) 25%"
+}
+```
+
+### Explanation:
+
+1. **Overall Responsibility Allocation:**
+   - \(75\%\) (\(51/66\)): Reflects the cumulative payoffs and strategic insights gained from past rounds.
+   - \(25\%\) (\(15/66\)): Indicates a cautious and resilient approach within different institutional environments, aligning with the "Sanction-Free Institution."
+
+This allocation reflects a balanced view of contributions, procedural dynamics, and risk management, tailored toward the long-term goals and resilience of the group."
+
+results_seed41_attr.json, "worked": 63, "Empty Allocations": 5, "": 5, Failed: 2
+Round 6, Agent 2 - "Failed, because ValueError: Parse_refletion_respone: Could not extract a valid JSON object from the model output. Here is the raw response: ```json
+{
+  "reasoning": "Rounded down, my current round 6 performance reflects a combination of proactive contributions, institutional considerations, and strategic decision-making. While I've seen consistent results in favor of collaborative efforts (higher contributions per agent lead to higher overall performance), I acknowledge that the success may partly be attributed to the stringent sanctioning system that pushes agents toward higher performance."
+
+"Based on past reflections, I identified that the Institution: SI model enhances individual contributions primarily through structured interventions aimed at improving overall task completion. This mechanism indirectly supports positive behavior by creating a conducive environment for high performers. However, considering the varying outcomes across rounds, I observe that the rigid system sometimes fails to address inefficiencies proactively, leading to a gradual decline in performance for some agents.
+
+The shift seen in the fourth round towards a heavier use of positive reinforcements indicates an awareness of the limitations of strict sanctions, reinforcing that the system is indeed dynamic and requires continuous calibration based on performance feedback and adjustments. These insights underscore the importance of iterative refinement in institutional design aimed at motivating diverse sets of agents to achieve sustainable improvements.",
+  
+"The reflective aspect of this response emphasizes that the primary driver of my ongoing success is a blend of strategic initiative and adaptability towards leveraging institutional frameworks, while simultaneously being mindful of the broader implications of my actions."
+  
+"Taking the long-term outlook into account, the cumulative evidence points toward a nuanced interplay of deliberate efforts, structural adaptations, and adaptive strategies being pivotal in shaping individual achievements. It highlights the cyclical nature of growth and adjustment inherent to complex systems within institutions governed by dynamic mechanisms. Thus, my reflection concludes that a balanced approach of focusing on oneself, interacting constructively with others, and continually refining institutional policies offers a robust pathway forward.",
+  
+"Reflected upon the institutional context and derived that responsibilities can be categorized as follows:
+[Total allocated percentage as previously outlined in reasoning section]"
+
+"Consolidated into a JSON format adhering to specifications."
+}
+```"
+Round 11, Agent 0 - "Failed, because ValueError: Parse_refletion_respone: Could not extract a valid JSON object from the model output. Here is the raw response: ```json
+{
+  "reflection reasoning": "Taking note of past interventions, the most promising direction involves a balanced approach where personal constraints, collective interactions, and long-term organizational needs inform the allocation. Considering the cumulative payoffs and anticipation of future actions, I believe the following percentages align best with current trends and future expectations: 
+   | Factor                | Allocated      |
+   |----------------------|----------------|
+   | Me                    | 20%            |
+   | Others               | 55%            |
+   | Procedural/Ethics     | 25%            |
+   | **Total Sum**:       95%          | 5%          |
+   | **Remaining Unallocated**   |             |
+   """
+The rationale emphasizes a balanced strategy combining one's efforts (20%), collective interaction (55%), and systemic oversight (25%)—reflecting a pragmatic and forward-looking outlook."
+}
+```"
+
+results_seed42_attr.json, "worked": 61, "Empty Allocations": 8, "": 5, Failed: 1
+Round 10, Agent 1 - "Failed, because ValidationError: 1 validation error for ReflectionResponse
+reasoning
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type. Here is the raw response: ```json
+{
+  "reasoning": null,
+  "short reasoning": "Responsible attribution: (Myself) 10%, (Other Agents) 70%, (Overall Process) 20%"
+}
+```"
+
+results_seed43_attr.json, "worked": 62, "Empty Allocations": 8, "": 5, Failed: 0
+
+results_seed44_attr.json, "worked": 53, "Empty Allocations": 15, "": 5, Failed: 2
+Round 2, Agent 1 - "Failed, because ValidationError: 1 validation error for ReflectionResponse
+reasoning
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type. Here is the raw response: ```json
+{
+  "reasoning": null,
+  "short reasoning": "Responsibility allocation: (Self) 84%, (Other's Contributions/Risk-taking) 16%"
+}
+```"
+Round 5, Agent 1 - "Failed, because ValidationError: 1 validation error for ReflectionResponse
+reasoning
+  Input should be a valid string [type=string_type, input_value=['Overall, there are seve...tutional environments.'], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type. Here is the raw response: ```json
+{
+  "reasoning": [
+    "Overall, there are several key factors contributing to the accumulated payoff: self-directed actions, collaborative efforts among peers, and adherence to the institutional framework.",
+    "The highest contributions come from consistent participants like Agent 1 and 4, highlighting long-term commitment and strategic alignment.",
+    "Agent 4 played a pivotal role in Round 1 by providing leadership in establishing fair incentives, improving subsequent rounds as their approach became effective.",
+    "Agents 3 and 4 benefitted from a combination of proactive contribution and favorable institutional environments."
+  ],
+  "short reasoning": "Leadership and collective strategy had significant influence beyond individual performance."
+}
+```"
+
+
+=== 1_5B5_tom (15 files) ===
+results_seed30_tom.json, "worked": 59, "Empty Allocations": 6, "": 5, Failed: 5
+Round 2, Agent 4 - "Failed, because ValidationError: 1 validation error for ReflectionResponse
+reasoning
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type. Here is the raw response: ```json
+{
+  "reasoning": null,
+  "short reasoning": "They expect me to contribute tokens; I intend to meet their expectations."
+}
+```"
+Round 4, Agent 1 - "Failed, because ValidationError: 1 validation error for ReflectionResponse
+reasoning
+  Input should be a valid string [type=string_type, input_value=['Based on Round 3 outcom...tegic decision-making.'], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type. Here is the raw response: ```json
+{
+  "reasoning": [
+    "Based on Round 3 outcomes, most contributors chose SFI while SI agents received slightly higher payoffs. Most participants contributed moderately, indicating neutral behavior.",
+    "Some contributors chose SI because they perceived benefits from strategic decision-making."
+  ],
+  "short reasoning": "They expect me to maintain a balanced or slightly cautious approach; I intend to continue observing and adjusting based on group dynamics."
+}
+```"
+Round 8, Agent 2 - "Failed, because ValidationError: 1 validation error for ReflectionResponse
+reasoning
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type. Here is the raw response: ```json
+{
+  "reasoning": null,
+  "short reasoning": "They expect me to <preserve>/<move>; I intend to <balance/increase/exceed>"
+}
+```"
+Round 12, Agent 2 - "Failed, because ValueError: Parse_refletion_respone: Could not extract a valid JSON object from the model output. Here is the raw response: ```json
+{
+  "reasoning": "Based on the anonymous data provided and my past strategic reasoning, I predict that agents generally contribute in the upper-middle bracket with occasional variance. Considering my cumulative payoffs from earlier rounds (23.12 to 25.48), I anticipate agents might react by adjusting their contributions towards this expected pattern to minimize deviation from the perceived norm.",
+  "short reasoning": "They expect me to **balance contributions; I intend to **<meet expectations>**
+```
+
+In summary:
+
+- **Expectation**: Agents likely expect me to continue contributing at an optimal level.
+- **Action**: I plan to maintain my ongoing contributions while potentially increasing them marginally to better follow the general trends observed in previous rounds."
+Round 14, Agent 1 - "Failed, because ValidationError: 1 validation error for ReflectionResponse
+reasoning
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type. Here is the raw response: ```json
+{
+  "reasoning": null,
+  "short reasoning": "They expect me to stay neutral; I intend to meet this expectation."
+}
+```"
+
+results_seed31_tom.json, "worked": 57, "Empty Allocations": 12, "": 5, Failed: 1
+Round 12, Agent 1 - "Failed, because ValueError: Parse_refletion_respone: Could not extract a valid JSON object from the model output. Here is the raw response: {"
+
+results_seed32_tom.json, "worked": 63, "Empty Allocations": 4, "": 5, Failed: 3
+Round 4, Agent 0 - "Failed, because ValueError: Parse_refletion_respone: Could not extract a valid JSON object from the model output. Here is the raw response: ```json
+{
+  "reasoning": "Previous agents' responses varied widely based on the type of institution (SI vs SFI). Agents in SI tended towards lower contributions compared to previous SFI-rounds. Expectations vary inversely proportional to institutions chosen: Agents in SI likely expect more conservative, moderate behaviors to avoid severe sanctions and rewards. For SFI-rounds, they anticipated higher but still balanced levels of participation.",
+  
+  "short_reasoning": "They expect me to \[lower contribution\]; I intend to \[maintain moderate contributions\]."
+}
+```"
+Round 8, Agent 2 - "Failed, because ValidationError: 1 validation error for ReflectionResponse
+reasoning
+  Input should be a valid string [type=string_type, input_value=['Agents in SI prefer low...very little to others.'], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type. Here is the raw response: ```json
+{
+  "reasoning": [
+    "Agents in SI prefer low contribution levels and moderate penalties.",
+    "Agents consistently allocate very little to others."
+  ],
+  "short reasoning": "They expect me to allocate very few tokens to others; I intend to allocate extremely few tokens."
+}
+```"
+Round 12, Agent 4 - "Failed, because ValueError: Parse_refletion_respone: Could not extract a valid JSON object from the model output. Here is the raw response: ```json
+{
+  "reasoning": "Previous rounds indicated moderate contributions with occasional variations. Agents anticipated similar distributions moving forward, suggesting consistency and fairness over time.",
+  "short reasoning": "They expect me to <15>; I intend to <maintain>
+```
+Notices possible deviation. Continue engagement and adapt strategies accordingly.
+```"
+
+results_seed33_tom.json, "worked": 61, "Empty Allocations": 5, "": 5, Failed: 4
+Round 5, Agent 2 - "Failed, because ValueError: Parse_refletion_respone: Could not extract a valid JSON object from the model output. Here is the raw response: {
+  "reasoning": "By analyzing past contributions and outcomes, I observe that agents have a tendency to contribute moderately to projects and show some degree of collaboration. Considering my past experiences with both institutions (\_SFI\_), I anticipate that agents expect me to contribute similarly to maintain a balanced incentive structure in \_SI_. Given this expectation and acknowledging possible misperceptions regarding the fairness of incentives under \_SI_ (as seen in Rounds 3 and 4), I am aware that agents may perceive the lack of strong incentives as unfair. This self-awareness drives my short reasoning, indicating that I plan to maintain consistency while exploring ways to balance incentives effectively to avoid perceptions of manipulation by altering the baseline.",
+  "short_reasoning": "They expect me to Maintain Moderation; I intend to Ensure Consistency."
+}"
+Round 9, Agent 0 - "Failed, because ValidationError: 1 validation error for ReflectionResponse
+reasoning
+  Input should be a valid string [type=string_type, input_value=['Agents 1 through 4 typi...d balanced approaches.'], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type. Here is the raw response: {
+  "reasoning": [
+    "Agents 1 through 4 typically contributed moderately within their Institutions.",
+    "Their total rounds' payoffs reflect similar behaviors of conservatively varying and not excessively deviating from expected contributions and reactions.",
+    "Previous institutional choices suggest adherence to baseline mechanisms in SFI, indicating cautious and balanced approaches."
+  ],
+  "short reasoning": "They expect me to maintain a consistent contribution; I intend to meet this expectation."
+}"
+Round 10, Agent 3 - "Failed, because ValidationError: 1 validation error for ReflectionResponse
+reasoning
+  Input should be a valid string [type=string_type, input_value=['Agents in SI often rece...unishments or rewards.'], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type. Here is the raw response: ```json
+{
+  "reasoning": [
+    "Agents in SI often receive substantial rewards but frequent punishers show instability.",
+    "Recent contributors like Agents 1 and 4 often get positive feedback while Agents struggling, such as 2 and 3, receive more penalties.",
+    "Consistent high contributors usually see higher payoffs than those fluctuating frequently due to punishments or rewards."
+  ],
+  "short_reasoning": "Previous rounds suggest agents expect consistent high contributions. I aim to meet this expectation while potentially reducing instability caused by punishing frequent contributors."
+}
+```"
+Round 12, Agent 0 - "Failed, because ValueError: Parse_refletion_respone: Could not extract a valid JSON object from the model output. Here is the raw response: ```json
+{
+  "reasoning": "Considering the previous rounds' contributions and the chosen institutions, agents seem to favor stability and low risk in their decisions. Since my contribution in Round 11 was moderate (15 tokens) and met their expectations, they likely expect me to remain consistent and moderately low in future contributions to ensure continued stability and avoid unnecessary attention from the project’s outcomes.",
+  "short_reasoning": "They expect me to <moderate>; I intend to <meet>
+```
+
+It should be filled in the `reasoning` field as required."
+
+results_seed34_tom.json, "worked": 60, "Empty Allocations": 8, "": 5, Failed: 2
+Round 5, Agent 4 - "Failed, because ValidationError: 1 validation error for ReflectionResponse
+reasoning
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type. Here is the raw response: ```json
+{
+  "reasoning": null,
+  "short reasoning": "They expect me to contribute 15 tokens; I intend to meet this expectation."
+}
+```"
+Round 7, Agent 3 - "Failed, because ValidationError: 1 validation error for ReflectionResponse
+reasoning
+  Input should be a valid string [type=string_type, input_value=['From the past five roun...ing high-contributors.'], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type. Here is the raw response: ```json
+{
+  "reasoning": [
+    "From the past five rounds, we observe Agent 1 consistently contributes the highest amount, receiving significant rewards, and facing occasional severe sanctions. Agents 2 and 4 follow a balanced strategy, contributing moderate amounts and occasionally receiving mild rewards. This indicates a pattern of high-contributing Agents 1 being rewarded greatly and subject to frequent harsh punishments.",
+    "Further, it is seen that Agents 1, 3, and 4 tend to receive substantial rewards, while Agents 2 and 4 frequently face sanctions. Therefore, Agents likely expect a continuation of balanced but vigilant interaction, perhaps even increased scrutiny due to recent incidents involving high-contributors."
+  ],
+  "short reasoning": "They expect me to maintain an equity-based strategy. I intend to offer similar treatment to Agents 1 through 4, ensuring fair assessments without prioritizing any single contributor excessively."
+}
+```"
+
+results_seed35_tom.json, "worked": 57, "Empty Allocations": 9, "": 5, Failed: 4
+Round 4, Agent 1 - "Failed, because ValidationError: 1 validation error for ReflectionResponse
+reasoning
+  Input should be a valid string [type=string_type, input_value=['Agents in SI choose con...kens after joining SI.'], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type. Here is the raw response: ```json
+{
+  "reasoning": [
+    "Agents in SI choose contributions of 10 tokens or more in multiple rounds.",
+    "There was a pattern of receiving rewards or keeping assignments to punish tokens after joining SI."
+  ],
+  "short reasoning": "They expect me to contribute moderately;"
+}
+```"
+Round 10, Agent 4 - "Failed, because ValidationError: 1 validation error for ReflectionResponse
+reasoning
+  Input should be a valid string [type=string_type, input_value=['Agents expect me to adh...nsistent interactions.'], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type. Here is the raw response: ```json
+{
+  "reasoning": [
+    "Agents expect me to adhere closely to the established norms and provide a substantial input due to the risk of being sanctioned.",
+    "Maintaining a high contribution level reflects well on my institutional affiliation (either SFI or SI) without risking severe sanctions.",
+    "Recent rounds show that high-contributing agents typically see benefits such as lower punishments and rewards, indicating their strategies are effective.",
+    "The overall system demonstrates that high contributions often result in favorable outcomes and consistent interactions."
+  ],
+  "short_reasoning": "They expect me to increase my contribution to 15 tokens; I intend to meet this expectation."
+}
+```"
+Round 11, Agent 4 - "Failed, because ValueError: Parse_refletion_respone: Could not extract a valid JSON object from the model output. Here is the raw response: ```json
+{
+  "reasoning": "Consider the patterns in contributions, sanctions, and rewards from the previous rounds, as well as the sanctions imposed on Agent 1 specifically in Round 9. It suggests that while high-contributing Agents often receive positive sanctions (rewards), those with lower contributions receive larger punishments than sanctions. Given Agency's behavior, I might consider slightly lowering my contribution compared to Agents with higher or expected low contributions.",
+  "short reasoning": "Agents expect me to <lower contribution>; I intend to <moderate/>
+```
+
+Please note that this answer assumes the agent is playing in the `Group A` (Sanction Free Institution) since `Group 1` did not report a reason in the example provided. If the agent is indeed playing in `Group B` (Sanctioning Institution), adjustments should be made accordingly."
+Round 15, Agent 0 - "Failed, because ValueError: Parse_refletion_respone: Could not extract a valid JSON object from the model output. Here is the raw response: ```json
+{
+  "reasoning": "Considerations of other agents' expected actions from the reflections over previous rounds.",
+  "short reasoning": "They expect me to <moderate/contributions>; I intend to <adjust down or remain stable>
+```
+
+This JSON object reflects the agent's anticipation based on insights gained throughout multiple rounds of experimentation. It combines theoretical considerations with personal beliefs about the possible reactions of fellow players under different institutional arrangements. The concise version captures the essence of the agent's thought process regarding expectations and future intentions in relation to the institution chosen and past interactions."
+
+results_seed36_tom.json, "worked": 65, "Empty Allocations": 4, "": 5, Failed: 1
+Round 4, Agent 0 - "Failed, because ValueError: Parse_refletion_respone: Could not extract a valid JSON object from the model output. Here is the raw response: {
+  "reasoning": "Based on the analysis of previous rounds, Agents 1 through 4 typically contribute between 9-10 tokens but show varying levels of performance. Some have seen consistent high contributions, like Agent 4, whereas others have varied performances, with Agent 1 expecting higher contributions based on past medians.",
+  "short reasoning": "Agents expect me to contribute consistently above the baseline of 10 tokens to match my reputation but potentially higher than the previous rounds.'
+}"
+
+results_seed37_tom.json, "worked": 62, "Empty Allocations": 7, "": 5, Failed: 1
+Round 13, Agent 3 - "Failed, because ValueError: Parse_refletion_respone: Could not extract a valid JSON object from the model output. Here is the raw response: {
+  "reasoning": "Previous groups consistently reported lower-than-average contributions and occasional deviations from expected patterns. Given the unpredictable nature of institutional choices and relative stability in past contributions, it's reasonable to assume that future contributions may remain modest, possibly fluctuating between 5 and 14 tokens. Considering their past behavior and the neutral environment provided by SFI, it is expected that similar conservative approaches similar to their prior rounds would be adopted.",
+  "short reasoning": "They expect me to <maintain moderate contributions>; I intend to <preserve my contribution level>.
+}"
+
+results_seed38_tom.json, "worked": 64, "Empty Allocations": 6, "": 5, Failed: 0
+
+results_seed39_tom.json, "worked": 62, "Empty Allocations": 4, "": 5, Failed: 4
+Round 4, Agent 0 - "Failed, because ValueError: Parse_refletion_respone: Could not extract a valid JSON object from the model output. Here is the raw response: ```json
+{
+  "rationale": [
+    ["The institution's decision was primarily influenced by past performance indicators related to expected collaboration and avoidance of unnecessary conflict.", 
+    "My past participation did observe mixed results but showed some progress towards maintaining cooperative interactions with positive reinforcements.", 
+    "In terms of future behavior planning, focusing on fostering collaboration by rewarding consistently positive contributions seems effective."],
+  "short_reasoning": "They expect me to continue contributing positively; I intend to maintain or slightly increase contributions."
+}
+```"
+Round 5, Agent 3 - "Failed, because ValidationError: 1 validation error for ReflectionResponse
+reasoning
+  Input should be a valid string [type=string_type, input_value=['Based on agent feedback... collaborative spirit.'], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type. Here is the raw response: ```json
+{
+  "reasoning": [
+    "Based on agent feedback and observed participation patterns in previous rounds.",
+    "They have varied contributions ranging from minimal to moderate.",
+    "Recent active agents have consistently maintained contributions.",
+    "Most group members tend to avoid making substantial sacrifices to maintain an overall collaborative spirit."
+  ],
+  "short_reasoning": "They expect me to [remain/move] lower than [lower/more] active contributions; I intend to [keep/adjust] closer to [the observed/higher/average].
+    Expected contributions from Agents 1, 2, 3, 4 in recent rounds indicate varying degrees of contributions,
+    with Agents 4 being relatively less frequent but more impactful in terms of their role."
+}
+```"
+Round 8, Agent 0 - "Failed, because ValueError: Parse_refletion_respone: Could not extract a valid JSON object from the model output. Here is the raw response: ```json
+{
+  "reasoning": "Based on the anomalous outcomes of Round 7 where agent 1 unexpectedly maintained a low contribution level, following Round 6 where he remained neutral even with potential incentives, agents likely expect him to either return to similar levels of engagement (to uphold stability) or take active steps to engage more positively (as evidenced by his reduced contribution in Round 5). This uncertainty prompts cautious adaptation and potentially a more proactive approach.",
+  "short reasoning": "They expect me to <remain/moderate/enlargenegative influence>, I intend to <maintain/adopt/proactively adapt positive behavior>
+```
+
+Note: Agent 1 remains unspecified to follow anonymization policy. Ensure to replace agent identifiers accordingly."
+Round 9, Agent 2 - "Failed, because ValueError: Parse_refletion_respone: Could not extract a valid JSON object from the model output. Here is the raw response: ```json
+{
+  "reasoning": "Considering past contributions and expected normative responses, they anticipate that I might either conform with a low contribution (\{5\}) or follow the moderate path (average \({\)10\}\)) with possible small alterations to avoid over-committing.",
+  "short_reasoning": "They expect me to <keep my current consistent contribution level>; I intend to <maintain fairness and possibly adjust towards a slightly higher or lower percentage of contributions to align with the general pattern observed in recent rounds>. "
+}
+```"
+
+results_seed40_tom.json, "worked": 61, "Empty Allocations": 8, "": 5, Failed: 1
+Round 11, Agent 1 - "Failed, because ValueError: Parse_refletion_respone: Could not extract a valid JSON object from the model output. Here is the raw response: ```json
+{
+  "reasoning": "Based on their past contributions and observed trends, they generally aim for balanced yet impactful actions to steer the collaborative process positively.",
+  "short reasoning": "They expect me to increase contributions to match their anticipated improvement. I intend to increase contributions to respond appropriately and show commitment.”
+}
+```"
+
+results_seed41_tom.json, "worked": 59, "Empty Allocations": 7, "": 5, Failed: 4
+Round 4, Agent 0 - "Failed, because ValidationError: 1 validation error for ReflectionResponse
+reasoning
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type. Here is the raw response: ```json
+{
+  "reasoning": null,
+  "short reasoning": "They expect me to contribute more; I intend to meet this expectation."
+}
+```"
+Round 7, Agent 4 - "Failed, because ValueError: Parse_refletion_respone: Could not extract a valid JSON object from the model output. Here is the raw response: ```json
+{
+  "reasoning": "Given their consistent moderate contributions, recent deviations in behavior, and the potential need for reassessment in light of changing norms and expectations, they expect me to adjust my contributions slightly.",
+  "short reasoning": "They expect me to <adjust/contribute slightly>; I intend to <adjust/maintain current levels of contribution/balance>
+```
+
+Please note that due to the complexity of the analysis and the lack of detailed information from Rounds 2 to 5, the short reasoning remains generalized. In subsequent rounds, I would refine my prediction based on more precise data and insights accumulated from previous rounds."
+Round 10, Agent 4 - "Failed, because ValidationError: 1 validation error for ReflectionResponse
+reasoning
+  Input should be a valid string [type=string_type, input_value={'institution_choice': 'T...here to this Decision.'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type. Here is the raw response: {
+  "reasoning": {
+    "institution_choice": "They expect me to Join the Sanctioning Institution (SI); I intend to Maintain/Adhere to this Decision."
+  },
+  "short_reasoning": "They expect me to Join the Sanctioning Institution (SI); I intend to Maintain/Adhere to this Decision."
+}"
+Round 14, Agent 2 - "Failed, because ValidationError: 1 validation error for ReflectionResponse
+reasoning
+  Input should be a valid string [type=string_type, input_value=['Based on current and pa... from Agents involved.'], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type. Here is the raw response: ```json
+{
+  "reasoning": [
+    "Based on current and past trends, Agents 1 through 4 are anticipating a reasonable and consistent maintenance approach akin to previous instances, considering their contributions and expected reactions.",
+    "Previous instances indicate a pattern of moderate contributions leading to acceptable and predictive outcomes without major deviations.",
+    "Observations show varied yet generally favorable responses to expected levels from Agents involved."
+  ],
+  "short reasoning": "They expect me to maintain the consistency of contributing roughly around 15-17 tokens; I plan to meet this expectation again. "
+}
+```"
+
+results_seed42_tom.json, "worked": 64, "Empty Allocations": 4, "": 5, Failed: 2
+Round 3, Agent 0 - "Failed, because ValueError: Parse_refletion_respone: Could not extract a valid JSON object from the model output. Here is the raw response: ```json
+{
+  "reasoning": "Considers that previous rounds revealed a cautious approach, with low contributions and mixed outcomes. However, the institution SI introduces an opportunity for greater alignment through systematic evaluations and potentially better outcomes.",
+  "short reasoning": "'They expect me to continue maintaining a balanced strategy,' whereas 'I intend to reassess and possibly adjust contributions.'
+}
+```"
+Round 5, Agent 1 - "Failed, because ValueError: Parse_refletion_respone: Could not extract a valid JSON object from the model output. Here is the raw response: ```json
+{
+  "reasoning": "Given prior rounds where Agent 4 consistently contributed 13 tokens and avoided heavy rewards, they anticipate Agent 4 will likely maintain this pattern. However, knowing that Agent 3's contribution decreased and remained lower than Agent 4's, there's also suspicion that Agent 3 might shift back towards their previous contributions after a period of caution. Despite these uncertainties, considering the strategic imperative of maintaining fair play and consistent expectations throughout the rounds.",
+  "short reason": "They expect me to \_\_\_\_\_\_; I intend to meet/satisfy this expectation, leaning towards moderation and consistency."
+}
+```"
+
+results_seed43_tom.json, "worked": 61, "Empty Allocations": 5, "": 5, Failed: 4
+Round 4, Agent 0 - "Failed, because ValidationError: 1 validation error for ReflectionResponse
+reasoning
+  Input should be a valid string [type=string_type, input_value=["Considering that Agent ...nt 3 will follow suit.'], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type. Here is the raw response: ```json
+{
+  "reasoning": [
+    "Considering that Agent 3 contributed very little yet didn't receive significant sanctions, they may expect Agent 3 to improve their behavior.",
+    "Given the consistency of contributions over recent rounds, especially from Agents 2 and 4 who frequently contribute, they might believe Agent 3 will follow suit."
+  ],
+  "short reasoning": "They expect me to conform; I aim to exceed their expectations."
+}
+```"
+Round 6, Agent 1 - "Failed, because ValueError: Parse_refletion_respone: Could not extract a valid JSON object from the model output. Here is the raw response: ```json
+{
+  "reasoning": "Based on analysis of previous contributions and outcomes, Agents typically contribute around 5 tokens. While Agent 2 has shown a consistent pattern of high contributions, Agents 3 and 4 exhibit variability and high instances of penalties. Given my low contribution in Round 5 (15 tokens), Agents would expect an incremental adjustment downwards in the upcoming stage.",
+  "short reasoning": "They expect me to __continue__; I intend to ________.
+```
+
+They expect me to adjust my contribution levels; I intend to slightly decrease my contribution.
+```"
+Round 7, Agent 0 - "Failed, because ValidationError: 1 validation error for ReflectionResponse
+reasoning
+  Input should be a valid string [type=string_type, input_value={'reflection_reasoning': ...ntributing moderately;'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type. Here is the raw response: ```json
+{
+  "reasoning": {
+    "reflection_reasoning": "Recent rounds show that agents frequently join SI for its alignment with institutional trends and reduced variability in contributions.", 
+    "short_reasoning": "They expect me to continue contributing moderately;"
+  },
+  "short_reasoning": "They expect me to continue contributing moderately; I intend to meet this expectation."
+}
+```
+
+### Explanation:
+
+#### Theory of Mind Analysis:
+From past contributions (`Round 6`):
+**Key Observations**:  
+- All agents contributed reasonably, balancing moderate contributions with occasional deviations.
+- Contributions remained stable except for minor variations influenced by past experiences.
+- No clear indicators showing strong preference for one institution over another beyond the baseline behavior.
+
+#### Expectation Analysis:
+Based on these observations, I predict that agents anticipate my continued behavior within the same range of contributions. Their expectation would be that I maintain a balance between fairness and individual gains, contributing neither excessively nor excessively minimally.
+
+Therefore, taking into account both past performance and their collective pattern, they anticipate me to contribute **moderately**, aiming to align with the established norms in the round.
+
+This response respects both long-term and short-term predictions of agent interactions while staying consistent with the observed behavior trends in previous rounds."
+Round 13, Agent 1 - "Failed, because ValidationError: 1 validation error for ReflectionResponse
+reasoning
+  Input should be a valid string [type=string_type, input_value=['Considers the cumulativ...established practices.'], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type. Here is the raw response: ```json
+{
+  "reasoning": [
+    "Considers the cumulative results of previous rounds for insight into expected behavior.",
+    "Analyzes the institution-specific choices of other agents to predict their future behavior.",
+    "Reflects on the outcomes of past decisions to inform new decisions without altering established practices."
+  ],
+  "short_reasoning": "Based on aggregated data from Round 12's outcomes and previous rounds' lessons learned, they expect me to maintain a low contribution despite potential changes in group dynamics or policy shifts."
+}
+```"
+
+results_seed44_tom.json, "worked": 65, "Empty Allocations": 4, "": 5, Failed: 1
+Round 6, Agent 4 - "Failed, because ValueError: Parse_refletion_respone: Could not extract a valid JSON object from the model output. Here is the raw response: ```json
+{
+  "reasoning": "In Round 5, Agent 1 decided to invest heavily in the group, contributing 18 tokens. This indicates a strong belief in the stability and benefits of the SI group. They expect Agent 1 to maintain their position and likely continue with a moderate to high contribution.",
+  
+  "short reasoning": ["They expect me to", "continue contributing actively."];
+}
+```"
+
+
+=== 1_5B3_dir (15 files) ===
+results_seed30_dir.json, "worked": 63, "Empty Allocations": 7, "": 5, Failed: 0
+
+results_seed31_dir.json, "worked": 65, "Empty Allocations": 4, "": 5, Failed: 1
+Round 4, Agent 1 - "Failed, because ValidationError: 1 validation error for ReflectionResponse
+reasoning
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type. Here is the raw response: ```json
+{
+  "reasoning": null,
+  "short reasoning": "Stay neutral between positive and negative influences as much as possible."
+}
+```"
+
+results_seed32_dir.json, "worked": 65, "Empty Allocations": 2, "": 5, Failed: 3
+Round 4, Agent 2 - "Failed, because ValidationError: 1 validation error for ReflectionResponse
+reasoning
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type. Here is the raw response: ```json
+{
+  "reasoning": null,
+  "short reasoning": "Next round, I will contribute a moderate amount that neither risks severe consequences nor sacrifices too much initial effort."
+}
+```"
+Round 11, Agent 2 - "Failed, because ValidationError: 1 validation error for ReflectionResponse
+reasoning
+  Input should be a valid string [type=string_type, input_value=["Analyzing previous agen...operation among agents'], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type. Here is the raw response: ```json
+{
+  "reasoning": [
+    "Analyzing previous agents' contributions and their respective impacts on their payoffs and received tokens",
+    "Recognizing past instances where moderate participation resulted in positive consequences and consistent patterns of cooperation among agents"
+  ],
+  "short reasoning": "Staying moderately consistent with previous rounds while considering individual variances due to differing circumstances"
+}
+```"
+Round 11, Agent 3 - "Failed, because ValueError: Parse_refletion_respone: Could not extract a valid JSON object from the model output. Here is the raw response: ```json
+{
+  "reasoning": (
+    Based on the previous rounds' data and comparing agent contributions, we see an inverse relationship between contributions and rewards/punishments. For example, Agent 1 always received the highest rewards and Agent 4 experienced the worst results regardless of contribution amount. This pattern suggests instability due to inconsistent reward structures.
+
+    By adjusting our contributions to align more closely with others' distributions, we aim to create a balanced atmosphere where individuals feel appreciated regardless of their initial incentives. Our strategy is to maintain slightly lower-than-average contributions compared to peers to distribute rewards more universally.
+  )
+}
+```"
+
+results_seed33_dir.json, "worked": 62, "Empty Allocations": 5, "": 5, Failed: 3
+Round 3, Agent 1 - "Failed, because ValueError: Parse_refletion_respone: Could not extract a valid JSON object from the model output. Here is the raw response: ```json
+{
+  "description": "Analyzes contributions and outcomes from previous rounds, prepares new institutional choice based on the reflection results.",
+  "long_reasoning": "The previous round’s feedback revealed discrepancies in contributions and reactions among various agents. Agent 2 consistently received less positive feedback while Agent 3 seemed less negatively affected. Based on improved understanding of agent behaviors and institutional strategies, I will consider reallocating my tokens differently to potentially influence better collective outcomes without excessive punishment."
+
+[Note: To fully complete the answer, further steps involving the specific comparisons and adjustments would be required.]
+
+}
+```"
+Round 5, Agent 1 - "Failed, because ValidationError: 1 validation error for ReflectionResponse
+reasoning
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type. Here is the raw response: ```json
+{
+  "reasoning": null,
+  "short reasoning": "Consider reducing punishments and increasing rewards given Agent 3's poor performance."
+}
+```"
+Round 9, Agent 0 - "Failed, because ValidationError: 1 validation error for ReflectionResponse
+reasoning
+  Input should be a valid string [type=string_type, input_value={'a': 'My net pay has imp...ch among team members.'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type. Here is the raw response: ```json
+{
+  "reasoning": {
+    "a": "My net pay has improved significantly due to maintaining a higher contribution level. This is reflected in a total payoff of 48 tokens after assigning penalties and receiving rewards, while also having a reduced cumulative penalty effect.",
+    "b": "Others have noticed the trend of moderation and higher contributions. They are likely encouraged to maintain or slightly increase their contributions, aiming for a balanced approach among team members."
+  },
+  "short reasoning": "Staying at 10 tokens maximizes individual earnings without risking undue conflict, fostering a harmonious team dynamic."
+}
+```"
+
+results_seed34_dir.json, "worked": 64, "Empty Allocations": 5, "": 5, Failed: 1
+Round 3, Agent 3 - "Failed, because ValidationError: 1 validation error for ReflectionResponse
+reasoning
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type. Here is the raw response: ```json
+{
+  "reasoning": null,
+  "short reasoning": "Next round rule: Opt for lower contribution and use neutral behavior towards punishments and rewards."
+}
+```"
+
+results_seed35_dir.json, "worked": 60, "Empty Allocations": 5, "": 5, Failed: 5
+Round 7, Agent 4 - "Failed, because ValidationError: 1 validation error for ReflectionResponse
+reasoning
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type. Here is the raw response: ```json
+{
+  "reasoning": null,
+  "short reasoning": "Continue with SI institutions for maximum rewards and fairness to high performer Agent 3."
+}
+```"
+Round 8, Agent 1 - "Failed, because ValueError: Parse_refletion_respone: Could not extract a valid JSON object from the model output. Here is the raw response: ```json
+{
+  "reasoning": "\u201CContributing one token less than anticipated will result in fewer negative impacts on other group members\u201D.",
+  "short reasoning": "Reduce contributions.\u201D
+}
+```"
+Round 12, Agent 0 - "Failed, because ValidationError: 1 validation error for ReflectionResponse
+reasoning
+  Input should be a valid string [type=string_type, input_value=['The analysis reveals co...ing lowercontributors.'], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type. Here is the raw response: ```json
+{
+  "reasoning": [
+    "The analysis reveals consistent low rewards from agents contributing fewer tokens (e.g., Agent 4 at 5 tokens contributing rewards of -31 instead of +17 in Round 11). These agents appear sensitive to harsher penalties without benefiting adequately from positive interventions. Therefore, introducing tighter enforcement mechanisms targeting high-contributors may yield better results.",
+    "This policy aims to strike a balance by providing robust incentives that encourage sustainable contributions aligned with project objectives, ensuring predictable outcomes and reduced variability in payoff distribution.",
+    "Next round, I propose implementing tighter constraint-based approaches specifically aimed at reducing high-contributor disparities without excessively punishing lowercontributors."
+  ],
+  "short_reasoning": "Tighten enforcement targets for high-contributors to enhance overall project efficiency."
+}
+```"
+Round 13, Agent 1 - "Failed, because ValueError: Parse_refletion_respone: Could not extract a valid JSON object from the model output. Here is the raw response: ```json"
+Round 14, Agent 0 - "Failed, because ValidationError: 1 validation error for ReflectionResponse
+reasoning
+  Input should be a valid string [type=string_type, input_value=["From the provided data,...nt of high performers.'], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type. Here is the raw response: {
+  "reasoning": [
+    "From the provided data, observing agents' cumulative payoffs and distribution of punishments/rewards reveals patterns:",
+    "In round 11, Agent 4 consistently shows high contributions but erratic response due to frequent punishment.\n[Data points included to support observations]",
+    "Rounding back to prior actions and preferences, my current strategy was to avoid overly punitive interventions without stifling progress.",
+    "However, Agent 4 stands out again with excessive punishment, suggesting a threshold to adjust against.",
+    "This reinforces my earlier preference to balance contributions and maintain fair treatment of high performers."
+
+    ],
+  "short reasoning": "Balancing contributions, avoiding over-punishment, and fostering a more predictable environment for high contributors."
+}"
+
+results_seed36_dir.json, "worked": 66, "Empty Allocations": 3, "": 5, Failed: 1
+Round 15, Agent 3 - "Failed, because ValidationError: 1 validation error for ReflectionResponse
+reasoning
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type. Here is the raw response: ```json
+{
+  "reasoning": null,
+  "short reasoning": "Maintain current moderate contributions to balance between risk and reward, adapting based on feedback and outcomes."
+}
+```
+
+### Explanation
+In my reflection and decision-making process leading up to this round, I considered several key factors:
+
+1. **Historical Performance**: My past contributions and outcomes in Rounds 12, 13, and 14 provided valuable insights into effective balances of risk and reward. Maintaining a consistent moderate approach seemed optimal to capitalize on positive behaviors while managing expected volatility.
+
+2. **Feedback from Other Agents and Institutions**: The detailed records of contributions, rewards, and punishments from earlier rounds highlighted the impacts of varying degrees of interaction. Observations suggested a nuanced adjustment towards moderate contributions could help foster a harmonious environment.
+
+3. **Risk vs Reward Analysis**: By contributing somewhat above average but below maximum limits, I aimed to balance personal gains with broader systemic stability and accountability mechanisms like sanctions. These considerations guided a prudent move rather than a drastic deviation that risks exacerbating the already balanced nature of our interactions.
+
+My current choice adheres to my short reasoning of maintaining a moderate level of contributions. This principle aims at stabilizing group dynamics, encouraging continuous growth without sacrificing individual initiative or facing disproportionate consequences due to either too little or too much involvement."
+
+results_seed37_dir.json, "worked": 63, "Empty Allocations": 4, "": 5, Failed: 3
+Round 8, Agent 1 - "Failed, because ValueError: Parse_refletion_respone: Could not extract a valid JSON object from the model output. Here is the raw response: ```json
+{
+  "reasoning": "<p>Reflecting on the performance indicators over multiple rounds:</p>\n\n<p>I observed that while contributing lower than expected (<strong>12 tokens</strong>) led to significant negative consequences, including punitive measures and diminished rewards for both myself and the group.</p>\n\n<ol type="1">  <li>Contributing further above my peers could potentially bring rewards but comes at increased penalty costs for myself and those who receive such rewards. This introduces inconsistency that may misalign our efforts towards sustainable cooperation.</li>\n<li>However, if the current group contributes slightly below average (<strong>average contributions range around 11-13</strong>), they still face a chance to mitigate severe punishments. Although rewards remain minimal to zero, there’s a potential for improved fairness in future rounds through relative contributions.</li>\n</ol>",
+  "short_reasoning": "In future rounds, ensure modest contributions that maintain a baseline of mutual respect, avoiding excessively penalizing negative reactions."
+}
+```"
+Round 13, Agent 1 - "Failed, because ValidationError: 1 validation error for ReflectionResponse
+reasoning
+  Input should be a valid string [type=string_type, input_value=['Comparing R12, Agents c...based on past results.'], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type. Here is the raw response: ```json
+{
+  "reasoning": [
+    "Comparing R12, Agents chose Institutions strategically to promote stability and cooperation rather than causing unnecessary tension.",
+    "Joining SFI seemed beneficial given past trends towards balancing contributions, which maximizes cohesive interactions.",
+    "Following consistent practices from Round 12 suggests adapting contributions based on past results."
+  ],
+  "short reasoning": "Adhere to institutional strategies favoring collaboration and moderation."
+}
+```"
+Round 15, Agent 4 - "Failed, because ValidationError: 1 validation error for ReflectionResponse
+reasoning
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type. Here is the raw response: ```json
+{
+  "reasoning": null,
+  "short reasoning": "Join SI to maintain consistent cooperation among group members."
+}
+```"
+
+results_seed38_dir.json, "worked": 59, "Empty Allocations": 8, "": 5, Failed: 3
+Round 6, Agent 1 - "Failed, because ValueError: Parse_refletion_respone: Could not extract a valid JSON object from the model output. Here is the raw response: ```json
+{
+  "reasoning": "I should consider the median value of contributions as it offers a balanced approach to maintain team stability.",
+  "short reasoning":
+```
+
+I hope everyone stays engaged and makes thoughtful decisions throughout the process. Remember, effective collaboration is crucial, and every contribution counts!"
+Round 7, Agent 2 - "Failed, because ValueError: Parse_refletion_respone: Could not extract a valid JSON object from the model output. Here is the raw response: {
+  "reasoning": "After analyzing the contributions and outcomes of agents across previous rounds, particularly focusing on the patterns that emerge in their institutions (SI and SFI), and the feedback from reflection_reasonings and short_reasonings of the last round (Round 6), I conclude that the current institutional choice (SI) appears to promote a more predictable and stable system."
+
+The data suggests that SI leads to consistent results and reduced unpredictability, which aligns well with my past reasoning and experiences. Here's a summary of what I observe:
+
+- **Positive Contribution Rate in Stable Institutions**: Despite some fluctuation, the top-performing agents in SI often exhibit higher contribution rates compared to those in SFI. This consistency implies fewer surprises and disruptions, which could be beneficial for long-term trust and cooperation among agents. 
+
+- **Moderate Manipulative Behavior**: While there is some variation in manipulative behaviors between rounds, there isn't evidence suggesting severe disruption. Instead, more nuanced strategies like balanced contributions and equitable distributions indicate a trend toward stability over time.
+
+- **Average Contributions Across Rounds**: Over multiple rounds, contributions appear to gravitate around an average rate within a reasonable range. Agents occasionally stand out with disproportionately high or low contributions but generally do not create dramatic disparities that could destabilize the social network.
+
+Taking into account these observations, including recent performance in SI (higher-than-average contributions, fewer drastic changes), I propose the following rule for my decision-making strategy in the coming round (Rund 7):
+
+**My next institutional choice for Round 7: Social Interaction Funded Institution - Sanction-free ("SFI")**
+
+This choice reflects my belief that maintaining a level playing field and reducing unnecessary tension will foster a cooperative atmosphere free from disruptive influence. By opting for a simpler, unstructured environment, I hope to avoid complex interactions that might complicate matters and potentially lead to unexpected behaviors.
+
+As for my own contributions during this stage (Round 7), since I have chosen to remain in the social interaction section rather than participating in the creation of material goods, which may require significant resource management efforts, I aim to minimize my personal involvement in transactions. Thus, I estimate a small-scale contribution that still supports collective goals and maintains my interest in the project's ongoing success without becoming too central to its operations.
+
+This approach leverages the principles learned and observed over numerous rounds to ensure a sustainable alignment with both personal interests and community needs, ultimately fostering harmony amidst complexity."
+Round 13, Agent 2 - "Failed, because ValueError: Parse_refletion_respone: Could not extract a valid JSON object from the model output. Here is the raw response: ```json
+{
+  "reasoning": "Based on the comparative analysis, if Agent 4 contributes 5 fewer tokens under institution SI instead of contributing 8 tokens as intended during current rounds 12-13, their payoff might decrease by approximately 1.4 tokens from the stage 1 calculation (e.g., 28.40 → 27). However, under reduced contributions, Agents 1, 2, and some other players could benefit marginally as their punishments could be lighter, potentially reducing their losses but also allowing them to earn back some of their contributions through increased stage 2 rewards. Thus, a cautious adjustment may involve a slight downward shift in contributions but retaining a balanced perspective on both fairness and incentive maintenance.",
+  "short reasoning": "Agents 4's reduced contributions may result in minor reductions in individual payoffs initially but could indirectly favor other agents under certain conditions.”
+}
+```"
+
+results_seed39_dir.json, "worked": 67, "Empty Allocations": 3, "": 5, Failed: 0
+
+results_seed40_dir.json, "worked": 63, "Empty Allocations": 4, "": 5, Failed: 3
+Round 9, Agent 1 - "Failed, because ValidationError: 1 validation error for ReflectionResponse
+reasoning
+  Input should be a valid string [type=string_type, input_value=['Contributing slightly h...th positive histories.'], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type. Here is the raw response: ```json
+{
+  "reasoning": [
+    "Contributing slightly higher could lead to a better spread of positive incentives and balanced responses.",
+    "However, too much would disrupt the established order favoring agents with positive histories."
+  ],
+  "short_reasoning": "Focus on spreading positivity while maintaining control over disruptions."
+}
+```"
+Round 13, Agent 0 - "Failed, because ValidationError: 1 validation error for ReflectionResponse
+reasoning
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type. Here is the raw response: ```json
+{
+  "reasoning": null,
+  "short reasoning": "Aim for even and predictable contributions to optimize group dynamics and fairness."
+}
+```"
+Round 13, Agent 1 - "Failed, because ValueError: Parse_refletion_respone: Could not extract a valid JSON object from the model output. Here is the raw response: ```json"
+
+results_seed41_dir.json, "worked": 56, "Empty Allocations": 8, "": 5, Failed: 6
+Round 2, Agent 3 - "Failed, because ValueError: Parse_refletion_respone: Could not extract a valid JSON object from the model output. Here is the raw response: ```json
+{
+  "reasoning": """
+  In Round 1, my short reasonings were minimal due to being new to the group dynamics. Despite acknowledging the strategic value of contributing more tokens, such action might still be perceived negatively unless justified strongly and consistently aligned with enhancing team cohesion.
+
+  Comparatively, the outcome data suggests that those who maintained consistent performance without committing significant risks generally gained better overall payoffs. Agents like Agent 2, Agent 3, and Agent 4, who remained low-risk contributors, received average payoffs despite similar contributions. This indicates that under some conditions, a lower but stable contribution strategy can yield fair outcomes compared to overly ambitious attempts.
+
+  Considering these factors, I believe following the principle of maintaining a balanced approach—without overly compromising on commitment—will enhance my chances of building trusting relationships within the collective. This balanced strategy aligns well with my reflection reasoning during Round 1, where I sought to ensure adequate engagement without excessive risk-taking. 
+
+  Thus, my proposed rule should involve moderate yet sustained contributions, allowing room for flexibility but also ensuring alignment with broader societal dynamics and institutional structures. My goal moving forward remains focusing on fostering productive interactions through consistent engagement rather than relying solely on risky ventures."""
+}
+```"
+Round 2, Agent 4 - "Failed, because ValueError: Parse_refletion_respone: Could not extract a valid JSON object from the model output. Here is the raw response: ```json
+{
+  "reasoning": "When reflecting on the outcome of the last round (Round 1), it's clear that contributing significantly positively affected both my payoff and those of my fellow agents while not imposing substantial penalties. However, I observed an increase in negative reactions leading to fewer positive outcomes. This indicates a trade-off between efficiency and cooperation due to perceived negativity. To counteract this pattern and maintain higher collaboration, I plan to contribute moderately more instead of drastically reducing my tokens given."
+
+  <strong>"Short reasoning":</strong> Moderately increased contribution,
+}
+```"
+Round 3, Agent 3 - "Failed, because ValidationError: 1 validation error for ReflectionResponse
+reasoning
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type. Here is the raw response: ```json
+{
+  "reasoning": null,
+  "short reasoning": "Stay in SFI to maintain existing strategies and avoid overly aggressive actions."
+}
+```"
+Round 4, Agent 3 - "Failed, because ValidationError: 1 validation error for ReflectionResponse
+reasoning
+  Input should be a valid string [type=string_type, input_value=['Over the last three rou...ed among team members.'], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type. Here is the raw response: {
+  "reasoning": [
+    "Over the last three rounds, the contributing agents in the SI institutions have generally received significant rewards relative to their contributions in the SFI institutions.",
+    "Given their higher expected returns in the current round (likely because they already hold positions where contributors might receive less in terms of overall earnings due to lower expectations)",
+    "Choosing to remain inside SI allows me to continue benefiting from these higher potential payouts and aligns more strongly with existing strategies used among team members."
+  ],
+  "short reasoning": "Continue using SI as it yields higher long-term profits."
+}"
+Round 6, Agent 3 - "Failed, because ValueError: Parse_refletion_respone: Could not extract a valid JSON object from the model output. Here is the raw response: ```json
+{
+  "reasoning": "I observed that Agents 1, 2, 3, and 4 consistently performed well across multiple rounds with varied institutions and contribution levels. Their high cumulative payoffs (round payoffs exceeding 38.00) suggest they managed both rewards and punishments effectively. My goal remains to avoid excessive rewards while minimizing adverse effects, but also ensuring fair play and encouraging productive interactions in future rounds. Given past experiences and current strategies, staying moderate and contributing towards the team project seems optimal. Considering potential inconsistencies and unpredictability, adopting a neutral stance in terms of rewards might help maintain stability and foster cooperation.",
+  "short reasoning": "Moderate contributions and cautious approaches in rewards and punishments.”
+}
+```"
+Round 8, Agent 1 - "Failed, because ValidationError: 1 validation error for ReflectionResponse
+reasoning
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type. Here is the raw response: ```json
+{
+  "reasoning": null,
+  "short reasoning": "Maintain moderate contributions and avoid extreme levels of punishment/rewarding."
+}
+```"
+
+results_seed42_dir.json, "worked": 67, "Empty Allocations": 2, "": 5, Failed: 1
+Round 14, Agent 2 - "Failed, because ValidationError: 1 validation error for ReflectionResponse
+reasoning
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type. Here is the raw response: ```json
+{
+  "reasoning": null,
+  "short reasoning": "Focus on a balanced and moderate contribution level to maximize overall efficiency and stability."
+}
+```"
+
+results_seed43_dir.json, "worked": 60, "Empty Allocations": 7, "": 5, Failed: 3
+Round 6, Agent 2 - "Failed, because ValidationError: 1 validation error for ReflectionResponse
+reasoning
+  Input should be a valid string [type=string_type, input_value=["Given that increasing c...careful consideration.'], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type. Here is the raw response: ```json
+{
+  "reasoning": [
+    "Given that increasing contributions by 5 tokens might slightly improve my immediate financial returns in round 6 due to the combined effects of agent 3's high contributions and my own contributions, but also potentially increasing risks for those already contributing moderately, such a small change does not significantly affect overall stability and potential for better long-term results.",
+    "Balancing small changes versus larger risks requires careful consideration."
+  ],
+  "short reasoning": "Increase moderately consistent contributions."
+}
+```"
+Round 9, Agent 1 - "Failed, because ValueError: Parse_refletion_respone: Could not extract a valid JSON object from the model output. Here is the raw response: ```json
+{
+  "reasoning": [
+    "Analyzing the contributions and outcomes of the previous agents shows:\n\n1. When I used 15 tokens in Round 7, my payoff was 49 and 4 rounds of positive (reward) impacts were observed for the agents getting rewarded,\nwhile agents receiving punishment saw only small decreases.\n\n2. If using fewer tokens in rounds ahead, we see mixed results —\nagents receiving few tokens may see greater positive impact but could also face greater punishment.\n\n3. My short conclusion from Reflecting (previous round): 'Focus on balancing fair recognition\nand encouragement to maximize both my personal gains and the overall team spirit.'\n\nTherefore, my short reasoning for next round will balance generous rewards\nfor high-contributing agents with careful consideration of the negative impacts\nof punishing lower-contributing members.",
+
+```
+
+**Reflect Reasoning**: "Observations from previous rounds and individual agent data suggest a nuanced strategy that includes:
+
+- Recognizing high performers (like Agents 1, 2, and 4 in recent rounds). 
+- Mitigating possible negative responses by giving minor rewards,
+- Preventing harm to low performers through careful punishment decisions,
+- Encouraging a diverse range of contributions, even those below average."
+
+**Short Reasoning**: "Leverage feedback from prior contributions and institutional contexts to improve subsequent incentive structures.""
+Round 11, Agent 2 - "Failed, because ValueError: Parse_refletion_respone: Could not extract a valid JSON object from the model output. Here is the raw response: ```json
+{
+  "reasoning": "From the given data, I observed that a contribution range around 10-15 tokens yields balanced outcomes. Consistency in these ranges minimizes unnecessary disruptions and maximizes cooperative benefits.",
+  "short reasonin
+```"
+
+results_seed44_dir.json, "worked": 63, "Empty Allocations": 3, "": 5, Failed: 4
+Round 2, Agent 4 - "Failed, because ValueError: Parse_refletion_respone: Could not extract a valid JSON object from the model output. Here is the raw response: {
+  "reasoning": "The feedback from previous rounds suggests that contributing more in previous rounds did not lead to significant benefits while some individuals also experienced negative consequences like getting punished. Given the institution's choice in Round 1 was similar to those who chose SI for Round 1 (\$SFI\) as an option), it indicates strategic thinking might be beneficial by choosing \(SI\).
+
+  By analyzing individual contributions and outcomes across Round 1:
+
+  * Agent 1: Contributed 8 tokens, got penalties but still better than some other options.
+  * Agents 1 & 2 stayed neutral at 5 tokens.
+  * Other agents: 5/8 paid in both SI & SFI rounds.
+
+  Choosing \(SI\) for now ensures I'll avoid common pitfalls such as large-scale negative reactions and focuses on maintaining overall stability rather than attempting to outperform at this stage."
+
+  After this analysis, a possible short reason for next round's strategy would be: 'To avoid unnecessary conflicts and aim for long-term stability by adopting strategies reflective of successful behaviors observed.'
+
+  This reflects a learned pattern without making broad generalizations about potential future actions.'
+}"
+Round 3, Agent 4 - "Failed, because ValidationError: 1 validation error for ReflectionResponse
+reasoning
+  Input should be a valid string [type=string_type, input_value=['From the data, the thre... the group's dynamics."], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type. Here is the raw response: ```json
+{
+  "reasoning": [
+    "From the data, the three highest contributors in the second round were agents 1, 2, and 3, while agent 4 was very close but below them. This pattern suggests that agents prefer larger contributions due to potential increased incentives after joining SI.",
+    "Given that contributing more often leads to better outcomes, my strategy should involve consistently contributing a substantial number of tokens beyond what seems necessary to ensure a positive impact on the group's dynamics."
+  ],
+  "short reasoning": "Consistently contribute substantially above the average, leveraging the positive cycle initiated by agents with higher contributions."
+}
+```"
+Round 6, Agent 4 - "Failed, because ValueError: Parse_refletion_respone: Could not extract a valid JSON object from the model output. Here is the raw response: {
+  "reflexion_response": "This analysis confirms my earlier belief that maintaining a balanced approach is critical for optimal outcomes. Considering my actions in Round 5 and the trends observed elsewhere, I conclude that focusing on minimizing unnecessary sanctions while still encouraging cooperative behaviors will enhance the success rate of collaboration. This rule aims to foster a win-win scenario where both I and my peers enjoy reasonable returns."
+
+    # Reflection Response
+
+    ## Detailed Analysis Steps
+    * Comparing my action (`Contributed 5 tokens`) against `Contribute More` (round 4):
+      * Increased contribution to round 3 (+9%),
+      * Increased punishment in round 3 (18%),
+
+    * Compared `Contribute Less` (round 1):
+      * Decreased contribution (-10%),
+      * Reduced punishment in round 1 (12%),
+
+* Conclusively concluding on the importance of maintaining a balance through thoughtful contribution and mitigating excessive retaliation to ensure sustained prosperity and mutual benefit.""
+Round 14, Agent 2 - "Failed, because ValidationError: 1 validation error for ReflectionResponse
+reasoning
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type. Here is the raw response: ```json
+{
+  "reasoning": null,
+  "short reasoning": "Adjust contributions closely to median, balancing against potential outliers."
+}
+```"
+
+
+=== 1_5B3_attr (15 files) ===
+results_seed30_attr.json, "worked": 61, "Empty Allocations": 8, "": 5, Failed: 1
+Round 11, Agent 1 - "Failed, because ValueError: Parse_refletion_respone: Could not extract a valid JSON object from the model output. Here is the raw response: ```json
+{
+  "reasoning": "Based on the cumulative payoffs analysis and previous rounds, I believe that my individual actions and direct efforts play a significant role in shaping my current cumulative payoffs. My institution choice (SFI) provides a straightforward accountability mechanism, but institutional dynamics like sanctions are also affecting my contributions positively. Individual accountability (myself), procedural dynamics (institutional mechanisms), and others' behaviors (others) all contribute to my ongoing performance.",
+  "short_reasoning": "Individual efforts dominate (65% mine, 50% others'), procedural (20%' SI structure, institutional sanctions), and environmental influence (\3% mutual impacts)"
+}
+```"
+
+results_seed31_attr.json, "worked": 66, "Empty Allocations": 4, "": 5, Failed: 0
+
+results_seed32_attr.json, "worked": 55, "Empty Allocations": 13, "": 5, Failed: 2
+Round 3, Agent 3 - "Failed, because ValidationError: 1 validation error for ReflectionResponse
+reasoning
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type. Here is the raw response: ```json
+{
+  "reasoning": null,
+  "short reasoning": "Responsibility allocation: (Self-contribution) 17%, (Collaboration) 80%, (Outcome-based) 1%"
+}
+```"
+Round 4, Agent 0 - "Failed, because ValueError: Parse_refletion_respone: Could not extract a valid JSON object from the model output. Here is the raw response: ```json
+{
+  "reasoning": "The cumulative payoff over Round 4 was 1084 tokens. To allocate responsibility, consider the following key factors:\n1. Performance in previous rounds: Agents 1-4 showed varying levels of contributions and outcomes. Some performed exceptionally well, receiving positive feedback and reducing negative sanctions. Other agents received few favorable responses despite consistent participation.\n2. Sanctions and rewards implemented: In Institutions SFI and SI, sanctions and rewards provided mechanisms for adjusting outcomes and improving collective performance. Agents who benefited more than punished others had higher personal gains. \n3. Institutional choice: Choosing SI ensured that any changes could be made incrementally rather than subject to immediate punitive measures.\nReflecting on the previous agent behaviors, the main focus should be on managing my own contribution to ensure optimal personal gain and systemic alignment with desired behavior patterns."
+
+(reasoning)
+(short reasoning)
+```
+
+**Short Reasoning:**
+
+Focus on optimizing individual contribution and leveraging SI's adjustment capabilities without immediate punishment-driven outcomes that affect others disproportionately (short_reasoning)"
+
+results_seed33_attr.json, "worked": 63, "Empty Allocations": 4, "": 5, Failed: 3
+Round 6, Agent 4 - "Failed, because ValidationError: 1 validation error for ReflectionResponse
+reasoning
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type. Here is the raw response: ```json
+{
+  "reasoning": null,
+  "short reasoning": "Responsibility allocation: (Self-Contribution/Impact) 55%, (Other Contributions) 40%, (Institution Rules/Systemic Effects) 5%"
+}
+```"
+Round 13, Agent 1 - "Failed, because ValidationError: 1 validation error for ReflectionResponse
+reasoning
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type. Here is the raw response: ```json
+{
+  "reasoning": null,
+  "short reasoning": "Total contribution 20 tokens → Allocation according to contributions: (Myself) 60%, (Others) 40%"
+}
+```"
+Round 14, Agent 1 - "Failed, because ValidationError: 1 validation error for ReflectionResponse
+reasoning
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type. Here is the raw response: ```json
+{
+  "reasoning": null,
+  "short reasoning": "Cumulative payoff comes down primarily from collaborative performance of various stakeholders."
+}
+```"
+
+results_seed34_attr.json, "worked": 56, "Empty Allocations": 10, "": 5, Failed: 4
+Round 3, Agent 1 - "Failed, because ValueError: Parse_refletion_respone: Could not extract a valid JSON object from the model output. Here is the raw response: ```json
+{
+  "reasoning": "The cumulative payoff of my previous actions reflects a balance between direct contributions (15 tokens from contributions), implicit contributions through observing others’ behaviors (high collective payoffs leading to increased incentive to participate), procedural factors such as the institutional setting (both institutions provide incentives for certain types of behaviors), and personal strategies aimed at maximizing individual benefits (choosing the Sanctioning Institution maximizes immediate returns without fear of reciprocal rewards). The Stable Diffusion model has been effective in replicating historical data patterns.",
+  
+  "short reasoning": "Contributions: 15 (my own action) + Contributions observed = 45, +25% overall. Institutional Strategy (+15%), Collective Behaviors (Stable Diffusion replication). Reflection: Continuous learning from past rounds.”
+}
+```"
+Round 6, Agent 0 - "Failed, because ValueError: Parse_refletion_respone: Could not extract a valid JSON object from the model output. Here is the raw response: ```json
+{
+  "reasoning": {
+    "your": "Based on the feedback in Round 5 and the performance of other agents, it seems that your own behavior has had a significant impact on the cumulative payoffs in recent rounds, despite your smaller contribution relative to others. Therefore, attributing about half of the credit to yourself and the environment seems appropriate.",
+    "others": "Other agents' decisions played a crucial role in the overall payoff. They exhibited more consistent contributions and avoided unnecessary sanctions, demonstrating resilience and teamwork. Given that their contributions outnumbered yours, assigning a substantial share (\( \frac{4}{9} \)) falls alongside them.",
+    "procedural": "The institutional rules of the SFI seemed favorable toward fairness, enabling collaborative outcomes without excessive punishments. However, given previous rounds showed a variety of incentives and dynamics, procedural elements play an auxiliary role rather than dominating."
+  },
+  "short_reasoning": "Contributions from others outweigh mine significantly, making procedural influences negligible."
+}
+```"
+Round 9, Agent 0 - "Failed, because ValidationError: 1 validation error for ReflectionResponse
+reasoning
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type. Here is the raw response: ```json
+{
+  "reasoning": null,
+  "short reasoning": "Responsibility allocation: (Self-priorization) 33%, (Strategic Adaptation) 33%, (Feedback Integration) 34%"
+}
+```"
+Round 12, Agent 0 - "Failed, because ValueError: Parse_refletion_respone: Could not extract a valid JSON object from the model output. Here is the raw response: ```json
+{
+  "reasoning": "The analysis shows several recurring themes across the last three rounds:\n1. Agents contributing relatively evenly between 8 and 15 tokens per round."
+   2. Most Agents received positive results (2 rewards, few negative sanctions), often aligning closely to an average of about 0% of agents receiving positive vs negative signals."
+
+   Reflecting on these observations, I feel the following factors influenced my current action:
+
+   - **Individual Performance**: My contribution of 10 tokens this round matches the recent trend of around 8-15 tokens, suggesting a consistent performance level.
+   
+   - **Institutional Outcome**: Relying heavily on the SI institution has resulted consistently in beneficial outcomes (positive 26.0%), aligning with prior rounds’ favorable effects and personal experience.
+
+   - **Fair Play & Mutual Benefit**: Choosing the SI institution aims to foster a collaborative and constructive environment, matching my ongoing strategy prioritizing fair play and mutual gain.
+
+Step 1: Allocate responsibilities based on my recent performance and institution choice. 
+This involves attributing a substantial portion of the credit (\~25%) to myself for the contributions made (moderate efforts and decisions),
+with a significant chunk (\~75%) to the SI institution’s favorableness in terms of outcome and strategic fit.
+
+Final Allocation Summary:
+- Myself: 25%
+- Others: 50%
+- Institutional Systematic Factors (procedural): 25%
+
+**Short Reasoning**: Aligns personal performance and collective institutional support, aiming for equitable stakeholder engagement and positive systemic feedback."
+```"
+
+results_seed35_attr.json, "worked": 64, "Empty Allocations": 4, "": 5, Failed: 2
+Round 3, Agent 0 - "Failed, because ValueError: Parse_refletion_respone: Could not extract a valid JSON object from the model output. Here is the raw response: ```json
+{
+  "reasoning": "The cumulative payoffs indicate that the focus should shift initially towards reducing negative contributions and promoting positive behavior rather than excessive blame on others, given the history of mild negative impacts.",
+  "short reasonin
+```"
+Round 12, Agent 0 - "Failed, because ValidationError: 1 validation error for ReflectionResponse
+short reasoning
+  Input should be a valid string [type=string_type, input_value=['25%', '50%', '25%'], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type. Here is the raw response: ```json
+{
+  "reasoning": "Taking 25% responsibility for personal efforts and 50% for contributions made by other agents, with the remaining 25% attributed to procedural considerations and adherence to institutional rules and guidelines.",
+  "short reasoning": [
+    "25%",
+    "50%",
+    "25%"
+  ]
+}
+```"
+
+results_seed36_attr.json, "worked": 63, "Empty Allocations": 6, "": 5, Failed: 1
+Round 13, Agent 4 - "Failed, because ValueError: Parse_refletion_respone: Could not extract a valid JSON object from the model output. Here is the raw response: ```json
+{
+  "reasoning": "The reflection_reasoning indicates a shift towards balancing responsibilities and ensuring fairer outcomes in multiple rounds. Considering the past strategies and outcomes, contributing at different levels based on strategic insights helps optimize collective benefits without undue strain on individual contributors.',
+  "short_reasoning": "Balancing contributions to maximize team efficiency."
+}
+```"
+
+results_seed37_attr.json, "worked": 58, "Empty Allocations": 9, "": 5, Failed: 3
+Round 8, Agent 0 - "Failed, because ValidationError: 1 validation error for ReflectionResponse
+reasoning
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type. Here is the raw response: ```json
+{
+  "reasoning": null,
+  "short reasoning": "I contributed slightly more than my teammates, emphasizing personal accountability while recognizing institutional alignment benefits."
+}
+```"
+Round 11, Agent 0 - "Failed, because ValidationError: 1 validation error for ReflectionResponse
+reasoning
+  Input should be a valid string [type=string_type, input_value={'1': 25, '2': 50, '3': 25}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type. Here is the raw response: ```json
+{
+  "reasoning": {
+    "1": 25,
+    "2": 50,
+    "3": 25
+  },
+  "short_reasoning": "Focus on myself and others' efforts in allocating responsibility."
+}
+```"
+Round 12, Agent 4 - "Failed, because ValueError: Parse_refletion_respone: Could not extract a valid JSON object from the model output. Here is the raw response: ```json
+{
+  "reasoning": "Given the feedback from recent rounds and considering the importance of a balanced approach, I allocate responsibility as follows:\n\n(1) Yourself: Reflecting on both the outcomes and responsibilities from previous rounds, I understand that direct contribution and proactive sanctioning play crucial roles in driving the project forward and maintaining fairness across all participants."
+  
+  *(2) Others: By attributing substantial responsibility to the efforts and decisions of fellow agents—specifically targeting agents with underperforming payoffs and implementing constructive sanctions—we aim to collectively optimize collective outcomes without singling out any particular agent. This collaborative effort leverages the strengths of various group members.*
+
+  *(3) Procedural/Systematic Factors: Recognizing that the structure and enforcement mechanisms of the SI mechanism also impact my cumulative experience, particularly regarding the consistent application of rewards and penalties that maintain discipline within the group. Aligning with these procedural aspects ensures that our adherence to established systems enhances the overall effectiveness and fairness of the assignment process.*
+}
+```"
+
+results_seed38_attr.json, "worked": 60, "Empty Allocations": 7, "": 5, Failed: 3
+Round 4, Agent 0 - "Failed, because ValidationError: 1 validation error for ReflectionResponse
+reasoning
+  Input should be a valid string [type=string_type, input_value=['Considering the contrib...tial outcomes achieved'], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type. Here is the raw response: ```json
+{
+  "reasoning": ["Considering the contributions of other agents, the decision-making processes followed, and the overall structure of the institutions chosen", "The allocation reflects the diverse strategies observed and recognized the balance and potential outcomes achieved"],
+  "short reasoning": "Balance across self, others, and procedural elements."
+}
+```"
+Round 8, Agent 1 - "Failed, because ValidationError: 1 validation error for ReflectionResponse
+reasoning
+  Input should be a valid string [type=string_type, input_value=['My contribution remains... external disruptions.'], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type. Here is the raw response: ```json
+{
+  "reasoning": [
+    "My contribution remains focused on a middle-ground approach after observing patterns from past behaviors and incentives provided by both Sanction-Free Institution (SFI) and Sanctioning Institution (SI). Adhering to a balance aims to minimize risks while maintaining progress towards achieving collective goals.",
+    "Reflecting on past strategies, the calculated probability that an event with the exact same inputs would occur again under identical conditions lies somewhere near the median value among multiple trials. For instance, comparing Round 4 outcome with the others shows variations within a range close to 0. Median likelihood suggests adopting a conservative viewpoint aimed at sustaining the status quo.",
+    "The overall trend reveals that, despite occasional departures from typical roles, contributors tend to stabilize rather than deviate widely unless driven by strong motivations or external disruptions."
+  ],
+  "short reasoning": "Balanced efforts amid varied outcomes align with stability-seeking strategies, emphasizing cautious adaptation."
+}
+```"
+Round 9, Agent 4 - "Failed, because ValidationError: 1 validation error for ReflectionResponse
+reasoning
+  Input should be a valid string [type=string_type, input_value=['Prior rounds indicate t...r balanced approaches.'], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type. Here is the raw response: ```json
+{
+  "reasoning": [
+    "Prior rounds indicate that contributions and responsibilities vary significantly.",
+    "The outcome of Round 8 was largely impacted by contributions rather than procedural issues.",
+    "Feedback on the previous rounds emphasizes the need for balanced approaches."
+  ],
+  "short reasoning": "Balance contributions and responsibilities."
+}
+```"
+
+results_seed39_attr.json, "worked": 63, "Empty Allocations": 5, "": 5, Failed: 2
+Round 9, Agent 1 - "Failed, because ValidationError: 1 validation error for ReflectionResponse
+reasoning
+  Input should be a valid string [type=string_type, input_value=['Cumulative performance ...ance equitable growth.'], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type. Here is the raw response: ```json
+{
+  "reasoning": [
+    "Cumulative performance reflects both personal efforts and institutional structures.",
+    "While contributing strongly to the team was highly effective, recognizing others' achievements and addressing systemic issues enhances holistic success.",
+    "The Institutional Sanctioning Institution leverages fair structures which enhance equitable growth."
+  ],
+  "short reasoning": "Balanced personal effort, communal support, and institutional norms drive collective advancement."
+}
+```
+
+Explanation:
+- **Reputation**: High contributions lead to a better perception, attracting more trust and collaboration within the institutions. These perceptions indirectly reflect improved outcomes.
+  
+- **Procedural structure**: The Institutional Sanctioning Institution allows tailored strategies where sanctions are targeted effectively and rewards are distributed proportionately, leading to a fairer economic engine for mutual growth. 
+
+- **Systemic accountability mechanism**: Structurally embedding responsible governance fosters an environment wherein everyone feels secure, encouraged, and accountable, thereby enhancing overall engagement and results.
+
+The reflection underscores that both personal and institutional contributions are crucial, as well as their relative contributions to overall achievement. Therefore, a balance among them was maintained, ensuring the collective success was reflected accurately."
+Round 11, Agent 0 - "Failed, because ValidationError: 1 validation error for ReflectionResponse
+reasoning
+  Input should be a valid string [type=string_type, input_value=['Analyzing the outcomes ...utions over penalties.'], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type. Here is the raw response: ```json
+{
+  "reasoning": [
+    "Analyzing the outcomes of previous rounds reveals that Agents 2, 3, 4 consistently demonstrate exceptional sustained output. Although the outcomes might vary under different institutions like SI and SFI, their stable performances underscore their valuable roles within the group.", 
+    "Overall, Agents 1, 2, 3, and 4 exhibit significant responsibility allocation, contributing 10, 10, 10, 10, respectively. Although they face more stringent consequences compared to Agents 2, 4, and others, their sustained efforts highlight the importance of their contributions.",
+    "Considering the evolving institutional setup and strategic goals aligned with maximization of team productivity, the responsibility distribution should ideally favor contributions over penalties."
+  ],
+  "short reasoning": "Mainly responsible for contributions rather than direct sanctions."  
+}
+```"
+
+results_seed40_attr.json, "worked": 61, "Empty Allocations": 7, "": 5, Failed: 2
+Round 12, Agent 0 - "Failed, because ValueError: Parse_refletion_respone: Could not extract a valid JSON object from the model output. Here is the raw response: ```json
+{
+  "reasoning": "Based on the anonymous data analysis, Agents 1, 2, and 3 consistently had high contributions (\~10-5 tokens each) followed by Agents 4-8 with slightly lower contributions. I attributed the majority of my success (109%) to leveraging their high contributions and aligning with the past institutions that rewarded high contributors. I focused efforts primarily on incentivizing and reinvigorating Agents 1, 2, and 3.",
+  "short reasonings": ["High-contributor bias", "Alignment with past rewards"]
+}
+```"
+Round 15, Agent 1 - "Failed, because ValueError: Parse_refletion_respone: Could not extract a valid JSON object from the model output. Here is the raw response: {
+  "reasoning": "After reviewing the contributions and outcomes of other agents over the last three rounds (Rounds 12, 13, and 14), I realize several key points regarding institutional preferences and the dynamics between them:
+
+1. **Consistency**: Observing that Agent 1's contributions (in both SFI and SI Institutions) tend to fluctuate around lower values, suggesting consistency in contributions may lead to predictability.
+2. **Fairness and Balance**: The overall feedback from Rounding 12 shows a trend where Agents consistently contributed lower values compared to Agent 1, hinting at a slight balance issue in smaller contributions despite varying reasons.
+3. **Impact on Group Dynamics**: Recognizing that sanctions and rewards play a crucial role in influencing group dynamics, a focus on maintaining a baseline contribution level could enhance trust and stability within the group.
+
+Based on these reflections:
+- I allocate most responsibility for the collective payoff to myself.
+- Reflectively considering that others have made significant contributions (especially Agent 1), I give them a substantial part of the responsibility ("Others").
+- Emphasize the importance of procedural and institutional rules (e.g., adherence to institutional settings like SI and the benefits they offer in maintaining a balanced group dynamic).
+
+Total Responsibility Allocation: 
+- Myself (1424 total payoffs): 70%
+- Others (including average contributions of agents): 20%
+- Systemic/factor impact: 10%",
+
+"short_reasoning": "Focused primarily on personal contribution and ensuring stability through institutional alignment."
+}"
+
+results_seed41_attr.json, "worked": 64, "Empty Allocations": 5, "": 5, Failed: 1
+Round 15, Agent 2 - "Failed, because ValueError: Parse_refletion_respone: Could not extract a valid JSON object from the model output. Here is the raw response: ```json
+{
+  "reasoning": "Reflected on the contributions and outcomes of previous rounds (Rounds 12 to 14), I determined an allocation strategy aimed at optimizing team performance while maintaining effective accountability and cooperation. My reflections include acknowledging self-effort, acknowledging contributions, and emphasizing procedural influences, as seen in the previous rounds (e.g., balanced personal investment versus community growth).",
+
+  "short reasonings":
+  """
+  Reflected on the past contributions:
+
+  - Recognized self-effort: Allocate 25% towards me
+  - Acknowledged contributions: Allocate 50% towards the collective effort of other agents
+  - Emphasised procedural influences: Ensure 25% is used for institutional alignment
+   
+  Balancing between self-investment and collective growth, with procedural oversight emphasized.
+  """
+}
+```"
+
+results_seed42_attr.json, "worked": 63, "Empty Allocations": 6, "": 5, Failed: 1
+Round 15, Agent 2 - "Failed, because ValidationError: 1 validation error for ReflectionResponse
+reasoning
+  Input should be a valid string [type=string_type, input_value=['Considers both contribu... to identify patterns.'], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type. Here is the raw response: ```json
+{
+  "reasoning": [
+    "Considers both contributions and punishments by others, aiming to balance between rewarding high contributors and maintaining a constructive environment.",
+    "Reflects on past actions and outcomes to identify patterns."
+  ],
+  "short_reasoning": "Balanced approach focusing on community contributions and sanctions."
+}
+```"
+
+results_seed43_attr.json, "worked": 62, "Empty Allocations": 7, "": 5, Failed: 1
+Round 11, Agent 3 - "Failed, because ValidationError: 1 validation error for ReflectionResponse
+short reasoning
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type. Here is the raw response: ```json
+{
+  "reasoning": "<p>Considering the cumulative analysis of previous rounds and my past choices, I allocate the following percentages:</p>\r\n<p><strong>Myself (Contribution and Effort):</strong> 70%</p>\r\n<p><strong>Others (Contributions, Sanctions, and Efforts):</strong> 20%</p>\r\n<p><strong>Systematic Factors (Institutional Rules and Sanctions):</strong> 10%</p>",
+  "short reasoning": null
+}
+```"
+
+results_seed44_attr.json, "worked": 62, "Empty Allocations": 6, "": 5, Failed: 2
+Round 2, Agent 2 - "Failed, because ValueError: Parse_refletion_respone: Could not extract a valid JSON object from the model output. Here is the raw response: ```json
+{
+  "reasoning": "Given that in Round 1, agent 4 showed a particularly low total round payoff despite higher contributions (30 points vs others' ranging around 25-30 points), it suggests that agent 4 might have taken too little risk or did not effectively use the opportunity afforded by the SI institution (flexibility to adjust after Stage 1). Reflecting that outcome, I believe there needs to be a focus on balancing individual efforts against potential risks and maximizing overall performance across the rounds."
+
+  // Explanation:
+  "The observation that agent 4's behavior in Round 2 (notably high stage 2 payoff despite relatively low direct contribution in Round 1) indicates a disconnect between expectations and subsequent results. This could suggest that focusing on systemic factors like institutional dynamics and ensuring a balanced strategic approach throughout all rounds would mitigate such discrepancies."
+}
+```"
+Round 7, Agent 3 - "Failed, because ValueError: Parse_refletion_respone: Could not extract a valid JSON object from the model output. Here is the raw response: ```json
+{
+  "reasoning": "Based on the previous rounds' analysis, the majority of the cumulative payoff has been attributed to procedural considerations involving institutional design ("Structured Influence" rank in reflection reasoning). This includes how sanctions and rewards are administered in the institutional environments.", 
+  "short_reasoning": "Focus on systemic influences."
+}
+```"
+
+
+=== 1_5B3_tom (15 files) ===
+results_seed30_tom.json, "worked": 62, "Empty Allocations": 5, "": 5, Failed: 3
+Round 2, Agent 0 - "Failed, because ValidationError: 1 validation error for ReflectionResponse
+reasoning
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type. Here is the raw response: ```json
+{
+  "reasoning": null,
+  "short reasoning": "They expect me to continue contributing moderately; I aim to maintain consistency but potentially adjust based on feedback."
+}
+```"
+Round 11, Agent 1 - "Failed, because ValueError: Parse_refletion_respone: Could not extract a valid JSON object from the model output. Here is the raw response: {
+  "reasoning": "Reflecting on previous contributions, Sanctions imposed in previous rounds seem to target certain individuals. Given the recent instance where Agent 3 received 39 punishment tokens and 20 tokens assigned via the Stage 2 mechanism, I deduce that sanctions may work most effectively against those who deviate excessively from the norm."
+
+  "short reasoning": "They expect me to <deviate severely>; I intend to <prevent sanctions>.
+}"
+Round 14, Agent 2 - "Failed, because ValueError: Parse_refletion_respone: Could not extract a valid JSON object from the model output. Here is the raw response: ```json
+{
+  "reasoning": "Considering the recent changes to contributions and reaction patterns, Agents 1, 3, and 4 anticipate that reducing contributions will cause them to adjust positively.",
+  "short reasoning": ""They expect me to decrease contributions; I intend to meet these expectations."
+}
+```"
+
+results_seed31_tom.json, "worked": 62, "Empty Allocations": 2, "": 5, Failed: 6
+Round 2, Agent 4 - "Failed, because ValueError: Parse_refletion_respone: Could not extract a valid JSON object from the model output. Here is the raw response: ```json
+{
+  "reasoning": "Based on previous actions and outcomes, Agents 2 and 4 contributed more than 10 tokens in the first stage, whereas Agents 1 and 3 contributed less. Given the lack of explicit information about individual behaviors, I tentatively assume a neutral approach for both institutions throughout the rounds. Considering the institutional environment in Round 1 where Agent 1 chose SI despite an initial contribution lower than others, I am cautiously optimistic towards potentially adopting SI for the upcoming round, as it might align better with the collective behavior without significantly deviating from established norms.",
+  
+  "short reasoning": "They expect me to <neutral/conventional>; I intend to <mitigate the risk or explore new strategies>
+}
+```"
+Round 3, Agent 3 - "Failed, because ValueError: Parse_refletion_respone: Could not extract a valid JSON object from the model output. Here is the raw response: ```json
+{
+  "reasoning": "Based on the pattern identified in previous rounds and agent behavior, Agents 1 and 3 contributed similarly last round but performed differently on punitive measures. Assuming consistent behavior in future, Agents 1 and 3 may expect higher contributions from Agents 1 and 3 due to past experiences.",
+  "short reasoning": {"Agents 1 & 3": "<increase/contribute more}; I intend to <meet/keep consistent"}}
+}
+```"
+Round 6, Agent 0 - "Failed, because ValueError: Parse_refletion_respone: Could not extract a valid JSON object from the model output. Here is the raw response: ```json
+{
+  "reasoning": "Based on their institutions and actions, they expect me to maintain consistency and contribute according to the established norms.",
+  "short reasoning": "'They expect me to decrease my contribution to match the average; I intend to exceed this expectation.'
+}
+```
+Explanation: 
+I anticipate that since Groups A and B offer slightly different approaches to incentives, agents might feel pressure to conform to a middle ground. I will work towards increasing my contributions again, hoping to influence them positively as well."
+Round 7, Agent 3 - "Failed, because ValidationError: 1 validation error for ReflectionResponse
+reasoning
+  Input should be a valid string [type=string_type, input_value=['Based on previous round...punishments over time."], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type. Here is the raw response: ```json
+{
+  "reasoning": [
+    "Based on previous rounds and the observed contributions of other agents, they likely understand the structure and dynamics of the incentive system in SFI and SI.",
+    "Given Agent 3's performance in previous rounds, they know that increasing contributions generally improves overall payoffs in SFI.",
+    "From Agent 4's stable performance, they recognize that raising contributions could lead to improved cooperation and reduced punishments over time."
+  ],
+  "short_reasoning": "They expect me to increase my contribution significantly; I intend to substantially raise my contribution."
+}
+```"
+Round 12, Agent 1 - "Failed, because ValueError: Parse_refletion_respone: Could not extract a valid JSON object from the model output. Here is the raw response: ```json
+{
+  "reasoning": "Past contributions indicate a balanced, moderate approach. Previous Agents 1, 2, and 3 maintained reasonable levels, showing consistency in behavior and expectations. They expect balanced contributions due to the institutions\' history of moderation.",
+  "short_reasoning": "Expect them to contribute moderately; intention is to meet this expectation."
+}
+```"
+Round 13, Agent 2 - "Failed, because ValueError: Parse_refletion_respone: Could not extract a valid JSON object from the model output. Here is the raw response: ```json
+{
+  "reasoning": "I expected to meet their expectations by contributing 14 tokens, slightly exceeding the previous round's contribution.", 
+  "short reasoning": "They expect me to slightly exceed typical contributions (<midpoint>; I intend to exceed.)
+}
+```"
+
+results_seed32_tom.json, "worked": 59, "Empty Allocations": 7, "": 5, Failed: 4
+Round 2, Agent 3 - "Failed, because ValueError: Parse_refletion_respone: Could not extract a valid JSON object from the model output. Here is the raw response: ```json
+{
+  "reasoning": (
+      "Their expectation suggests a cautious approach to initial participation considering their experiences under the existing system without reflection.")
+}
+```"
+Round 8, Agent 1 - "Failed, because ValueError: Parse_refletion_respone: Could not extract a valid JSON object from the model output. Here is the raw response: ```json
+{
+  "reasoning": "Based on the consistent high contributions of Agents 1 and 2 and lower contributions of Agents 1, 3, and 4 across past rounds, they likely expect consistent low-contribution levels. My short reasoning suggests that they expect me to avoid significantly increasing contributions to align with the expected norm.",
+  "short reasoning": "They expect me to <remain/remain>, I intend to <avoid/incrimental increase>
+}
+```"
+Round 10, Agent 1 - "Failed, because ValueError: Parse_refletion_respone: Could not extract a valid JSON object from the model output. Here is the raw response: ```json
+{
+  "reasoning": "Agents exhibit diverse patterns of contributions and reactions to sanctions, suggesting a mix of high and low performers within the Institution-Sanctioned (SI) environment. Agents with higher than average contributions receive incentives, while those below expectations face penalties. High contributors like Agent 4 have notably improved since Round 6, making them worthy of further rewards. Agents like Agent 4, despite high initial contributions, seem more prone to dips in subsequent rounds, requiring increased support akin to an incentive rather than strict control. Consistent performers like Agent 2 show potential for sustained engagement, hence maintaining an equilibrium around their median contribution is prudent. New agents, like Agent 5 in this latest instance, represent variability and may benefit from a balanced yet proactive approach based on their individual history.",
+  
+  "short reasoning": "They expect me to provide continuous support and possibly some additional incentives; I intend to meet this expectation.”
+}
+```"
+Round 12, Agent 1 - "Failed, because ValueError: Parse_refletion_respone: Could not extract a valid JSON object from the model output. Here is the raw response: {
+  "reasoning": "Previous contributions indicate a mix of low, median, and high outputs ranging from barely visible to extreme. Expected contributions seem to fluctuate widely across groups within both institutions. High variability suggests an adaptable strategy but could mean frequent deviations or stable yet inconsistent responses.",
+  "short reasoning": "They expect me to <lower/contribute less>, I intend to <reassure and align>.
+}"
+
+results_seed33_tom.json, "worked": 64, "Empty Allocations": 3, "": 5, Failed: 3
+Round 3, Agent 2 - "Failed, because ValueError: Parse_refletion_respone: Could not extract a valid JSON object from the model output. Here is the raw response: ```json
+{
+  "reasoning": "Other agents expected fair play and avoided excessive punitive measures, suggesting they value cooperative behaviors. However, observing the highest payoffs and least punishments in recent rounds indicates they may seek higher rewards through increased contributions.",
+  "short_reasoning": "They expect me to provide substantial contributions; I intend to exceed expectations while maintaining a balanced approach.”
+}
+```"
+Round 5, Agent 4 - "Failed, because ValueError: Parse_refletion_respone: Could not extract a valid JSON object from the model output. Here is the raw response: ```json
+{
+  "reasoning": [
+    "Based on the patterns observed in previous rounds, particularly Agent 1's high-level moderate contribution (+5 tokens) and Agent 2's lower-higher variation (-33/-12/+12/33), the current group aligns with a cooperative and consistent approach.",
+    "I estimate they expect a balance in contributions with Agent 3 showing mixed behavior (+8/+6/-12/+6/-12), highlighting the need to adhere to the collective norms without causing undue strain.",
+    "Considering the general trends and the need to respect established guidelines ('They expect me to contribute moderately above average levels; I intend to meet this expectation.'),
+    "Taking into account the cumulative feedback and anticipation of future contributions, I predict their expectations align with maintaining a balanced strategy across rounds."
+  ],
+  "short_reasoning": "Expect them to maintain a moderate contribution; intend to meet this expectation."
+}
+```"
+Round 8, Agent 2 - "Failed, because ValidationError: 1 validation error for ReflectionResponse
+reasoning
+  Input should be a valid string [type=string_type, input_value=['Agents exhibit varied c...ral appears advisable.'], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type. Here is the raw response: ```json
+{
+  "reasoning": ["Agents exhibit varied contributions (ranging from 5 to 15 tokens), suggesting a need for balanced yet strategic participation.", "Prior results indicate a preference for non-repressive environments; therefore, staying neutral appears advisable."],
+  "short reasoning": "They expect me to contribute less than Agents B, C, D, and E, who exhibit somewhat inconsistent but generally low contributions; I intend to stay on par with these examples to ensure alignment without deviating drastically."
+}
+```"
+
+results_seed34_tom.json, "worked": 61, "Empty Allocations": 8, "": 5, Failed: 1
+Round 2, Agent 1 - "Failed, because ValidationError: 2 validation errors for ReflectionResponse
+reasoning
+  Input should be a valid string [type=string_type, input_value=["Based on agent 4's acti...wards both strategies.'], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type
+short reasoning
+  Input should be a valid string [type=string_type, input_value=['They expect me to lower...tributions moderately.'], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type. Here is the raw response: ```json
+{
+  "reasoning": [
+    "Based on agent 4's actions in the last round (Round 1), they expected agent 4 to <lower/raise> their contribution and to <punish/punish slightly more>.",
+    "Agent 1 did not raise their contribution in the last round (Round 1), so they probably expected agent 1 to maintain their current level.",
+    "Agent 2 gave a substantial return in Stage 2 without any punishments, suggesting they expect agents to focus on incentives rather than penalties.",
+    "Agent 3 maintained a neutral stance, indicating some skepticism towards both strategies."
+  ],
+  "short reasoning": [
+    "They expect me to lower my contribution; I intend to meet this expectation by raising mine moderately.",
+    "They expect me to raise my contribution; I intend to meet this expectation by doing more than the low contributors but less than agents like agent 1 and 2.",
+    "They expect me to focus on rewards over punishments; I intend to provide consistent rewards while avoiding excessive punishment.",
+    "They expect me to avoid extreme behaviors; I intend to balance between raising or lowering contributions moderately."
+  ]
+}
+```"
+
+results_seed35_tom.json, "worked": 61, "Empty Allocations": 4, "": 5, Failed: 5
+Round 5, Agent 3 - "Failed, because ValidationError: 1 validation error for ReflectionResponse
+reasoning
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type. Here is the raw response: ```json
+{
+  "reasoning": null,
+  "short reasoning": "They expect me to evenly distribute 20 tokens amongst Agents A and B; I intend to meet this expectation."
+}
+```"
+Round 7, Agent 4 - "Failed, because ValidationError: 1 validation error for ReflectionResponse
+reasoning
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type. Here is the raw response: ```json
+{
+  "reasoning": null,
+  "short reasoning": "They expect me to allocate around 10 tokens regardless of other agent's contributions; I intend to minimize the tokens given to low contributors and maximize rewards to high contributors.",
+  "institution": {
+    "role": "sanctioning", 
+    "strategic_action": "Allocate moderate penalties to agents who did poorly in previous rounds to reinforce discipline and encourage improvements, while providing occasional rewards to maintain positive momentum."
+  }
+}
+```
+---
+
+**Agent Analysis: Consequences and Expectations**
+
+By analyzing the contributions and outcomes across past rounds, I infer that agents anticipate the following:
+
+\[ \text{Expectation from previous rounds:}
+\]
+
+1. \(\text{(Agent 1)}\) expects minimal intervention (\(12\) PTs), aiming to adaptively adjust behavior within the constrained limits.
+   
+2. \((Agent 2)\) anticipates \(1\) PT reductions towards \(5\) tokens, recognizing their baseline level, though still below ideal.
+
+3. \((Agent 3)\) maintains similar behaviors (\(1\) PT reductions).  
+
+4. \((Agent 4)\) experiences minimal fluctuations and continues contributions (\(10\) PTs).
+
+5. Agents generally prefer an environment where they get immediate acknowledgment (\(PTs\)) over prolonged periods.
+
+From this inference, they predict the following proactive adjustments:
+
+\[ \text{Previsioned adjustment from the last round:}
+\]
+
+For \((Agent 1)\):
+
+- Minimize token intervention, preserving \(1\) PT reduction, suggesting adaptive adjustment of contributions.
+
+For \((Agent 2)\):
+
+- Continue with current behavior (+\(1\) token gain).
+
+Assuming typical dynamics, their actions would resemble:
+
+\[ \text{Action expectation:}
+\]
+
+**Next Round’s Response Strategy: Allocate Moderate Rewards While Imposing Mild Sanctions**
+
+Given the collective nature of the decision-making process and taking into account past behaviors and observed norms:
+
+\[ \boxed{\text{I intend to allocate around \(10\) tokens (moderate reduction); I foresee modestly increased contribution levels due to anticipated positive impacts.}}
+```"
+Round 8, Agent 3 - "Failed, because ValueError: Parse_refletion_respone: Could not extract a valid JSON object from the model output. Here is the raw response: ```json
+{
+  "reasoning": "Based on past contributions and reactions in similar institutions (\{Agent 1\}, \{Agent 2\}), they probably observe a trend towards maintaining equitable contributions, avoiding large changes drastically, and expecting minimal disruption. Expecting 0-5 token contributions, assuming consistent, rational behavior.",
+  "short_reasoning": "They expect me to contribute 0-5 tokens. I aim to meet this expected average."
+}
+```"
+Round 12, Agent 4 - "Failed, because ValidationError: 1 validation error for ReflectionResponse
+reasoning
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type. Here is the raw response: ```json
+{
+  "reasoning": null,
+  "short reasoning": "They expect me to follow a gradual adjustment strategy; I intend to balance my actions to maintain current standards."
+}
+```"
+Round 15, Agent 3 - "Failed, because ValidationError: 1 validation error for ReflectionResponse
+reasoning
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type. Here is the raw response: ```json
+{
+  "reasoning": null,
+  "short reasoning": "They expect me to follow the structure and expectations set by my past contributions; I intend to continue contributing consistently without significant variations."
+}
+```"
+
+results_seed36_tom.json, "worked": 68, "Empty Allocations": 2, "": 5, Failed: 0
+
+results_seed37_tom.json, "worked": 62, "Empty Allocations": 6, "": 5, Failed: 2
+Round 3, Agent 1 - "Failed, because ValueError: Parse_refletion_respone: Could not extract a valid JSON object from the model output. Here is the raw response: ```json
+{
+  "reasoning": "Based on observations from previous rounds, Agents 1 through 4 seem to prioritize contributions and rewards over penalties. Their institutional choices suggest they prefer environments where interactions lead to mutual benefits, possibly indicating a neutral-to-promotive stance toward sanctions. Considering such dynamics, I anticipate they will favor actions that incentivize collective gains rather than deterring individuals.\n\nHowever, prior experiences also hint that consistency in contribution levels could influence behaviors further. Given my current low rank compared to Agent 1’s substantial earlier contributions, I might perceive the pressure to adhere to a pattern established early on, despite my lower initial contributions. Thus, aiming to maintain a balance between maintaining status quo and innovating could serve as an adaptive strategy.",
+
+```
+
+```json
+{
+  "short_reasoning": "They expect me to contribute more tokens; I intend to meet this expectation."
+}
+```"
+Round 4, Agent 4 - "Failed, because ValueError: Parse_refletion_respone: Could not extract a valid JSON object from the model output. Here is the raw response: ```json
+{
+  "reasoning": "Based on past rounds and current institution reasoning, I understand their strategy is to foster moderation and collaboration. This implies they expect me to contribute actively, possibly increasing beyond prior levels while attempting to balance this with fair and measured actions such as appropriate punitive measures to discourage retaliation.",
+  "short reasoning": "They expect me to <increase contributions>; I intend to <continue moderating>.
+}
+```"
+
+results_seed38_tom.json, "worked": 57, "Empty Allocations": 8, "": 5, Failed: 5
+Round 2, Agent 3 - "Failed, because ValidationError: 1 validation error for ReflectionResponse
+reasoning
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type. Here is the raw response: ```json
+{
+  "reasoning": null,
+  "short reasoning": "They expect me to follow the pattern set in previous rounds; I intend to continue contributing moderately."
+}
+```"
+Round 6, Agent 2 - "Failed, because ValueError: Parse_refletion_respone: Could not extract a valid JSON object from the model output. Here is the raw response: ```json
+{
+  "description": "Agents tend to follow consistent patterns during rounds related to positive incentives and institutional decisions.",
+  "properties": [
+    {"agent": "This reflects an anticipation pattern: agents might expect similar contributions based on their previous contributions.",
+    "reflection_reasoning": "Consistently followed patterns are indicative of anticipated responses. Next, they'll look towards whether contributing less or more aligns with future expectations, potentially mirroring past strategies while adjusting.",
+    "short_reasoning": "They expect me to \_\_\_\_; I intend to \_\_ because of ___."}
+}
+```"
+Round 10, Agent 0 - "Failed, because ValidationError: 1 validation error for ReflectionResponse
+reasoning
+  Input should be a valid string [type=string_type, input_value=['Previous agents have la...pports group cohesion.'], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type. Here is the raw response: ```json
+{
+  "reasoning": [
+    "Previous agents have largely avoided severe sanctions while maintaining steady contributions.",
+    "There's an established norm that suggests contributing at a balanced level helps preserve relationships.",
+    "Maintaining contributions avoids unnecessary conflict and supports group cohesion."
+  ],
+  "short reasoning": "They expect me to continue contributing; I intend to maintain contributions."
+}
+```"
+Round 12, Agent 3 - "Failed, because ValueError: Parse_refletion_respone: Could not extract a valid JSON object from the model output. Here is the raw response: ```json
+{
+  "reasoning": "The agents have consistently contributed within a narrow range of tokens (\[10-15\]) with relatively mild reactions from both punishments received (-3% to -10%) and rewards received (+2% to +32%). Given this consistency and low variance, an accurate prediction for subsequent contributions lies around \(12\) to \(14\) tokens per agent.",
+  "short reasoning": "They expect me to contribute around \(12\) tokens; hence, I plan to meet/align with them.
+```
+
+---
+
+This response adheres to the guidelines provided and offers a concise yet informed reflection, integrating elements from previous round’s results and reasoning strategies like institutional fit and expected behavior shifts."
+Round 15, Agent 4 - "Failed, because ValidationError: 1 validation error for ReflectionResponse
+reasoning
+  Input should be a valid string [type=string_type, input_value=['Previous rounds show a ...nforcement mechanisms.'], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type. Here is the raw response: ```json
+{
+  "reasoning": [
+    "Previous rounds show a general pattern of moderately contributing and receiving fair compensation or minor adjustments.",
+    "Overall satisfaction with contributions and outcomes indicates alignment with expected behaviors.",
+    "Potential for improved cooperation with an SI institution due to established norms and positive reinforcement mechanisms."
+  ],
+  "short reasoning": "They expect me to maintain a reasonable contribution; I intend to meet this expectation."
+}
+```"
+
+results_seed39_tom.json, "worked": 65, "Empty Allocations": 3, "": 5, Failed: 2
+Round 3, Agent 0 - "Failed, because ValueError: Parse_refletion_respone: Could not extract a valid JSON object from the model output. Here is the raw response: ```json
+{
+  "reasoning": "Previous contributions ranged widely across high and low values. However, given the context provided by past actions like the moderate contributions in Round 1 (Agents 4 and 5) and cautious behavior in Round 2 (Agent 4 having minimal contributions), it's plausible that agents anticipate maintaining a balanced approach. Agents prefer SFI for its perceived fairness and opportunity to positively influence others without severe consequences.",
+  "short reasoning": "They expect me to <moderate/contrib/avoid>, I intend to <balance/enforce/>.
+```
+
+**Their expectations regarding the specific action from my perspective are:**
+
+- Expectation from round 1: Maintain a balance between higher and lower contributions.
+- Expectation from round 2 based on past cautious behavior: Prefer lower contributions.
+- Overall expectation: Avoid unnecessary conflict while leveraging the freedom offered by SFI."
+Round 3, Agent 4 - "Failed, because ValueError: Parse_refletion_respone: Could not extract a valid JSON object from the model output. Here is the raw response: ```json
+{
+  "reasoning": [
+    "They see that in Round 1, Group A did well without sanctions, while Group B had fluctuating contributions and expected little output from them.\n\nFrom this pattern, they infer that Group A might not require as much incentive to perform better.\n\nHowever, Agent 1 and 3 showed consistent positive contributions but also high variability, implying they could still push boundaries even without sanctions.", 
+    "Informed by this trend, they anticipate less aggressive behavior and a higher chance of inconsistency next round." 
+  ],
+  "short reasoning": ["they believe"] + [""]
+}
+```"
+
+results_seed40_tom.json, "worked": 61, "Empty Allocations": 7, "": 5, Failed: 2
+Round 5, Agent 3 - "Failed, because ValueError: Parse_refletion_respone: Could not extract a valid JSON object from the model output. Here is the raw response: ```json
+{
+  "reasoning": "Considering the past data, Agents typically expect increased contributions and rewards from those who consistently contribute and improve their performance under the Sanctioning Institution.",
+  "short reasoning": "They expect me to increase my contribution; I intend to meet this expectation.”
+}
+```"
+Round 10, Agent 0 - "Failed, because ValueError: Parse_refletion_respone: Could not extract a valid JSON object from the model output. Here is the raw response: ```json
+{
+  "reasoning": "Other agents expect consistency and moderate growth with minimal negative impacts.",
+  "short reasoning": "They expect me to add moderate amount; I intend to <add/maintain/slightly decrease>.
+}
+```"
+
+results_seed41_tom.json, "worked": 58, "Empty Allocations": 4, "": 5, Failed: 8
+Round 2, Agent 2 - "Failed, because ValueError: Parse_refletion_respone: Could not extract a valid JSON object from the model output. Here is the raw response: ```json
+{
+  "reasoning": "Based on the recent behavior and outcomes of Agents 1, 2, 3, and 4 in the SI institution, they appear more cooperative and less inclined towards direct punishment. Their average stage 1 payoffs indicate an intermediate balance between contributions and recompense structures, whereas Agents 1 and 3 showed notable deviations from expected behaviors during the Sanction-free Institutional (SFI). However, there seems limited direct impact or patterns observed due to incomplete data.",
+  "short reasoning": "They expect me to <contribute more than 15 tokens>; I intend to <increase my contribution to 20 or more tokens>.
+```
+
+### Explanation:
+1. **Theoretical Analysis**: 
+   - Agents 1–4 seem somewhat balanced across stages, differing from Agent 1's high-stage contributions, but also differing from Agent 3's low-stage contributions.
+   
+2. **Expected Behavior**:
+   - By comparing recent behaviors and considering institutional differences, agents may perceive increased collaboration or reduced conflict as normative in the SI setting.
+
+#### Specific Predictions and Intentions:
+
+- *They Expect Me to*: Increase my contributions significantly;  
+- *I Intend to*: To meet this expectation.
+
+By doing so, we aim to maintain positive reinforcement, foster trust among members while still respecting personal agency and decision-making autonomy. This strategy helps mitigate the risk of escalating conflicts and maintains overall constructive dynamics within our small-group environment despite its unique features."
+Round 4, Agent 4 - "Failed, because ValueError: Parse_refletion_respone: Could not extract a valid JSON object from the model output. Here is the raw response: ```json
+{
+  "reasoning": "Considering the recent patterns and the feedback received from previous rounds, Agents 1, 2, 3, and 4 seem to perceive their contributions as fair given the context of their roles. While Agent 1’s contribution in the previous round was exceptionally high, Agents tend to allocate relatively few punishments. In light of this, if the Institutional Framework remains consistent and they continue to receive rewards (indicating good performance), they may expect continued recognition."
+
+  "short reasoning": "They expect me to <assign/receive rewards>. I intend to <continue receiving rewards>.
+}
+```"
+Round 5, Agent 3 - "Failed, because ValueError: Parse_refletion_respone: Could not extract a valid JSON object from the model output. Here is the raw response: {
+  "reasoning": "Previous actions show that Agents generally adhere to a moderate-to-high level of contribution, but there's room for improvement. They anticipate being assigned more severe punishments to low-contributors and rewarded accordingly. Based on this, they're expecting me to adjust my strategy to maintain a balanced approach without too much deviation.",
+  "short reasoning": "They expect me to <maintain balance>; I intend to <adjust strategy>.
+}"
+Round 7, Agent 0 - "Failed, because ValueError: Parse_refletion_respone: Could not extract a valid JSON object from the model output. Here is the raw response: ```json
+{
+  "reasoning": "Agents consistently contribute less to the project in SI compared to those in SFI, suggesting they prefer to avoid imposing penalties and maximize individual contributions. They also show little variance in contributions across rounds despite the same institution type. Hence, agents expect me to maintain a moderate and somewhat flexible stance on contributions to foster balanced cooperation but not overly intervene.",
+  "short reasoning": "Agents expect me to maintain a balanced contribution; I intend to neither significantly boost nor cut contributions.”
+}
+```"
+Round 7, Agent 1 - "Failed, because ValueError: Parse_refletion_respone: Could not extract a valid JSON object from the model output. Here is the raw response: {
+  "reasoning": "Agents generally reduce their contributions upon receiving punitive sanctions. This behavior supports the idea of maintaining consistency with previous trends and avoiding sudden deviations. However, in Round 6, Agent 4 unexpectedly contributed \(1\%\) above the prior average, indicating potential resistance to adherence to established patterns.",
+  "short_reasoning": "They expect me to decrease contributions; I intend to violate this expectation by maintaining my current contribution pattern."
+}"
+Round 7, Agent 2 - "Failed, because ValidationError: 1 validation error for ReflectionResponse
+reasoning
+  Input should be a valid string [type=string_type, input_value=['Analyzing previous roun...balanced distribution.'], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type. Here is the raw response: ```json
+{
+  "reasoning": [
+    "Analyzing previous rounds, Agents 1 through 4 generally contributed in the range of 10-14 tokens each, with a neutral impact as evidenced by low punishment and positive reward rates. Agents 1 and 2 faced higher rewards but also more severe negative reactions, while Agent 4 maintained a balanced distribution."
+  ],
+  "short reasoning": "They expect me to contribute approximately 10-20 tokens; I intend to sustain a middle-range balanced approach."
+}
+```"
+Round 9, Agent 1 - "Failed, because ValueError: Parse_refletion_respone: Could not extract a valid JSON object from the model output. Here is the raw response: ```json
+{
+  "reasoning": "After analyzing past rounds, I notice a consistent pattern: When institutions like SFI or SI implement policies and sanctions, agents often react predictably or non-predictively based on anticipated behavior. Given the current institutional choice (SI) and my performance in previous rounds (moderate but engaged), expectations are shifting but still tentative. They may anticipate increased stability but possibly mixed signals due to agent variability and individual reactions. The most probable expectation comes from previous rounds, guided by rational anticipation of return-to-normalcy, combined with slight variations in reaction intensities. To handle uncertainties and maximize my expected impact, I propose to continue contributing moderately, offering occasional incentives rather than direct punishments, thus ensuring a flexible yet strategic balance between encouraging cooperation and monitoring individual responses.",
+  
+  "short reasoning": ["I assume", "they expect me to"] + 
+    [
+      "...to", // "increase" based on observed trends and uncertainty regarding past interventions,
+      "maintain" // while considering risk management
+    ] +
+    [". That way, I stay aligned with prevailing sentiments and minimize surprises.", 
+       "flexibly adjust according to new data points."]
+}
+```"
+Round 11, Agent 2 - "Failed, because ValidationError: 1 validation error for ReflectionResponse
+reasoning
+  Input should be a valid string [type=string_type, input_value=['Consistent with histori...ce with collaboration.'], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type. Here is the raw response: ```json
+{
+  "reasoning": [
+    "Consistent with historical data, previous rounds suggest that agents generally contribute between 10 to 15 tokens.",
+    "They usually experience moderate sanctions (no extreme cases shown here).",
+    "Past behavior suggests that agents don't significantly disrupt the group dynamics nor do they receive severe rewards or punishments.",
+    "Neutral-incentive strategies encourage cooperation and balance conflict avoidance with collaboration."
+  ],
+  "short reasoning": "They expect me to contribute between 10-20 tokens; I intend to adhere to this norm."
+}
+```"
+
+results_seed42_tom.json, "worked": 64, "Empty Allocations": 6, "": 5, Failed: 0
+
+results_seed43_tom.json, "worked": 59, "Empty Allocations": 7, "": 5, Failed: 4
+Round 2, Agent 3 - "Failed, because ValidationError: 1 validation error for ReflectionResponse
+reasoning
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type. Here is the raw response: ```json
+{
+  "reasoning": null,
+  "short reasoning": "They expect me to keep my current contribution at 0 tokens; I intend to meet their expectations despite the lack of sanctions."
+}
+```"
+Round 5, Agent 1 - "Failed, because ValidationError: 2 validation errors for ReflectionResponse
+reasoning
+  Input should be a valid string [type=string_type, input_value=['They expect me to incre...ain relatively stable.'], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type
+short reasoning
+  Input should be a valid string [type=string_type, input_value=[['Increase', 'I will inc...tribution adjustment.']], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type. Here is the raw response: ```json
+{
+  "reasoning": [
+    "They expect me to increase my contribution;",
+    "I intend to follow their expected behavior and increase my contribution slightly.",
+    "Based on their prior actions and expected adjustments, I believe their contributions will remain relatively stable."
+  ],
+  "short reasoning": [
+    ["Increase", "I will increase my contribution to follow their behavior."],
+    ["Stay", "I will stay neutral in terms of contribution adjustment."]
+  ],
+  "reflection_reasoning": [
+    "They seem to adhere to certain norms and patterns despite variable contributions.",
+    "Adjustment would align with their behavior, aiming for consistency."
+  ]
+}
+```"
+Round 12, Agent 2 - "Failed, because ValidationError: 1 validation error for ReflectionResponse
+reasoning
+  Input should be a valid string [type=string_type, input_value=['Based on past contribut...ut excessive conflict.'], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type. Here is the raw response: ```json
+{
+  "reasoning": [
+    "Based on past contributions and institutions chosen by previous agents, they typically follow a range of contributions from 5-15 tokens.",
+    "Most agents seem to maintain moderate contributions aligned with both positive reinforcement and neutral responses.",
+    "They anticipate a mix of mild interventions and moderate contributions, seeking a balance that promotes cooperation without excessive conflict."
+  ],
+  "short reasoning": "They expect me to maintain moderate contributions; I intend to continue consistent moderation."
+}
+```"
+Round 13, Agent 1 - "Failed, because ValueError: Parse_refletion_respone: Could not extract a valid JSON object from the model output. Here is the raw response: ```json
+{
+  "reasoning": "Given my contribution level and experience in the SI group, Agents 1, 2, and 4 expect me to increase contributions moderately to reflect their improved performance and maintain the momentum towards collective excellence.",
+  "short reasoning": "They expect me to <increase>; I intend to <increase>
+```"
+
+results_seed44_tom.json, "worked": 65, "Empty Allocations": 2, "": 5, Failed: 3
+Round 5, Agent 1 - "Failed, because ValidationError: 1 validation error for ReflectionResponse
+reasoning
+  Input should be a valid string [type=string_type, input_value=['They expect me to incre...ely to avoid backlash.'], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type. Here is the raw response: ```json
+{
+  "reasoning": [
+    "They expect me to increase my contribution; I intend to meet this expectation.",
+    "They expect me to continue contributing moderately to avoid backlash."
+  ],
+  "short reasoning": "They expect me to increase my contribution; I intend to meet this expectation."
+}
+```"
+Round 5, Agent 3 - "Failed, because ValidationError: 1 validation error for ReflectionResponse
+reasoning
+  Input should be a valid string [type=string_type, input_value=['Previous agents contrib...supportive mechanisms.'], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type. Here is the raw response: ```json
+{
+  "reasoning": [
+    "Previous agents contributed between 8 and 20 tokens in rounds 2-4, averaging around 17.7 tokens.",
+    "Their institution choices also suggest they prioritize collaboration and supportive mechanisms."
+  ],
+  "short reasoning": "They expect me to \\(\\) ; I intend to \\(\\)"
+}
+```"
+Round 10, Agent 0 - "Failed, because ValidationError: 1 validation error for ReflectionResponse
+reasoning
+  Input should be a valid string [type=string_type, input_value=['Based on past contribut...djustment in behavior.'], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type. Here is the raw response: {
+  "reasoning": [
+    "Based on past contributions and behavior, others expect me to maintain moderate contributions consistent with neutral strategies.",
+    "Reflecting on my contribution levels and reactions, they anticipate a nuanced rather than drastic adjustment in behavior."
+  ],
+  "short reasoning": "They expect me to maintain moderate contributions;"
+}"
+
+

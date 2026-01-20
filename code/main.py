@@ -1,4 +1,10 @@
 import os
+from dotenv import load_dotenv
+from pathlib import Path
+#--- Load environment variables from .env file ---
+load_dotenv(Path(__file__).resolve().parent / ".env")
+print("DEBUG BASE_URL:", os.getenv("OPENAI_BASE_URL"))
+
 import argparse
 from agent import Agent
 from environment import Environment
@@ -7,8 +13,15 @@ from azure_openai_client import AzureOpenAIClient
 from openrouter_client import OpenRouterClient
 from kluster_ai_client import KlusterAIClient
 from openai_client import OpenAIClient
+from rtpt import RTPT
+		
 
 def main():
+
+    #--- Initialize RTPT for progress tracking ---
+    rtpt = RTPT(name_initials='RTPT_yourNameInitials', experiment_name='RTPT_experimentName', max_iterations=10)
+    rtpt.start()
+
     parser = argparse.ArgumentParser(
         description="Run the public goods game simulation with configurable API clients."
     )
@@ -46,12 +59,19 @@ def main():
                         help=f"Number of rounds for the simulation (default: {parameters.NUM_ROUNDS})")
     parser.add_argument('--num-agents', type=int, default=parameters.NUM_AGENTS,
                         help=f"Number of agents in the simulation (default: {parameters.NUM_AGENTS})")
-
+    parser.add_argument('--seed', type=int, default=parameters.SEED,
+                        help=f"Random seed for the simulation (default: {parameters.SEED})")
+    parser.add_argument('--reflection-type', type=str, default=parameters.REFLECTION_TYPE,
+                        help=f"Reflection types for agents (default: {parameters.REFLECTION_TYPE})")
+    parser.add_argument('--no-reflection', action='store_false', default=parameters.REFLECTION_BOOL, help="Disable reflection for agents")
     args = parser.parse_args()
 
     # Override parameters with command-line values (if provided)
     parameters.NUM_ROUNDS = args.num_rounds
     parameters.NUM_AGENTS = args.num_agents
+    parameters.SEED = args.seed
+    parameters.REFLECTION_BOOL = args.no_reflection
+    parameters.REFLECTION_TYPE = args.reflection_type
 
     # --- Initialize Main API Client ---
     api_provider = args.api_provider.lower()
@@ -133,9 +153,8 @@ def main():
     if parameters.SAVE_RESULTS:
         env.save_results_to_filename(
             results_filename,
-            model_name,  # Main model name for filename
-            parameters.NUM_AGENTS,
-            parameters.NUM_ROUNDS
+            parameters.SEED,
+            parameters.REFLECTION_TYPE if parameters.REFLECTION_BOOL else "og"
         )
 
     if hasattr(api_client, 'get_total_cost'):
