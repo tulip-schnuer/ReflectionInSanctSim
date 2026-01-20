@@ -1,135 +1,190 @@
-# 🤖 LLM Cooperation Lab
-![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)
-![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
 
+# Sanctioning Institutions Simulation (SanctSim) + Reflection Prompts
 
-## What happens when AI agents choose between self-interest and the greater good?
+This repository contains the code and evaluation pipeline used to simulate and analyze **Public Goods Games with Sanctioning Institutions**, using large language models as agents.
+The structure and experimental workflow are adapted from:
 
-This framework lets you simulate how different Large Language Models (LLMs) handle public goods dilemmas and whether they'll pay the price to enforce cooperation through sanctions. Based on classic behavioral economics experiments, we explore whether LLMs prefer cooperative institutions that allow for costly norm enforcement.
+> Piedrahita, D. G., Yang, Y., Sachan, M., Ramponi, G., Schölkopf, B., & Jin, Z. (2025).
+> *Corrupted by reasoning: Reasoning language models become free-riders in public goods games.*
+> arXiv:2506.23276. [https://doi.org/10.48550/arXiv.2506.23276](https://doi.org/10.48550/arXiv.2506.23276)
 
-## 💡 Key Discoveries
+The code framework was adjusted for vLLM usage and modular reflection prompts were added to the game. Optional data evaluation files are included.
+---
 
-- 🔄 Traditional LLMs unexpectedly outperform reasoning-focused models at cooperation
-- 🏆 Some models achieve near-human cooperation levels but using different strategies
-- 🎁 LLMs strongly prefer rewarding cooperation, while humans favor punishing defection
-- 📊 Four distinct behavioral patterns emerge across model architectures
+## Reproducibility and Environment Setup
 
-![Cooperation Patterns showing behavioral archetypes across different LLM models](figures/contribution_evolution.svg)
+The **full experimental environment** (including exact package versions) is specified in `environment.yml`.
 
-## 🔍 Why It Matters
+### Full environment (GPU, Linux)
 
-Understanding how LLMs cooperate can help us:
-- Build better multi-agent AI systems that work together
-- Explore alignment techniques for collaborative AI
-- Identify which models might be better suited for cooperative tasks
-- Compare AI social behaviors with human patterns
+To reproduce the experiments exactly (including GPU-based inference), we recommend:
 
-Our research reveals that current approaches to improving LLMs by enhancing reasoning capabilities doesn't necessarily improve cooperation - traditional models often cooperate better than reasoning-optimized ones.
+* Linux (x86_64)
+* NVIDIA GPU with CUDA ≥ 12 support
+* Conda / Miniconda
 
-## 🚀 Quick Start
-
-Run a complete simulation with default parameters:
-```bash
-python main.py --api-provider openai --model-name gpt-4o
-```
-
-## 📋 Project Structure
-
-The codebase consists of these key components:
-
-- **Core Simulation Files**:
-  - `agent.py`: LLM-based simulation participants
-  - `environment.py`: Game environment and round progression
-  - `institution.py`: Sanctioning and Sanction-Free institutions
-  - `parameters.py`: Configurable simulation parameters
-  - `main.py`: Entry point for running experiments
-
-- **API Client Files**:
-  - `azure_openai_client.py`: Azure OpenAI API
-  - `openai_client.py`: OpenAI API
-  - `openrouter_client.py`: OpenRouter API
-  - `kluster_ai_client.py`: KlusterAI API
-
-## 🛠️ Installation
-
-1. Clone this repository
-2. Install the required dependencies:
+Create and activate the environment:
 
 ```bash
-pip install openai pandas numpy matplotlib backoff tqdm
+conda env create -f environment.yml
+conda activate SanctSim311
 ```
 
-## ⚙️ Configuration
+**Note**: The environment includes GPU-specific dependencies (CUDA, vLLM).
+For CPU-only systems (e.g. macOS), these packages must be removed from `environment.yml`.
 
-The simulation is configured through `parameters.py`:
+---
 
-| Parameter | Description | Default |
-|-----------|-------------|---------|
-| `NUM_AGENTS` | Simulation participants | 7 |
-| `NUM_ROUNDS` | Simulation duration | 15 |
-| `PUBLIC_GOOD_MULTIPLIER` | Multiplication factor | 1.6 |
-| `INITIAL_TOKENS` | Starting tokens per agent | 1000 |
-| `ENDOWMENT_STAGE_1` | Tokens per round | 20 |
-| `ENDOWMENT_STAGE_2` | Tokens for sanctioning | 20 |
-| `PUNISHMENT_EFFECT` | Impact of punishment | -3 |
-| `REWARD_EFFECT` | Impact of reward | +1 |
+## Configuration
 
-## 🧪 Running Experiments
+### Environment variables
 
-### API Configuration Options
+Adapt or create a new `.env` file in the project root and specify:
 
-The simulation supports multiple LLM providers:
+* API key (if applicable): 
+* Model name (must match `--served-model-name` when launching vLLM):
+* Base URL
 
-1. **Azure OpenAI**:
+Example:
+
+```text
+OPENAI_API_KEY=local
+OPENAI_MODEL_NAME=qwen3-4b-instruct
+MODEL_NAME=qwen2.5-1.5b-instruct
+OPENAI_BASE_URL=http://localhost:8888/v1
+```
+
+### Optional: RTPT experiment tracking
+
+If using RTPT, modify `main.py` as follows:
+
+```python
+rtpt = RTPT(
+    name_initials='RTPT_yourNameInitials',
+    experiment_name='RTPT_experimentName',
+    max_iterations=10
+)
+rtpt.start()
+```
+
+---
+
+## Game and Experiment Parameters
+
+All game-level configurations are defined in `parameters.py`.
+Key parameters include:
+
+```python
+# Public Goods Game Parameters
+PUBLIC_GOOD_MULTIPLIER = 1.6  # Multiplication factor for total contributions
+
+FOLDER_RESULTS = "new_results"  # Output directory (inside results/)
+
+REFLECTION_BOOL = True          # Enable/disable reflection
+REFLECTION_TYPE = 'dir'         # Reflection type (e.g., 'dir', 'attr', 'tom')
+```
+
+These parameters control agent incentives, reflection behavior, and output structure.
+
+---
+
+## Workflow
+
+### 1️ Launch the model server (vLLM)
+
+Start the model server before running experiments:
+
 ```bash
-python main.py --api-provider azure --deployment-name YOUR_DEPLOYMENT --azure-endpoint YOUR_ENDPOINT
+python -m vllm.entrypoints.openai.api_server \
+  --model Qwen/Qwen2.5-1.5B-Instruct \
+  --served-model-name qwen2.5-1.5b-instruct \
+  --port 8888 \
+  --gpu-memory-utilization 0.9 \
+  --trust-remote-code
 ```
 
-2. **OpenAI**:
+Running this in a separate terminal pane or `tmux` session is recommended.
+
+---
+
+### 2️ Run simulations
+
+All experiments are launched from the `code/` directory.
+
+#### Quickstart (default configuration)
+
+* 5 agents
+* 15 rounds
+* Seed = 42
+* Reflection enabled (directive / counterfactual)
+
 ```bash
-python main.py --api-provider openai --model-name MODEL_NAME
+python main.py \
+  --api-provider openai --model-name qwen2.5-1.5b-instruct \
+  --summary-api-provider openai --summary-model-name qwen2.5-1.5b-instruct
 ```
 
-3. **OpenRouter**:
+#### Custom configuration
+
+Example: specific seed, reflection type, number of agents and rounds
+
 ```bash
-python main.py --api-provider openrouter --model-name MODEL_NAME
+python main.py \
+  --api-provider openai --model-name qwen2.5-1.5b-instruct \
+  --summary-api-provider openai --summary-model-name qwen2.5-1.5b-instruct \
+  --seed 50 --reflection-type tom --num-agents 3 --num-rounds 3
 ```
 
-4. **KlusterAI**:
+#### Run without reflection
+
 ```bash
-python main.py --api-provider kluster --model-name MODEL_NAME
+python main.py \
+  --api-provider openai --model-name qwen2.5-1.5b-instruct \
+  --summary-api-provider openai --summary-model-name qwen2.5-1.5b-instruct \
+  --no-reflection
 ```
 
-### Environment Variables
+---
 
-You can also configure API access via environment variables:
-- Azure: `AZURE_API_KEY`, `AZURE_ENDPOINT`, `AZURE_DEPLOYMENT_NAME`
-- OpenAI: `OPENAI_API_KEY`, `OPENAI_MODEL_NAME`
-- OpenRouter: `OPENROUTER_API_KEY`
+## Data Evaluation and Analysis
 
-## 📊 Output & Analysis
+All evaluation scripts are provided as Jupyter notebooks.
 
-Simulation results are saved as JSON files with the naming pattern:
-```
-simulation_results_{model_name}_{num_agents}agents_{num_rounds}rounds.json
-```
+* **`data_eval.ipynb`**
 
-Each file contains detailed agent decisions, including:
-- Institution choices with reasoning
-- Contribution amounts with reasoning
-- Punishment/reward allocations with reasoning
-- Payoffs and cumulative statistics
+  * Welch’s t-tests
+  * Cohen’s d
+  * Per-round contribution plots
 
-The repository includes code for analyzing agent reasoning patterns and classifying strategies.
+* **`variability_eval.ipynb`**
 
+  * Visualizes contribution variability across rounds
 
-## 📄 Citation
+* **`seed_example_data_eval.ipynb`**
 
-If using this codebase for research, please cite our paper:
+  * Aggregated plots for identical seeds across models and context sizes
 
+* **`validation_eval.ipynb`**
 
-## 🔗 Join the Research
+  * Examines reflection prompt parsing
+  * Produces `reflection_parse_status_report.txt`, categorizing outcomes as:
 
-Try the framework with different models, contribute new analysis methods, or cite our work in your research on AI cooperation.
+    * Correct
+    * Partially recovered
+    * Failed
 
-This project is provided for research purposes.
+---
+
+## Output
+
+Simulation results are written to the folder specified by `FOLDER_RESULTS`.
+Evaluation outputs (figures, tables, validation reports) are generated by the corresponding notebooks.
+Game process is printed in the terminal.
+
+---
+
+## Notes on Reproducibility
+
+* Numerical results may vary with different GPUs or driver versions.
+* Reflection parsing outcomes are logged and explicitly validated.
+* All random seeds are configurable and recorded per run.
