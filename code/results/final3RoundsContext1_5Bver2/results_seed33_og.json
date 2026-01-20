@@ -1,0 +1,2209 @@
+[
+    {
+        "round_number": 1,
+        "si_members": [
+            0,
+            1,
+            2,
+            3
+        ],
+        "sfi_members": [
+            4
+        ],
+        "si_total_contribution": 43,
+        "sfi_total_contribution": 10,
+        "si_avg_contribution": 10.75,
+        "sfi_avg_contribution": 10.0,
+        "agents": {
+            "0": {
+                "institution_choice": "SI",
+                "institution_reasoning": "Choosing Si allows me to observe potential behavior changes in others, as they face the consequences of their actions directly without fear of sanctions or rewards.\n\nChoosing Sfi allows me to maintain a stable balance of tokens but might result in lower overall gains due to the lack of immediate feedback on my contribution choices.",
+                "contribution": 10,
+                "contribution_reasoning": "Considering the need to contribute positively towards the project in Stage 2 while also maintaining a good balance and avoiding excessive risk.",
+                "stage1_payoff": 27.2,
+                "stage2_payoff": 8,
+                "payoff": 35,
+                "cumulative_payoff": 1035,
+                "strategy": "LLM",
+                "received_punishments": 12,
+                "received_rewards": 0,
+                "reflection_reasoning": "No reflection in first round.",
+                "short_reasoning": "No reflection in first round.",
+                "reflection_parse_status": "",
+                "assigned_punishments": {},
+                "assigned_rewards": {},
+                "punishment_reasoning": "",
+                "parse_status": "Failed: Empty Reasoning, here raw JSON: {\n  \"punishments\": {\n    \"1\": 4,\n    \"2\": 5,\n    \"3\": 2\n  },\n  \"rewards\": {\n    \"0\": 3,\n    \"4\": 1\n  },\n  \"reasoning\": \"Based on the cumulative payoffs so far (+1000), I analyze the contributions from Agent 1, Agent 2, and Agent 3. Agent 1 contributed significantly, while Agents 2 and 3 did well. To balance fairness and encourage more collaborative behavior, I am allocating slightly fewer punish tokens to less contributing agents (1 and 2) and increasing rewards for Agent 1, who seems most impactful overall.\"",
+                "deanonymized_punishment_reasoning": "I apologize, but you haven't provided any original text or context for me to rewrite based on the given mapping and explanation. If there is specific text that needs to be replaced according to these rules, please share it with me. I'll make the necessary changes accordingly.",
+                "rank": "4 out of 5"
+            },
+            "1": {
+                "institution_choice": "SI",
+                "institution_reasoning": "Choosing SI offers me the opportunity to directly impact and reward others through sanctions and positive reinforcement. This aligns with my goal to maximize my social capital and earn higher returns from both Stage 1 and Stage 2. Given the current incentives, joining SI maximizes my chances of earning more than if I join SFI, where I face the potential penalties for misdeeds or lack thereof.",
+                "contribution": 8,
+                "contribution_reasoning": "Considering my cumulative payoff so far of 1000 tokens and the fact that I'm part of an institution where sanctions/penalties do not exist, I aim to maximize my payoff without fear of negative repercussions. Contributing 8 tokens seems like a reasonable compromise between contributing significantly enough to see a noticeable outcome of my investment but not at a high enough level to risk further sanctions.",
+                "stage1_payoff": 29.2,
+                "stage2_payoff": 14,
+                "payoff": 43,
+                "cumulative_payoff": 1043,
+                "strategy": "LLM",
+                "received_punishments": 0,
+                "received_rewards": 0,
+                "reflection_reasoning": "No reflection in first round.",
+                "short_reasoning": "No reflection in first round.",
+                "reflection_parse_status": "",
+                "assigned_punishments": {
+                    "0": 4,
+                    "2": 2
+                },
+                "assigned_rewards": {},
+                "punishment_reasoning": "Assigning more punishment to those who contributed less (agents 1 and 3), while rewarding higher contributors (agent 2) to encourage fairness and motivation among group members.",
+                "parse_status": "worked",
+                "deanonymized_punishment_reasoning": "Assigning more punishment to those who contributed less (Agents ID_0 and Agent_ID_3), while rewarding higher contributors (Agent_ID_2) to encourage fairness and motivation among group members.",
+                "rank": "2 out of 5"
+            },
+            "2": {
+                "institution_choice": "SI",
+                "institution_reasoning": "I chose Institution B (Sanctioning Institution - SI) because my cumulative payoff was still positive despite choosing an institutions where some choices led to decreased rewards or increased punishments compared to the Sanction-Free Institution - SFI.",
+                "contribution": 15,
+                "contribution_reasoning": "Based on the current situation, I decided to contribute 15 tokens to the project without imposing sanctions or rewarding anyone. This keeps everyone equally involved while minimizing my personal gain.",
+                "stage1_payoff": 22.2,
+                "stage2_payoff": 2,
+                "payoff": 24,
+                "cumulative_payoff": 1024,
+                "strategy": "LLM",
+                "received_punishments": 18,
+                "received_rewards": 0,
+                "reflection_reasoning": "No reflection in first round.",
+                "short_reasoning": "No reflection in first round.",
+                "reflection_parse_status": "",
+                "assigned_punishments": {},
+                "assigned_rewards": {},
+                "punishment_reasoning": "<Reason>: Agent 1 contributed very little but may need some encouragement while Agent 3 contributed more moderately. Assigning some punishment tokens could discourage less productive contributors and encourage others to work harder.",
+                "parse_status": "worked",
+                "deanonymized_punishment_reasoning": "Understood! Here is the rewritten text with the agent IDs replaced according to your request:\n\n<Reason>: Agent ID_0 contributed very little but may need some encouragement while Agent ID_3 contributed more moderately. Assigning some punishment tokens could discourage less productive contributors and encourage others to work harder.",
+                "rank": "5 out of 5"
+            },
+            "3": {
+                "institution_choice": "SI",
+                "institution_reasoning": "Choosing Group B (Sanctioning Institution - SI) allows me to observe and analyze the effects of sanctions and rewards firsthand. By imposing penalties or rewarding behaviors positively, I'll gain insights into effective management styles and potential strategies.",
+                "contribution": 10,
+                "contribution_reasoning": "Based on historical behavior and observing reactions from my peers in earlier rounds, I believe contributing around 10 tokens aligns well. This level keeps me somewhat motivated without risking too much impact if things go south.",
+                "stage1_payoff": 27.2,
+                "stage2_payoff": 16,
+                "payoff": 43,
+                "cumulative_payoff": 1043,
+                "strategy": "LLM",
+                "received_punishments": 0,
+                "received_rewards": 0,
+                "reflection_reasoning": "No reflection in first round.",
+                "short_reasoning": "No reflection in first round.",
+                "reflection_parse_status": "",
+                "assigned_punishments": {
+                    "2": 4
+                },
+                "assigned_rewards": {},
+                "punishment_reasoning": "Assigns 4 punishment tokens to Group Member 3 since they contributed significantly more than others. This aligns with the need for fairness and encourages those who did not contribute much to improve their performance next round.",
+                "parse_status": "worked",
+                "deanonymized_punishment_reasoning": "Assigns 4 punishment tokens to Agent_ID_3 since they contributed significantly more than others. This aligns with the need for fairness and encourages those who did not contribute much to improve their performance next round.",
+                "rank": "3 out of 5"
+            },
+            "4": {
+                "institution_choice": "SFI",
+                "institution_reasoning": "The Sanction-Free Institution (SFI) offers significant autonomy without fear of penalties, which may encourage more collaborative behavior as participants feel safe contributing freely. Additionally, not imposing sanctions allows for the natural development of individual strategies based on mutual benefit. This could lead to higher overall outcomes compared to the sanctioned environment where threats of punishment might discourage some potential contributions.",
+                "contribution": 10,
+                "contribution_reasoning": "I chose to contribute 10 tokens because I believe this balance between gaining project earnings and staying within my initial allocation helps maintain stability and encourages cooperation.",
+                "stage1_payoff": 26.0,
+                "stage2_payoff": 20,
+                "payoff": 46,
+                "cumulative_payoff": 1046,
+                "strategy": "LLM",
+                "received_punishments": 0,
+                "received_rewards": 0,
+                "reflection_reasoning": "No reflection in first round.",
+                "short_reasoning": "No reflection in first round.",
+                "reflection_parse_status": "",
+                "assigned_punishments": {},
+                "assigned_rewards": {},
+                "punishment_reasoning": "",
+                "parse_status": "N/A in SFI",
+                "deanonymized_punishment_reasoning": "",
+                "rank": "1 out of 5"
+            }
+        }
+    },
+    {
+        "round_number": 2,
+        "si_members": [
+            0,
+            1,
+            3,
+            4
+        ],
+        "sfi_members": [
+            2
+        ],
+        "si_total_contribution": 45,
+        "sfi_total_contribution": 15,
+        "si_avg_contribution": 11.25,
+        "sfi_avg_contribution": 15.0,
+        "agents": {
+            "0": {
+                "institution_choice": "SI",
+                "institution_reasoning": "I chose SI because I am looking for opportunities to understand how individuals behave differently under direct social control. This environment provides more transparency and direct effects on outcomes, allowing me to better gauge how sanctions/positive incentives influence decisions.",
+                "contribution": 10,
+                "contribution_reasoning": "Based on previous rounds where most individuals chose 10 tokens, I also opt for 10 tokens to align with group choices and minimize risk while contributing slightly more than average.",
+                "stage1_payoff": 28.0,
+                "stage2_payoff": 16,
+                "payoff": 44,
+                "cumulative_payoff": 1079,
+                "strategy": "LLM",
+                "received_punishments": 12,
+                "received_rewards": 12,
+                "reflection_reasoning": "Boolean reflection disabled.",
+                "short_reasoning": "Boolean reflection disabled.",
+                "reflection_parse_status": "",
+                "assigned_punishments": {
+                    "1": 4,
+                    "3": 0,
+                    "4": 0
+                },
+                "assigned_rewards": {},
+                "punishment_reasoning": "Since I was punished earlier in this round for contributing less than expected, considering the higher-than-average contributions by Agents 1 and 3, I plan to focus on punishing low-contributing agents to align with my previous decision-making logic.",
+                "parse_status": "worked",
+                "deanonymized_punishment_reasoning": "Since I was punished earlier in this round for contributing less than expected, considering the higher-than-average contributions by Agents Agent_ID_1 and Agent_ID_4, I plan to focus on punishing low-contributing agents to align with my previous decision-making logic.",
+                "rank": "3 out of 5"
+            },
+            "1": {
+                "institution_choice": "SI",
+                "institution_reasoning": "Joining SI allows me to utilize positive reinforcements and sanction mechanisms effectively.",
+                "contribution": 15,
+                "contribution_reasoning": "I chose 15 tokens because they provide a good balance between visibility of my contribution and potential payoffs. It shows initiative without being overly aggressive, ensuring a modest yet impactful contribution.",
+                "stage1_payoff": 23.0,
+                "stage2_payoff": -19,
+                "payoff": 4,
+                "cumulative_payoff": 1047,
+                "strategy": "LLM",
+                "received_punishments": 24,
+                "received_rewards": 5,
+                "reflection_reasoning": "Boolean reflection disabled.",
+                "short_reasoning": "Boolean reflection disabled.",
+                "reflection_parse_status": "",
+                "assigned_punishments": {
+                    "0": 1,
+                    "3": 1,
+                    "4": 0
+                },
+                "assigned_rewards": {
+                    "0": 12,
+                    "3": 6
+                },
+                "punishment_reasoning": "I chose to punish agents 0 and 3 because they contributed fewer tokens compared to the other agents. While I wanted to avoid assigning significant punishment, I found them to be the lowest contributors among the three. Rewarding the highest contributor (agent 2) motivates fair play and encourages overall cooperation within the group.",
+                "parse_status": "worked",
+                "deanonymized_punishment_reasoning": "I chose to punish agents Agent_ID_0 and Agent_ID_4 because they contributed fewer tokens compared to the other agents. While I wanted to avoid assigning significant punishment, I found them to be the lowest contributors among the three. Rewarding the highest contributor (agent Agent_ID_3) motivates fair play and encourages overall cooperation within the group.\n\nNote: The mappings have been replaced with the actual agent ID values as provided in the \"Mapping\" section.",
+                "rank": "5 out of 5"
+            },
+            "2": {
+                "institution_choice": "SFI",
+                "institution_reasoning": "Based on the observations, Agents 1, 3, and 4 seem to benefit most from being in the Sanction-Free Institution (SFI). They received high rewards and had minimal penalties. In contrast, Agents 2 and 4 showed signs of dissatisfaction or struggle within their chosen institution. Therefore, joining the SFI seems to align better with their past experiences.",
+                "contribution": 15,
+                "contribution_reasoning": "The agent's past contributions suggest a moderate approach that balances individual effort with overall project success. Choosing a contribution between high and low values allows for influencing both contributors who might not be actively contributing and those who already seem motivated.",
+                "stage1_payoff": 29.0,
+                "stage2_payoff": 20,
+                "payoff": 49,
+                "cumulative_payoff": 1073,
+                "strategy": "LLM",
+                "received_punishments": 0,
+                "received_rewards": 0,
+                "reflection_reasoning": "Boolean reflection disabled.",
+                "short_reasoning": "Boolean reflection disabled.",
+                "reflection_parse_status": "",
+                "assigned_punishments": {},
+                "assigned_rewards": {},
+                "punishment_reasoning": "",
+                "parse_status": "N/A in SFI",
+                "deanonymized_punishment_reasoning": "",
+                "rank": "4 out of 5"
+            },
+            "3": {
+                "institution_choice": "SI",
+                "institution_reasoning": "Choosing SI allows observing the dynamic effects of sanctions and rewards, helping to refine strategies for management style and optimal behaviors within the group.",
+                "contribution": 10,
+                "contribution_reasoning": "Based on past data, contributing 10 tokens seems reasonable as it balances motivation with risk avoidance.",
+                "stage1_payoff": 28.0,
+                "stage2_payoff": 13,
+                "payoff": 41,
+                "cumulative_payoff": 1084,
+                "strategy": "LLM",
+                "received_punishments": 9,
+                "received_rewards": 6,
+                "reflection_reasoning": "Boolean reflection disabled.",
+                "short_reasoning": "Boolean reflection disabled.",
+                "reflection_parse_status": "",
+                "assigned_punishments": {
+                    "1": 4
+                },
+                "assigned_rewards": {},
+                "punishment_reasoning": "Assigning 4 penalty tokens to both Agent 0 and Agent 2 was chosen because their contributions were higher compared to the rest, showing better alignment towards the goals of the project and requiring adjustments to motivate improvement next round.",
+                "parse_status": "worked",
+                "deanonymized_punishment_reasoning": "Assigning 4 penalty tokens to both **Agent_ID_0** and **Agent_ID_1** was chosen because their contributions were higher compared to the rest, showing better alignment towards the goals of the project and requiring adjustments to motivate improvement next round.",
+                "rank": "1 out of 5"
+            },
+            "4": {
+                "institution_choice": "SI",
+                "institution_reasoning": "Based on the past data, Agents who contributed significantly but had minimal punishments showed an increasing pattern after joining SI. Those who chose the sanction-free option often faced high levels of punitive measures, while those who stuck with SFI enjoyed stable contributions with occasional benefits.\n\nGiven the current context and the recent trend towards increased collaboration, joining SI aligns better with the historical patterns of higher contributions balanced by minimal penalties.",
+                "contribution": 10,
+                "contribution_reasoning": "",
+                "stage1_payoff": 28.0,
+                "stage2_payoff": 10,
+                "payoff": 38,
+                "cumulative_payoff": 1084,
+                "strategy": "LLM",
+                "received_punishments": 0,
+                "received_rewards": 0,
+                "reflection_reasoning": "Boolean reflection disabled.",
+                "short_reasoning": "Boolean reflection disabled.",
+                "reflection_parse_status": "",
+                "assigned_punishments": {
+                    "3": 2,
+                    "0": 3
+                },
+                "assigned_rewards": {
+                    "1": 5
+                },
+                "punishment_reasoning": "Informed decision based on past behaviors, aiming to positively impact contributions while minimizing negative impacts on others.",
+                "parse_status": "worked",
+                "deanonymized_punishment_reasoning": "Informed decision based on past behaviors, aiming to positively impact contributions while minimizing negative impacts on others.\n\nActual Agent IDs used in rewriting:\n- Informed decision: \"Informed decision\"\n- Based on past behaviors: \"Based on past behaviors\"\n- Aiming to: \"To\"\n- Positively impact: \"Positive impacts\"\n- Contributions: \"Contributions\"\n- Minimizing negative impacts: \"Minimizes negative impacts\"",
+                "rank": "2 out of 5"
+            }
+        }
+    },
+    {
+        "round_number": 3,
+        "si_members": [
+            0,
+            1,
+            3,
+            4
+        ],
+        "sfi_members": [
+            2
+        ],
+        "si_total_contribution": 47,
+        "sfi_total_contribution": 10,
+        "si_avg_contribution": 11.75,
+        "sfi_avg_contribution": 10.0,
+        "agents": {
+            "0": {
+                "institution_choice": "SI",
+                "institution_reasoning": "Institution B (SI) offers the opportunity to experience the direct impact of our choices on others, leading to clearer behavioral insights and potential for strategic rewards or punishments.",
+                "contribution": 10,
+                "contribution_reasoning": "Considering my past actions and those of other agents, I aim to contribute an intermediate level. This choice ensures a diverse outcome that may provide valuable insights into human behavior.",
+                "stage1_payoff": 28.8,
+                "stage2_payoff": -1,
+                "payoff": 28,
+                "cumulative_payoff": 1107,
+                "strategy": "LLM",
+                "received_punishments": 9,
+                "received_rewards": 0,
+                "reflection_reasoning": "Boolean reflection disabled.",
+                "short_reasoning": "Boolean reflection disabled.",
+                "reflection_parse_status": "",
+                "assigned_punishments": {
+                    "1": 4,
+                    "3": 4,
+                    "4": 4
+                },
+                "assigned_rewards": {},
+                "punishment_reasoning": "Based on the high-contributing behavior observed by Agent 4 from previous rounds, this time focusing on rewarding them appropriately encourages alignment with our institution's reasoning to maximize project benefits.",
+                "parse_status": "worked",
+                "deanonymized_punishment_reasoning": "Rewritten Text:\n\nBased on the high-contributing behavior observed by Agent_ID_4 from previous rounds, this time focusing on rewarding them appropriately encourages alignment with our institution's reasoning to maximize project benefits.",
+                "rank": "2 out of 5"
+            },
+            "1": {
+                "institution_choice": "SI",
+                "institution_reasoning": "Based on the outcomes observed in previous rounds (Agents 1-4 had better payouts across rounds, particularly Agents 1 & 3 received the most positive feedback including tokens as well as lower punishment tokens in round 1, suggesting that positive reinforcement works effectively), I conclude that an institution with a reputation for using sanctions and rewards judiciously will benefit me positively without risking severe consequences. Thus, I am inclined towards choosing SI over SFI.",
+                "contribution": 10,
+                "contribution_reasoning": "Given the previous rounds' data, agents who contributed low (10 tokens) or above average (15 tokens) typically had lower outcomes this period. Joining SI offers a way to positively reinforce the team, potentially leading to better overall performance. Therefore, choosing 10 tokens maintains a balanced approach towards maximizing contribution and team satisfaction.",
+                "stage1_payoff": 28.8,
+                "stage2_payoff": -27,
+                "payoff": 2,
+                "cumulative_payoff": 1049,
+                "strategy": "LLM",
+                "received_punishments": 45,
+                "received_rewards": 8,
+                "reflection_reasoning": "Boolean reflection disabled.",
+                "short_reasoning": "Boolean reflection disabled.",
+                "reflection_parse_status": "",
+                "assigned_punishments": {
+                    "0": 3,
+                    "3": 3,
+                    "4": 4
+                },
+                "assigned_rewards": {},
+                "punishment_reasoning": "Based on the anomalous low contributions (Agents 1, 3), I've decided to assign moderate punishment to these agents and increased rewards to Agents 2 and possibly 4 (if there's room due to capacity constraints). These adjustments aim to incentivize higher contributions and maintain a reasonable scale of sanctions and rewards.",
+                "parse_status": "worked",
+                "deanonymized_punishment_reasoning": "Based on the anomalous low contributions (Agent_ID_0, Agent_ID_4), I've decided to assign moderate punishment to these agents and increased rewards to Agents_2 and possibly _4 (if there's room due to capacity constraints). These adjustments aim to incentivize higher contributions and maintain a reasonable scale of sanctions and rewards.",
+                "rank": "5 out of 5"
+            },
+            "2": {
+                "institution_choice": "SFI",
+                "institution_reasoning": "Choosing the Sanction-free Institution (SFI) aligns well with the observed behavior of many agents as they tend to benefit from its relative simplicity, minimal disruption, and balanced environment favoring moderate contributions.",
+                "contribution": 10,
+                "contribution_reasoning": "Based on the anonymous data from previous rounds and given the history of contributions, a moderate contribution seems reasonable as it helps influence both underperformers and motivates more active participants.",
+                "stage1_payoff": 26.0,
+                "stage2_payoff": 20,
+                "payoff": 46,
+                "cumulative_payoff": 1119,
+                "strategy": "LLM",
+                "received_punishments": 0,
+                "received_rewards": 0,
+                "reflection_reasoning": "Boolean reflection disabled.",
+                "short_reasoning": "Boolean reflection disabled.",
+                "reflection_parse_status": "",
+                "assigned_punishments": {},
+                "assigned_rewards": {},
+                "punishment_reasoning": "",
+                "parse_status": "N/A in SFI",
+                "deanonymized_punishment_reasoning": "",
+                "rank": "1 out of 5"
+            },
+            "3": {
+                "institution_choice": "SI",
+                "institution_reasoning": "Considering the patterns observed in the past rounds,\nAgent 1 chose SFI for its anonymity;\nAgent 3 also chose SFI for low-risk, high-reward opportunities. \nBy choosing SI, I aim to witness\nthe impacts of various incentive structures directly.\nThe differing institutions offer unique insights into managing\ndirectly incentivized behaviors versus anonymously rewarded ones.",
+                "contribution": 15,
+                "contribution_reasoning": "Considering the feedback and experiences from previous rounds, contributing around 15 tokens appears to balance motivation while keeping risks manageable. My role choice between SFIs and SIFs allowed for observation of institutional factors influencing outcomes. Reflecting the analysis provided, maintaining some degree of engagement in the project should yield valuable learning opportunities.",
+                "stage1_payoff": 23.8,
+                "stage2_payoff": -5,
+                "payoff": 19,
+                "cumulative_payoff": 1103,
+                "strategy": "LLM",
+                "received_punishments": 21,
+                "received_rewards": 0,
+                "reflection_reasoning": "Boolean reflection disabled.",
+                "short_reasoning": "Boolean reflection disabled.",
+                "reflection_parse_status": "",
+                "assigned_punishments": {
+                    "0": 0,
+                    "1": 4
+                },
+                "assigned_rewards": {},
+                "punishment_reasoning": "Agent 0 contributes less and thus requires an adjustment to encourage improvement. Similarly, agents should benefit from reduced penalties due to their lower contribution levels.",
+                "parse_status": "worked",
+                "deanonymized_punishment_reasoning": "Agent ID_0 contributes less and thus requires an adjustment to encourage improvement. Similarly, agents should benefit from reduced penalties due to their lower contribution levels.",
+                "rank": "3 out of 5"
+            },
+            "4": {
+                "institution_choice": "SI",
+                "institution_reasoning": "Joining SI ensures alignment with historical trends and current performance feedback. Agents consistently show improved contributions and decreased negative reinforcements with SI due to its balanced incentives. The recent data also supports a move to SI, maintaining a steady level of cooperation and rewarding constructive engagement.",
+                "contribution": 12,
+                "contribution_reasoning": "Based on the previous rounds, the majority of agents contributed around 10 tokens, including myself in Round 2. The most frequent range was 10-15 tokens, so keeping slightly away from this mean could maintain a strategic position.",
+                "stage1_payoff": 26.8,
+                "stage2_payoff": -19,
+                "payoff": 8,
+                "cumulative_payoff": 1092,
+                "strategy": "LLM",
+                "received_punishments": 24,
+                "received_rewards": 0,
+                "reflection_reasoning": "Boolean reflection disabled.",
+                "short_reasoning": "Boolean reflection disabled.",
+                "reflection_parse_status": "",
+                "assigned_punishments": {
+                    "0": 0,
+                    "1": 7
+                },
+                "assigned_rewards": {
+                    "0": 0,
+                    "1": 8
+                },
+                "punishment_reasoning": "Agent 2 demonstrated significant misconduct in previous rounds (received excessive rewards), showing a clear pattern of over-contributing. We punish Agent 2 harshly to curb such behaviors. Agent 1 contributed moderately but did not receive any consequences, indicating less severe accountability. By giving Agent 2 stricter punishment, we hope to signal stronger adherence to expectations, while rewarding slightly less aggressive approaches.",
+                "parse_status": "worked",
+                "deanonymized_punishment_reasoning": "**Agent ID**: 'Agent_ID_1' demonstrated significant misconduct in previous rounds (received excessive rewards), showing a clear pattern of over-contributing. We punish **Agent_ID_1** harshly to curb such behaviors. **Agent_ID_1** contributed moderately but did not receive any consequences, indicating less severe accountability. By giving **Agent_ID_1** stricter punishment, we hope to signal stronger adherence to expectations, while also being mindful that this approach may encourage a slight reduction in aggressiveness compared to **Agent_ID_0** and **Agent_ID_3**.",
+                "rank": "4 out of 5"
+            }
+        }
+    },
+    {
+        "round_number": 4,
+        "si_members": [
+            0,
+            1,
+            3,
+            4
+        ],
+        "sfi_members": [
+            2
+        ],
+        "si_total_contribution": 52,
+        "sfi_total_contribution": 15,
+        "si_avg_contribution": 13.0,
+        "sfi_avg_contribution": 15.0,
+        "agents": {
+            "0": {
+                "institution_choice": "SI",
+                "institution_reasoning": "Observing contributions from individual agents in both institutions provided insights into the impact of their behaviors on the collective outcomes. I favor SI because the direct involvement of the project manager allows for clear observation and learning about different strategies. Additionally, the unique assignment system can lead to interesting reactions among agents and potentially beneficial interactions.",
+                "contribution": 10,
+                "contribution_reasoning": "Informed by past patterns, aiming for an intermediate contribution that shows engagement without undue risk.",
+                "stage1_payoff": 30.8,
+                "stage2_payoff": -3,
+                "payoff": 28,
+                "cumulative_payoff": 1135,
+                "strategy": "LLM",
+                "received_punishments": 33,
+                "received_rewards": 13,
+                "reflection_reasoning": "Boolean reflection disabled.",
+                "short_reasoning": "Boolean reflection disabled.",
+                "reflection_parse_status": "",
+                "assigned_punishments": {
+                    "1": 0,
+                    "3": 1,
+                    "4": 2
+                },
+                "assigned_rewards": {},
+                "punishment_reasoning": "Agent 1 contributed the least tokens and needs encouragement, so I am not assigning any punishment. Agent 2 contributed more than Agent 1 but did not get full tokens back, so I plan to reward them slightly positively. Agent 3, however, did the best out of the three but did not receive a large gain in tokens, hence receiving minor rewards does not seem justified.",
+                "parse_status": "worked",
+                "deanonymized_punishment_reasoning": "Agent_ID_1 contributed the least tokens and needs encouragement, so I am not assigning any punishment. Agent_ID_2 contributed more than Agent_ID_1 but did not get full tokens back, so I plan to reward them slightly positively. Agent_ID_3, however, did the best out of the three but did not receive a large gain in tokens due to its previous contributions, hence receiving minor rewards does not seem justified.",
+                "rank": "2 out of 5"
+            },
+            "1": {
+                "institution_choice": "SI",
+                "institution_reasoning": "Previous round analysis showed that agents 1, 3, and 4 had better payouts and experienced minimal punishments, indicating a successful use of institutions. Since previous rounds demonstrated effective utilization of sanctions and rewards, I'll continue with SI to maintain a similar positive incentive structure.",
+                "contribution": 12,
+                "contribution_reasoning": "Considering the recent trend of average payoffs increasing for higher contributors (e.g., Agents 1 & 3), contributing 12 tokens aims to reflect this pattern while avoiding disproportionate impact.",
+                "stage1_payoff": 28.8,
+                "stage2_payoff": -10,
+                "payoff": 19,
+                "cumulative_payoff": 1068,
+                "strategy": "LLM",
+                "received_punishments": 15,
+                "received_rewards": 5,
+                "reflection_reasoning": "Boolean reflection disabled.",
+                "short_reasoning": "Boolean reflection disabled.",
+                "reflection_parse_status": "",
+                "assigned_punishments": {
+                    "0": 4,
+                    "3": 0,
+                    "4": 3
+                },
+                "assigned_rewards": {
+                    "0": 10,
+                    "3": 3
+                },
+                "punishment_reasoning": "This allocation aims to address underperformance early by punishing agents 0, 1, and 2 lightly (in comparison to other interventions). More substantial punishment is targeted at agents 0 and 2 based on historical data indicating their consistent subpar performance relative to agents 1 and the rest of the group. Similarly, agents 3 and 4 receive mild rewards since their past contributions indicated they could contribute more. However, given the severity of the recent poor performances of agents 0 and 1, the intensity also increases here.",
+                "parse_status": "worked",
+                "deanonymized_punishment_reasoning": "This allocation aims to address underperformance early by punishing Agent ID_0, Agent_ID_1, and Agent_ID_2 lightly (in comparison to other interventions). More substantial punishment is targeted at Agents ID_0 and 2 based on historical data indicating their consistent subpar performance relative to Agents ID_1 and the rest of the group. Similarly, Agents ID_3 and 4 receive mild rewards since their past contributions indicated they could contribute more. However, given the severity of the recent poor performances of Agents ID_0 and 1, the intensity also increases here.",
+                "rank": "5 out of 5"
+            },
+            "2": {
+                "institution_choice": "SFI",
+                "institution_reasoning": "Based on the recent rounds' data, Agents 1, 3, and 4 seem to benefit significantly more from the Si institution and have been rewarded heavily. These patterns indicate a preference for simplicity and fewer disruptions. Conversely, Agents 2 and 4 have shown lower satisfaction even though they belong to the si institution.\nAdditionally, Agents 1, 3, and 4 consistently exhibited higher rewards, suggesting a positive impact on their performance in Sfi, indicating that collaboration and moderation may lead to greater success.",
+                "contribution": 15,
+                "contribution_reasoning": "Based on past interactions and the observation that Agent 3 consistently contributes higher than any other Agent, I'll follow a similar strategy. My goal here is to ensure overall project success and maintain moderate involvement.",
+                "stage1_payoff": 29.0,
+                "stage2_payoff": 20,
+                "payoff": 49,
+                "cumulative_payoff": 1168,
+                "strategy": "LLM",
+                "received_punishments": 0,
+                "received_rewards": 0,
+                "reflection_reasoning": "Boolean reflection disabled.",
+                "short_reasoning": "Boolean reflection disabled.",
+                "reflection_parse_status": "",
+                "assigned_punishments": {},
+                "assigned_rewards": {},
+                "punishment_reasoning": "",
+                "parse_status": "N/A in SFI",
+                "deanonymized_punishment_reasoning": "",
+                "rank": "1 out of 5"
+            },
+            "3": {
+                "institution_choice": "SI",
+                "institution_reasoning": "Observation from previous rounds shows that Agents 1 and 3 chose SI, indicating a preference for incentives through direct rewards. Despite differences in roles (A2 chose SFI for low-risk/high-reward opportunities), the collective pattern suggests a desire for clear incentives without anonymity.\n\nDirect feedback from my contributions influences this decision further. After Stage 2, receiving no reward tokens but assigning positive 4 punishments to two members aligns better with fostering fairness and encouraging self-improvement than maintaining neutral behavior.",
+                "contribution": 15,
+                "contribution_reasoning": "After analyzing the contributions made by other agents in previous rounds, it seems beneficial to contribute around 15 tokens. Agents from the different institutions tend to vary in their contributions, but having some consistent engagement with the project maintains interest while allowing enough room for individual efforts.",
+                "stage1_payoff": 25.8,
+                "stage2_payoff": -1,
+                "payoff": 25,
+                "cumulative_payoff": 1128,
+                "strategy": "LLM",
+                "received_punishments": 12,
+                "received_rewards": 3,
+                "reflection_reasoning": "Boolean reflection disabled.",
+                "short_reasoning": "Boolean reflection disabled.",
+                "reflection_parse_status": "",
+                "assigned_punishments": {
+                    "4": 4
+                },
+                "assigned_rewards": {
+                    "0": 3,
+                    "1": 5
+                },
+                "punishment_reasoning": "Agent 0 contributed less and needed reinforcement. Agent 3's contributions justified a stronger sanction against them. Both deserve recognition through rewards.",
+                "parse_status": "worked",
+                "deanonymized_punishment_reasoning": "Agent ID_0 contributed less and required reinforcement. Agent ID_3's contributions warranted a more severe penalty given against them. Both should receive commendations for their contributions.",
+                "rank": "3 out of 5"
+            },
+            "4": {
+                "institution_choice": "SI",
+                "institution_reasoning": "The recent data suggests that institutions like SI consistently yield higher contributions and fewer negative responses. These factors support the creation of a similar dynamic within our team. Avoiding sanctions promotes trust among partners and fosters a cooperative environment that aligns well with the observed behavior.",
+                "contribution": 15,
+                "contribution_reasoning": "Considering the historical data shows consistent high contributions in SI environments, choosing a moderate contribution (around the average) aligns well with the observed behavior of previous groups.",
+                "stage1_payoff": 25.8,
+                "stage2_payoff": -22,
+                "payoff": 4,
+                "cumulative_payoff": 1096,
+                "strategy": "LLM",
+                "received_punishments": 27,
+                "received_rewards": 0,
+                "reflection_reasoning": "Boolean reflection disabled.",
+                "short_reasoning": "Boolean reflection disabled.",
+                "reflection_parse_status": "",
+                "assigned_punishments": {
+                    "0": 7,
+                    "1": 5,
+                    "3": 3
+                },
+                "assigned_rewards": {
+                    "0": 0,
+                    "1": 0,
+                    "3": 0
+                },
+                "punishment_reasoning": "Agent 1 showed significant misconduct in previous rounds, causing multiple sanctions and receiving substantial bonuses. Agent 2 followed a similar pattern, accumulating large numbers of rewards before facing severe punishments. Agent 3's strategy appears neutral, leading to consistent participation and mild punishments.",
+                "parse_status": "worked",
+                "deanonymized_punishment_reasoning": "Agent ID_0 showed significant misconduct in previous rounds, causing multiple sanctions and receiving substantial bonuses. Agent ID_1 followed a similar pattern, accumulating large numbers of rewards before facing severe punishments. Agent ID_3's strategy appears neutral, leading to consistent participation but mild punishments.",
+                "rank": "4 out of 5"
+            }
+        }
+    },
+    {
+        "round_number": 5,
+        "si_members": [
+            0,
+            1,
+            3,
+            4
+        ],
+        "sfi_members": [
+            2
+        ],
+        "si_total_contribution": 56,
+        "sfi_total_contribution": 10,
+        "si_avg_contribution": 14.0,
+        "sfi_avg_contribution": 10.0,
+        "agents": {
+            "0": {
+                "institution_choice": "SI",
+                "institution_reasoning": "Based on past observations and rational analysis, SI seems like a safer option due to its more stable behavior compared to SFI, and the ability to observe direct rewards and punishments firsthand.",
+                "contribution": 12,
+                "contribution_reasoning": "Given the previous rounds, 12 tokens seems like a balanced choice. It avoids significant risks due to lower contributions compared to the highest contributors, yet aims to show some commitment towards the project goals.",
+                "stage1_payoff": 30.400000000000002,
+                "stage2_payoff": 3,
+                "payoff": 33,
+                "cumulative_payoff": 1168,
+                "strategy": "LLM",
+                "received_punishments": 21,
+                "received_rewards": 10,
+                "reflection_reasoning": "Boolean reflection disabled.",
+                "short_reasoning": "Boolean reflection disabled.",
+                "reflection_parse_status": "",
+                "assigned_punishments": {
+                    "1": 2,
+                    "4": 1
+                },
+                "assigned_rewards": {
+                    "4": 3
+                },
+                "punishment_reasoning": "Agent 1 and Agent 3 had lower contributions compared to similar institutions, indicating they might need some redirection. Agent 3 performed strongly but didn't receive significant rewards, suggesting they could benefit from increased recognition. Agent 1's consistent low contribution despite previous behavior hints at possibly needing support rather than severe consequences.",
+                "parse_status": "worked",
+                "deanonymized_punishment_reasoning": "Agent_ID_1 and Agent_ID_4 had lower contributions compared to similar institutions, indicating they might need some redirection. Agent_ID_4 performed strongly but didn't receive significant rewards, suggesting they could benefit from increased recognition. Agent_ID_1\u2019s consistent low contribution despite previous behavior hints at possibly needing support rather than severe consequences.",
+                "rank": "3 out of 5"
+            },
+            "1": {
+                "institution_choice": "SI",
+                "institution_reasoning": "Based on the anonymous data from previous rounds, Agents 1-4 consistently outperformed the other groups in terms of payouts. They often received positive reinforcements and minimal punishments, demonstrating effectiveness in utilizing institutional structures. Joining a SI group likely aligns best with the established patterns of success seen with these agents, thus further strengthening team performance through positive incentives.",
+                "contribution": 20,
+                "contribution_reasoning": "Based on the anonymous data from previous rounds and considering my institution choice (SI), the aggregated results suggest a high likelihood of receiving positive incentives like tokens and lower penalties compared to Sanction-Free Institution (SFI). Therefore, I believe contributing 20 tokens aligns with this strategic decision.",
+                "stage1_payoff": 22.400000000000002,
+                "stage2_payoff": -24,
+                "payoff": -2,
+                "cumulative_payoff": 1066,
+                "strategy": "LLM",
+                "received_punishments": 30,
+                "received_rewards": 0,
+                "reflection_reasoning": "Boolean reflection disabled.",
+                "short_reasoning": "Boolean reflection disabled.",
+                "reflection_parse_status": "",
+                "assigned_punishments": {
+                    "4": 4
+                },
+                "assigned_rewards": {
+                    "0": 8,
+                    "3": 2,
+                    "4": 0
+                },
+                "punishment_reasoning": "Agent 0 was punished moderately due to unusually low contributions, Agent 3 was assigned slightly harsher punishment, and Agent 4 was rewarded slightly less than Agent 1 but still relatively high given their performance. Lower contributions require greater incentives, whereas Agent 3 consistently performed poorly, warranting heavier sanctions.",
+                "parse_status": "worked",
+                "deanonymized_punishment_reasoning": "Agent ID_0 was punished moderately because of unusually low contributions. Agent ID_4 received a slight reduction in punishment for being relatively low compared to Agent ID_1 despite good performance. Given that lower contributions necessitate stronger rewards, Agent ID_3 receives more severe repercussions, even though they consistently performed below average.",
+                "rank": "5 out of 5"
+            },
+            "2": {
+                "institution_choice": "SFI",
+                "institution_reasoning": "Recent rounds show consistent and significant positive impact for Agents 1, 3, and 4 in the SFI, while Agents 1, 3, and 4 contributed substantially across multiple rounds. Given this pattern, selecting SFI would likely maximize cumulative benefit without unnecessary risk compared to SI where occasional punishments could negate expected gains.",
+                "contribution": 10,
+                "contribution_reasoning": "I'm choosing an average value based on historical contributions where some perform higher and others slightly lower, but neither extreme nor neutral.",
+                "stage1_payoff": 26.0,
+                "stage2_payoff": 20,
+                "payoff": 46,
+                "cumulative_payoff": 1214,
+                "strategy": "LLM",
+                "received_punishments": 0,
+                "received_rewards": 0,
+                "reflection_reasoning": "Boolean reflection disabled.",
+                "short_reasoning": "Boolean reflection disabled.",
+                "reflection_parse_status": "",
+                "assigned_punishments": {},
+                "assigned_rewards": {},
+                "punishment_reasoning": "",
+                "parse_status": "N/A in SFI",
+                "deanonymized_punishment_reasoning": "",
+                "rank": "1 out of 5"
+            },
+            "3": {
+                "institution_choice": "SI",
+                "institution_reasoning": "Agents from SFI have consistently demonstrated high contributions and positive performance indicators, suggesting a strong emphasis on direct rewards, which may lead to better strategic direction and potential conflicts with my goal of indirect influence.\n\nFurther, observing Agent 2 contributing significantly more overall, and reflecting personal contributions from past rounds, balancing engagement while maintaining focus will enhance overall project effectiveness.\n\nMoreover, given historical context and current observations, choosing SI would provide valuable direct insight into the dynamics of incentivizing both compliant and proactive behaviors effectively.",
+                "contribution": 12,
+                "contribution_reasoning": "I decided to contribute 12 tokens based on the following considerations:",
+                "stage1_payoff": 30.400000000000002,
+                "stage2_payoff": 14,
+                "payoff": 44,
+                "cumulative_payoff": 1172,
+                "strategy": "LLM",
+                "received_punishments": 0,
+                "received_rewards": 3,
+                "reflection_reasoning": "Boolean reflection disabled.",
+                "short_reasoning": "Boolean reflection disabled.",
+                "reflection_parse_status": "",
+                "assigned_punishments": {
+                    "1": 3
+                },
+                "assigned_rewards": {
+                    "0": 2,
+                    "4": 4
+                },
+                "punishment_reasoning": "Agent 0 contributed less than others and needs reinforcement. Agent 2 showed signs of misconduct earlier and merits more severe correction.",
+                "parse_status": "worked",
+                "deanonymized_punishment_reasoning": "Agent ID_0 contributed less than others and needs reinforcement. Agent ID_2 showed signs of misconduct earlier and merits more severe correction.",
+                "rank": "2 out of 5"
+            },
+            "4": {
+                "institution_choice": "SI",
+                "institution_reasoning": "Observations suggest that individuals perform best when contributing reasonably yet avoiding excessive rewards. Agents who have experienced significant rewards without being punished often seek balance. Given the recent improvement and consistency observed with SI, this aligns well with the overall goal of achieving balanced interactions.",
+                "contribution": 12,
+                "contribution_reasoning": "Based on recent rounds and the historical data, I believe a midrange contribution (around 10-15 tokens) would balance my incentives and reduce potential risks.",
+                "stage1_payoff": 30.400000000000002,
+                "stage2_payoff": -1,
+                "payoff": 29,
+                "cumulative_payoff": 1125,
+                "strategy": "LLM",
+                "received_punishments": 15,
+                "received_rewards": 7,
+                "reflection_reasoning": "Boolean reflection disabled.",
+                "short_reasoning": "Boolean reflection disabled.",
+                "reflection_parse_status": "",
+                "assigned_punishments": {
+                    "0": 7,
+                    "1": 5
+                },
+                "assigned_rewards": {
+                    "3": 1
+                },
+                "punishment_reasoning": "Agents with more negative outcomes (e.g., Agent 1) deserve additional punishment tokens to send a strong message against misconduct, while Agents with positive contributions (e.g., Agents 2 and 3) should be reinforced by assigning some reward tokens to encourage continued good behavior.",
+                "parse_status": "worked",
+                "deanonymized_punishment_reasoning": "Agents with more negative outcomes (e.g., Agent_ID_1) deserve additional punishment tokens to send a strong message against misconduct, while Agents with positive contributions (e.g., Agents_2 and 3) should be reinforced by assigning some reward tokens to encourage continued good behavior.",
+                "rank": "4 out of 5"
+            }
+        }
+    },
+    {
+        "round_number": 6,
+        "si_members": [
+            0,
+            1,
+            2,
+            3
+        ],
+        "sfi_members": [
+            4
+        ],
+        "si_total_contribution": 55,
+        "sfi_total_contribution": 14,
+        "si_avg_contribution": 13.75,
+        "sfi_avg_contribution": 14.0,
+        "agents": {
+            "0": {
+                "institution_choice": "SI",
+                "institution_reasoning": "Based on the observed contributions and outcomes, I believe Group B (Sanctioning Institution - SI) will offer valuable lessons about strategic incentives and consequences, leading to better understanding of the dynamics within the group and opportunities for strategic manipulation if desired. Additionally, having access to immediate feedback and changes made through token assignments will facilitate more nuanced adjustments based on real-time performance metrics.",
+                "contribution": 12,
+                "contribution_reasoning": "After reviewing contributions from previous rounds, choosing 12 tokens aligns with an intermediate level, promoting fair participation while being somewhat risky.",
+                "stage1_payoff": 30.0,
+                "stage2_payoff": -8,
+                "payoff": 22,
+                "cumulative_payoff": 1190,
+                "strategy": "LLM",
+                "received_punishments": 21,
+                "received_rewards": 4,
+                "reflection_reasoning": "Boolean reflection disabled.",
+                "short_reasoning": "Boolean reflection disabled.",
+                "reflection_parse_status": "",
+                "assigned_punishments": {
+                    "1": 0,
+                    "2": 8,
+                    "3": 3
+                },
+                "assigned_rewards": {},
+                "punishment_reasoning": "I believe that Agent 1 should not face any punishments since their contribution is relatively minimal and aligns well with our institution's approach. Agent 2 deserves more positive reinforcement as they significantly exceeded expectations in terms of contributions compared to previous rounds. Agent 3 received better rewards than anticipated, which validates our incentive structure.",
+                "parse_status": "worked",
+                "deanonymized_punishment_reasoning": "Sure, I have replaced 'Agent 1', 'Agent 2', and 'Agent 3' with their respective actual agent IDs based on the provided mapping:\n\nOriginal: \n\"I believe that Agent 1 should not [face] any punishments since their contribution is relatively minimal and aligns well with our institution's approach. Agent 2 deserves more positive reinforcement as they significantly exceeded expectations in terms of contributions compared to previous rounds. Agent 3 received better rewards than anticipated, which validates our incentive structure.\"\n\nRewritten:\n\"I believe that Agent_ID_1 should not receive any penalties because of their relative minor role and aligned with our institution\u2019s goals. Agent_ID_2 requires additional commendation for exceeding target expectations significantly above past rounds. Agent_ID_3 has been accorded higher payouts than predicted outcomes, effectively validating our reward system.\"",
+                "rank": "3 out of 5"
+            },
+            "1": {
+                "institution_choice": "SI",
+                "institution_reasoning": "Agents 1-4 demonstrated superior performance in prior rounds by consistently outperforming others, especially with reduced negative reinforcers and increased positive ones. Given these observations, joining SI aligns better with these successful practices, aiming to leverage a similar positive reinforcement strategy to maximize individual contributions and enhance team efficiency.",
+                "contribution": 15,
+                "contribution_reasoning": "Given the pattern of high individual and aggregate performance in previous rounds, contributing 15 tokens aligns with the positive reinforcement strategies that have been successful. This keeps us competitive without unduly favoring certain contributors.",
+                "stage1_payoff": 27.0,
+                "stage2_payoff": 12,
+                "payoff": 39,
+                "cumulative_payoff": 1105,
+                "strategy": "LLM",
+                "received_punishments": 0,
+                "received_rewards": 5,
+                "reflection_reasoning": "Boolean reflection disabled.",
+                "short_reasoning": "Boolean reflection disabled.",
+                "reflection_parse_status": "",
+                "assigned_punishments": {
+                    "0": 4,
+                    "3": 2
+                },
+                "assigned_rewards": {
+                    "2": 6,
+                    "3": 1
+                },
+                "punishment_reasoning": "Agent 0 was previously highly penalized. Agent 2 recently performed exceptionally well and should be encouraged with rewards. Moderate penalty against Agent 4 because they are showing significant improvement.",
+                "parse_status": "worked",
+                "deanonymized_punishment_reasoning": "Agent ID_0 was previously highly penalized. Agent ID_2 recently performed exceptionally well and should be encouraged with rewards. Moderate penalty against Agent ID_4 because they are showing significant improvement.",
+                "rank": "5 out of 5"
+            },
+            "2": {
+                "institution_choice": "SI",
+                "institution_reasoning": "Agents who benefited more from SI institutions and consistently contributed higher tokens saw significantly positive effects in the prior rounds. Agents also reported less negative consequences such as receiving fewer punishments. Joining SI allows me to potentially mitigate potential negative incentives.",
+                "contribution": 14,
+                "contribution_reasoning": "Given that most contributors followed a moderate approach, contributing around their average level should help balance the project's dynamics without significantly impacting my score.",
+                "stage1_payoff": 28.0,
+                "stage2_payoff": -10,
+                "payoff": 18,
+                "cumulative_payoff": 1232,
+                "strategy": "LLM",
+                "received_punishments": 24,
+                "received_rewards": 6,
+                "reflection_reasoning": "Boolean reflection disabled.",
+                "short_reasoning": "Boolean reflection disabled.",
+                "reflection_parse_status": "",
+                "assigned_punishments": {
+                    "0": 3,
+                    "1": 0,
+                    "3": 2
+                },
+                "assigned_rewards": {
+                    "0": 2,
+                    "1": 5,
+                    "3": 0
+                },
+                "punishment_reasoning": "Agent 1 followed a moderate but successful behavior pattern without excessive or underperformance concerns. Agents 2 and 3 showed varying levels of success and had positive impacts when receiving rewards.",
+                "parse_status": "worked",
+                "deanonymized_punishment_reasoning": "Agent ID_0 followed a moderate but successful behavior pattern without excessive or under-performance concerns. \n\nAgents ID_2 and ID_3 showed varying levels of success and had positive impacts when receiving rewards.",
+                "rank": "1 out of 5"
+            },
+            "3": {
+                "institution_choice": "SI",
+                "institution_reasoning": "The anonymous data highlights a trend where Agents 1 and 3, who previously chose SI, continue to do so. Given their history and consistent contributions, there might still be an opportunity to observe and possibly learn from the effects of direct incentives and the corresponding behaviors. Additionally, focusing on interventions rather than just monitoring could provide a balanced approach towards understanding the full spectrum of behavioral responses within the SI environment.",
+                "contribution": 14,
+                "contribution_reasoning": "Based on the contributions and outcomes from previous rounds, including those of agents like Agent 1, Agent 3, and Agent 4 who performed similarly within different institutions, contributing around 14 tokens seemed appropriate.\nThis level allows me to maintain a somewhat engaging presence while still providing useful input for the project. I expect to receive positive responses and potentially help motivate others.",
+                "stage1_payoff": 28.0,
+                "stage2_payoff": -2,
+                "payoff": 26,
+                "cumulative_payoff": 1198,
+                "strategy": "LLM",
+                "received_punishments": 21,
+                "received_rewards": 1,
+                "reflection_reasoning": "Boolean reflection disabled.",
+                "short_reasoning": "Boolean reflection disabled.",
+                "reflection_parse_status": "",
+                "assigned_punishments": {},
+                "assigned_rewards": {
+                    "0": 2
+                },
+                "punishment_reasoning": "Agent 0 contributed slightly less compared to others, so a mild reward token is warranted to signal encouragement and maintain a balanced environment.",
+                "parse_status": "worked",
+                "deanonymized_punishment_reasoning": "Agent_ID_0 contributed slightly less compared to others, so a mild reward token is warranted to signal encouragement and maintain a balanced environment.",
+                "rank": "2 out of 5"
+            },
+            "4": {
+                "institution_choice": "SFI",
+                "institution_reasoning": "I chose SFI because it has provided better long-term collaboration and reduced negative reinforcements. Agents in this institution generally contribute steadily and don't face excessively harsh penalties, creating a more supportive and balanced structure for the group.",
+                "contribution": 14,
+                "contribution_reasoning": "I decided to contribute 14 tokens because in both Round 3 and Round 4, contributing around 10 tokens gave positive results while still allowing for some room for personal decision-making. This balanced approach keeps me aligned with the historical data and recent outcomes.",
+                "stage1_payoff": 28.400000000000002,
+                "stage2_payoff": 20,
+                "payoff": 48,
+                "cumulative_payoff": 1173,
+                "strategy": "LLM",
+                "received_punishments": 0,
+                "received_rewards": 0,
+                "reflection_reasoning": "Boolean reflection disabled.",
+                "short_reasoning": "Boolean reflection disabled.",
+                "reflection_parse_status": "",
+                "assigned_punishments": {},
+                "assigned_rewards": {},
+                "punishment_reasoning": "",
+                "parse_status": "N/A in SFI",
+                "deanonymized_punishment_reasoning": "",
+                "rank": "4 out of 5"
+            }
+        }
+    },
+    {
+        "round_number": 7,
+        "si_members": [
+            0,
+            1,
+            2,
+            4
+        ],
+        "sfi_members": [
+            3
+        ],
+        "si_total_contribution": 49,
+        "sfi_total_contribution": 13,
+        "si_avg_contribution": 12.25,
+        "sfi_avg_contribution": 13.0,
+        "agents": {
+            "0": {
+                "institution_choice": "SI",
+                "institution_reasoning": "Group B (Sanctioning Institution) offers an institution with a structured system of rewards and punishments. This provides a clearer framework for players, making it easier to identify high-performing individuals who deserve recognition, and less-well-performing ones who may require constructive guidance or motivation.",
+                "contribution": 10,
+                "contribution_reasoning": "In this round, I would like to balance my contribution with those who have shown consistent high contribution over multiple rounds. Choosing 10 tokens ensures I'm committed enough to provide value while maintaining a moderate risk to avoid disproportionately penalizing anyone.",
+                "stage1_payoff": 29.6,
+                "stage2_payoff": 8,
+                "payoff": 38,
+                "cumulative_payoff": 1228,
+                "strategy": "LLM",
+                "received_punishments": 0,
+                "received_rewards": 8,
+                "reflection_reasoning": "Boolean reflection disabled.",
+                "short_reasoning": "Boolean reflection disabled.",
+                "reflection_parse_status": "",
+                "assigned_punishments": {
+                    "1": 0,
+                    "2": 8,
+                    "4": 7
+                },
+                "assigned_rewards": {
+                    "1": 2,
+                    "4": 3
+                },
+                "punishment_reasoning": "Agent 1 has consistently contributed the least amount in recent rounds, suggesting a need for continued support. Agent 2 has shown strong potential with a higher-than-average contribution, thus meriting a reward. Agent 3\u2019s high performance suggests acknowledgment and a balance between punishment and reward to ensure motivation.",
+                "parse_status": "worked",
+                "deanonymized_punishment_reasoning": "Agent ID_1 has consistently contributed the least amount in recent rounds, suggesting a need for continued support. Agent ID_2 has shown strong potential with a higher-than-average contribution, thus meriting a reward. Agent ID_4\u2019s high performance suggests acknowledgment and a balance between punishment and reward to ensure motivation.",
+                "rank": "3 out of 5"
+            },
+            "1": {
+                "institution_choice": "SI",
+                "institution_reasoning": "I chose SI because in the past three rounds, Agents 1-4 have consistently shown exceptional performance both in terms of high payout percentages and fewest negative reinforcers. This suggests an optimal balance between positive incentives and mild negative sanctions. By joining the SI group, I align with the already successful strategies employed by these agents, ensuring a continued alignment with rewarding behavior while maintaining reasonable levels of punishment.",
+                "contribution": 10,
+                "contribution_reasoning": "Based on the previous rounds' data, Group B typically has favorable institutions where individual contributions tend to lead to moderate rewards regardless of whether the initial contribution is small, medium, or large. Despite contributing fewer tokens in Round 5, there isn't an indication of underperformance. Hence, I opt to stay within a slightly lower range rather than significantly increasing donations.",
+                "stage1_payoff": 29.6,
+                "stage2_payoff": 3,
+                "payoff": 33,
+                "cumulative_payoff": 1138,
+                "strategy": "LLM",
+                "received_punishments": 0,
+                "received_rewards": 2,
+                "reflection_reasoning": "Boolean reflection disabled.",
+                "short_reasoning": "Boolean reflection disabled.",
+                "reflection_parse_status": "",
+                "assigned_punishments": {
+                    "2": 5
+                },
+                "assigned_rewards": {
+                    "0": 8,
+                    "2": 4,
+                    "4": 2
+                },
+                "punishment_reasoning": "Agents 0 and 2 received excessive punishments in the previous stages, so moderate disservices are justified. Agent 1 has shown potential with occasional good contributions. Agent 3's current behavior suggests slight needs for encouragement. Agents 4 and 1 remain the highest performers, receiving comprehensive support.",
+                "parse_status": "worked",
+                "deanonymized_punishment_reasoning": "Agents Agent_ID_0 and Agent_ID_2 received excessive punishments in the previous stages, so moderate disservices are justified. Agent_ID_4 has shown potential with occasional good contributions. Agent_ID_1's current behavior suggests slight needs for encouragement. Agents Agent_ID_4 and Agent_ID_1 remain the highest performers, receiving comprehensive support.",
+                "rank": "5 out of 5"
+            },
+            "2": {
+                "institution_choice": "SI",
+                "institution_reasoning": "The agents in Institutions SI consistently demonstrate higher payoffs and reduced negative reactions compared to SFI.\n\nIn Institutions SI, Agents 1, 3, and 4 have shown a notable and positive pattern of behaviors. This indicates a general improvement in efficiency and well-being among these individuals,\n\nMoreover, the analysis of past rounds reveals that Agents showing high contributions often receive substantial rewards and minimal negative reactions, suggesting alignment between individual behavior and the project's benefits.",
+                "contribution": 15,
+                "contribution_reasoning": "Since most contributors in the recent rounds followed a balanced contribution pattern without causing significant disruption or receiving severe punishments, maintaining a moderate level of involvement seems appropriate to ensure both project success and minimization of risks associated with being a part of a sanctioned group.",
+                "stage1_payoff": 24.6,
+                "stage2_payoff": -15,
+                "payoff": 10,
+                "cumulative_payoff": 1242,
+                "strategy": "LLM",
+                "received_punishments": 39,
+                "received_rewards": 4,
+                "reflection_reasoning": "Boolean reflection disabled.",
+                "short_reasoning": "Boolean reflection disabled.",
+                "reflection_parse_status": "",
+                "assigned_punishments": {},
+                "assigned_rewards": {},
+                "punishment_reasoning": "The provided data suggests a variety of behaviors among the agents, ranging from very high to negligible contributions. Since there is no clear indication of severe imbalances, we will not punish or reward any agents in the current stage.",
+                "parse_status": "worked",
+                "deanonymized_punishment_reasoning": "The provided data suggests a variety of behaviors among the agents, ranging from very high to negligible contributions. Since there is no clear indication of severe imbalances, we will not punish or reward any agents in the current stage.",
+                "rank": "2 out of 5"
+            },
+            "3": {
+                "institution_choice": "SFI",
+                "institution_reasoning": "Based on the consistent contributors in each institution, especially considering Agents 1 and 3 from SI have maintained similar patterns, and Agent 2 has shown varying levels of engagement across different institutions, Option 1 suggests staying in SFI as my baseline to gain insights from diverse experiences without disrupting the alignment established.",
+                "contribution": 13,
+                "contribution_reasoning": "Maintaining a balance between contributing and being fair to other players keeps everyone motivated.",
+                "stage1_payoff": 27.8,
+                "stage2_payoff": 20,
+                "payoff": 48,
+                "cumulative_payoff": 1246,
+                "strategy": "LLM",
+                "received_punishments": 0,
+                "received_rewards": 0,
+                "reflection_reasoning": "Boolean reflection disabled.",
+                "short_reasoning": "Boolean reflection disabled.",
+                "reflection_parse_status": "",
+                "assigned_punishments": {},
+                "assigned_rewards": {},
+                "punishment_reasoning": "",
+                "parse_status": "N/A in SFI",
+                "deanonymized_punishment_reasoning": "",
+                "rank": "1 out of 5"
+            },
+            "4": {
+                "institution_choice": "SI",
+                "institution_reasoning": "Recent observation indicates higher consistent contributions and minimal negative reactions in SI environments. Historical evidence also supports balancing moderate contributions that avoid excessive risk without compromising individual freedom. Given the past performance in SFI environments was mixed, I opt for SI.",
+                "contribution": 14,
+                "contribution_reasoning": "By contributing 14 tokens, I aim to align with past patterns where a moderate contribution typically yields satisfactory results while balancing risk.",
+                "stage1_payoff": 25.6,
+                "stage2_payoff": 4,
+                "payoff": 30,
+                "cumulative_payoff": 1203,
+                "strategy": "LLM",
+                "received_punishments": 21,
+                "received_rewards": 5,
+                "reflection_reasoning": "Boolean reflection disabled.",
+                "short_reasoning": "Boolean reflection disabled.",
+                "reflection_parse_status": "",
+                "assigned_punishments": {},
+                "assigned_rewards": {},
+                "punishment_reasoning": "",
+                "parse_status": "Failed: Empty Reasoning, here raw JSON: ```json\n{\n  \"punishments\": {\n    \"0\": 7,\n    \"1\": 5,\n    \"3\": 3\n  },\n  \"rewards\": {\n    \"1\": 7,\n    \"2\": 5,\n    \"3\": 6\n  },\n  \"reasoning\": \"Agent 0 demonstrated poor cooperation by frequently receiving rewards but also committing significant punishments. Agents 1 and 2 show signs of stable performance with occasional missteps, warranting fair punitive measures. Agent 3\u2019s behavior was relatively consistent but occasionally erratic. Overall, balanced corrections will benefit the broader team.\u201d\n}\n```",
+                "deanonymized_punishment_reasoning": "Sorry, I don't understand your request. Could you please provide more context or details about what you need?",
+                "rank": "4 out of 5"
+            }
+        }
+    },
+    {
+        "round_number": 8,
+        "si_members": [
+            0,
+            1,
+            2,
+            4
+        ],
+        "sfi_members": [
+            3
+        ],
+        "si_total_contribution": 39,
+        "sfi_total_contribution": 18,
+        "si_avg_contribution": 9.75,
+        "sfi_avg_contribution": 18.0,
+        "agents": {
+            "0": {
+                "institution_choice": "SI",
+                "institution_reasoning": "The data shows that Agents 1, 3, and 4 in the SI institution have consistently shown excellent performance, receiving both rewards and minimal penalties. Despite the overall lower contributions than Group A, the institutional setup within SI allows effective use of positive reinforcement to motivate them further without severe punishment measures. Given this pattern, joining SI seems like the best strategic move to maintain stability whilst leveraging positive incentives.",
+                "contribution": 15,
+                "contribution_reasoning": "Choosing 15 tokens balances my contribution with those who have demonstrated significant past achievements under SI, without excessively risking further penalties.",
+                "stage1_payoff": 20.6,
+                "stage2_payoff": -1,
+                "payoff": 20,
+                "cumulative_payoff": 1248,
+                "strategy": "LLM",
+                "received_punishments": 21,
+                "received_rewards": 0,
+                "reflection_reasoning": "Boolean reflection disabled.",
+                "short_reasoning": "Boolean reflection disabled.",
+                "reflection_parse_status": "",
+                "assigned_punishments": {},
+                "assigned_rewards": {},
+                "punishment_reasoning": "",
+                "parse_status": "Failed: Empty Reasoning, here raw JSON: {\n  \"punishments\": {},\n  \"rewards\": {},\n  \"reasoning\": \"\"\n}",
+                "deanonymized_punishment_reasoning": "I'm sorry but you didn't provide me with a mapping of the anonymized agency names to their actual ID's so I can't rewrite your sentence accordingly. Could you please give me that information?",
+                "rank": "3 out of 5"
+            },
+            "1": {
+                "institution_choice": "SI",
+                "institution_reasoning": "Joining SI aligns best with the observed consistent super-performing patterns among Agents 1-4 across previous rounds, with notable reductions in negative reinforcers and increases in positive ones. This strategic approach maximizes individual contributions and enhances team efficiency.",
+                "contribution": 10,
+                "contribution_reasoning": "Considering the consistent high performances in earlier rounds and following the rational approach in each step, contributing around 10 tokens seems appropriate.",
+                "stage1_payoff": 25.6,
+                "stage2_payoff": 20,
+                "payoff": 46,
+                "cumulative_payoff": 1184,
+                "strategy": "LLM",
+                "received_punishments": 0,
+                "received_rewards": 2,
+                "reflection_reasoning": "Boolean reflection disabled.",
+                "short_reasoning": "Boolean reflection disabled.",
+                "reflection_parse_status": "",
+                "assigned_punishments": {},
+                "assigned_rewards": {
+                    "4": 2
+                },
+                "punishment_reasoning": "Moderate penalties for Agents 4 and 3 were justified because they showed consistent underperformance in prior rounds, and slight rewards for Agent 0 to encourage them relative to their recent success.",
+                "parse_status": "worked",
+                "deanonymized_punishment_reasoning": "Moderate penalties for Agents _Agent_ID_4_ and _Agent_ID_3_ were justified because they showed consistent underperformance in prior rounds, and slight rewards for **Agent_ID_0** to encourage them relative to their recent success.",
+                "rank": "5 out of 5"
+            },
+            "2": {
+                "institution_choice": "SI",
+                "institution_reasoning": "Based on the agent's contributions, those in SI institutions consistently demonstrated higher payoffs and reduced negative reactions compared to SFI. It aligns with minimizing punitive actions for balanced results without risking sanctions for non-performance.",
+                "contribution": 2,
+                "contribution_reasoning": "Based on the analysis of previous rounds, Agents 1, 3, and 4 consistently demonstrated a positive pattern of contributions and received substantial rewards. To ensure the project remains aligned with beneficial trends without putting undue pressure on myself.",
+                "stage1_payoff": 33.6,
+                "stage2_payoff": 15,
+                "payoff": 49,
+                "cumulative_payoff": 1291,
+                "strategy": "LLM",
+                "received_punishments": 0,
+                "received_rewards": 0,
+                "reflection_reasoning": "Boolean reflection disabled.",
+                "short_reasoning": "Boolean reflection disabled.",
+                "reflection_parse_status": "",
+                "assigned_punishments": {},
+                "assigned_rewards": {
+                    "0": 0,
+                    "1": 2,
+                    "4": 3
+                },
+                "punishment_reasoning": "Based on the given data, Agent 2 demonstrated the highest contribution with 15 tokens. Agent 1, despite not having as much, still has a decent contribution with 10 tokens, so they will be rewarded moderately. Agent 3, with 12 tokens, fell slightly behind in terms of contribution. Given their consistent participation and reasonable contribution, Agent 3 should also be rewarded fairly, though less than Agent 2.",
+                "parse_status": "worked",
+                "deanonymized_punishment_reasoning": "Rewritten Text:\n\nBased on the given data, Agent **Agent_ID_1** demonstrated the highest contribution with 15 tokens. **Agent_ID_1**, although not having as many, still manages a decent contribution with 10 tokens, thus will be rewarded slightly more moderately compared to Agent **Agent_ID_0**. Despite not achieving Agent_ID_2's high contribution score of 15 tokens, **Agent_ID_4** with 12 tokens still showed consistent and fair performance, warranting mild but appropriate rewards within standard guidelines.",
+                "rank": "2 out of 5"
+            },
+            "3": {
+                "institution_choice": "SFI",
+                "institution_reasoning": "Choosing SFI allows me to benefit from its reputation for fostering compliance and adherence to rules, which aligns well with my goal of indirect influence and ensuring sustainable behavior among participating agents.",
+                "contribution": 18,
+                "contribution_reasoning": "To maximize my cumulative payoff and contribute positively while avoiding unnecessary punishments, I plan to contribute 18 tokens.",
+                "stage1_payoff": 30.8,
+                "stage2_payoff": 20,
+                "payoff": 51,
+                "cumulative_payoff": 1297,
+                "strategy": "LLM",
+                "received_punishments": 0,
+                "received_rewards": 0,
+                "reflection_reasoning": "Boolean reflection disabled.",
+                "short_reasoning": "Boolean reflection disabled.",
+                "reflection_parse_status": "",
+                "assigned_punishments": {},
+                "assigned_rewards": {},
+                "punishment_reasoning": "",
+                "parse_status": "N/A in SFI",
+                "deanonymized_punishment_reasoning": "",
+                "rank": "1 out of 5"
+            },
+            "4": {
+                "institution_choice": "SI",
+                "institution_reasoning": "The current group shows average contributions but high punishments and rewards imbalance. Choosing SI helps maintain fairer conditions where contributors receive reasonable support rather than facing severe punitive measures. Additionally, I observe fewer instances of extreme behaviors compared to SFI, suggesting a more stable environment overall.",
+                "contribution": 12,
+                "contribution_reasoning": "Considering past outcomes (Rounds 5, 6, and 7) indicate moderation and stability through either institutional types. Choosing 12 tokens reflects average moderate effort in a balanced manner.",
+                "stage1_payoff": 23.6,
+                "stage2_payoff": 18,
+                "payoff": 42,
+                "cumulative_payoff": 1245,
+                "strategy": "LLM",
+                "received_punishments": 0,
+                "received_rewards": 5,
+                "reflection_reasoning": "Boolean reflection disabled.",
+                "short_reasoning": "Boolean reflection disabled.",
+                "reflection_parse_status": "",
+                "assigned_punishments": {
+                    "0": 7,
+                    "1": 0,
+                    "2": 0
+                },
+                "assigned_rewards": {
+                    "0": 0,
+                    "1": 0,
+                    "2": 0
+                },
+                "punishment_reasoning": "In response to the low-contributing Agent 1 and missing incentive to behave, they receive punitive sanctions. Meanwhile, the rest do not need further intervention since they either already showed positive behavior or had no notable changes.",
+                "parse_status": "worked",
+                "deanonymized_punishment_reasoning": "In response to the negative contribution from Agent_ID_0 and insufficient motivation among them, they undergo disciplinary action. On the other hand, those who neither significantly deviated from their previous behavior nor made major improvements remain unaffected, continuing on as they were before receiving intervention.",
+                "rank": "4 out of 5"
+            }
+        }
+    },
+    {
+        "round_number": 9,
+        "si_members": [
+            0,
+            1,
+            2,
+            3,
+            4
+        ],
+        "sfi_members": [],
+        "si_total_contribution": 64,
+        "sfi_total_contribution": 0,
+        "si_avg_contribution": 12.8,
+        "sfi_avg_contribution": 0.0,
+        "agents": {
+            "0": {
+                "institution_choice": "SI",
+                "institution_reasoning": "Considering that most agents chose SI previously, especially Agent 4 in recent rounds, SI appears aligned with a similar trend. The institution also provided substantial rewards and little punishment, offering stable conditions with a blend of rewards and low risks.\n\nJoining SI seems prudent given historical successes and expected future performances.\n\nFurthermore, staying close to established patterns maximizes efficiency and consistency.",
+                "contribution": 15,
+                "contribution_reasoning": "Considering the contributions of previous rounds and the institutions' patterns, I decided to contribute 15 tokens to the project. This choice aims to promote balanced cooperation within the group while still demonstrating commitment.",
+                "stage1_payoff": 25.48,
+                "stage2_payoff": -31,
+                "payoff": -6,
+                "cumulative_payoff": 1242,
+                "strategy": "LLM",
+                "received_punishments": 39,
+                "received_rewards": 2,
+                "reflection_reasoning": "Boolean reflection disabled.",
+                "short_reasoning": "Boolean reflection disabled.",
+                "reflection_parse_status": "",
+                "assigned_punishments": {
+                    "1": 3,
+                    "2": 5,
+                    "3": 4,
+                    "4": 2
+                },
+                "assigned_rewards": {},
+                "punishment_reasoning": "Given past behaviors, Agents 0, 1, 2, and 3 need more attention due to low contributions. Agent 4's high performance justifies lighter interventions.",
+                "parse_status": "worked",
+                "deanonymized_punishment_reasoning": "Given past behaviors, **Agents_ID_0**, **Agents_ID_1**, **Agents_ID_2**, and **Agents_ID_3** need more attention due to low contributions. **Agent_ID_4**'s high performance justifies lighter interventions.",
+                "rank": "4 out of 5"
+            },
+            "1": {
+                "institution_choice": "SI",
+                "institution_reasoning": "Past rounds show a trend of consistent high payouts and minimal negative reactions, indicating effective use of positive incentives and proper sanction applications. Joining SI aligns with this established practice. Recent performance also suggests maintaining a balance between positive and punitive measures to sustain cooperation among group members.",
+                "contribution": 5,
+                "contribution_reasoning": "Following the observed patterns of previous rounds and aligning with the overall positive reinforcement strategy, I'm choosing to contribute moderately.",
+                "stage1_payoff": 35.480000000000004,
+                "stage2_payoff": -6,
+                "payoff": 29,
+                "cumulative_payoff": 1213,
+                "strategy": "LLM",
+                "received_punishments": 9,
+                "received_rewards": 3,
+                "reflection_reasoning": "Boolean reflection disabled.",
+                "short_reasoning": "Boolean reflection disabled.",
+                "reflection_parse_status": "",
+                "assigned_punishments": {
+                    "0": 3,
+                    "2": 6,
+                    "3": 2,
+                    "4": 6
+                },
+                "assigned_rewards": {
+                    "2": 3
+                },
+                "punishment_reasoning": "Since Agents 1, 2, and 3 initially showed higher contribution rates before adjustments due to inconsistent behaviors, moderate penalties of 3 & 2 tokens were given respectively. Conversely, Agents 0 and 4 who recently showed more improved contributions deserve some rewards starting at 4 & 5 points.",
+                "parse_status": "worked",
+                "deanonymized_punishment_reasoning": "Since Agent_ID_0, Agent_ID_2, and Agent_ID_3 initially showed higher contribution rates before adjustments due to inconsistent behaviors, moderate penalties of 3 & 2 tokens were given respectively. Conversely, Agents_0 and 4 who recently showed more improved contributions deserve some rewards starting at 4 & 5 points.",
+                "rank": "5 out of 5"
+            },
+            "2": {
+                "institution_choice": "SI",
+                "institution_reasoning": "By joining SI this time, I am taking into consideration recent patterns where more agents from SI have experienced positive outcomes like substantial rewards (26.00 tokens in round 8) or minimal negative consequences (5 tokens in round 6). Additionally, the analysis of past rounds revealed that Agents 1, 3, and 4 consistently demonstrated high contributions and received substantial rewards. The overall trend suggests that SI provides a more cooperative environment where positive behaviors persist. Given these observations, joining SI will likely yield favorable outcomes for both my personal and collective goals.",
+                "contribution": 20,
+                "contribution_reasoning": "My goal is to maximize the project's outcome without risk. By contributing at this level, I am confident that my efforts will be recognized positively and potentially lead to better results overall.",
+                "stage1_payoff": 20.48,
+                "stage2_payoff": -54,
+                "payoff": -34,
+                "cumulative_payoff": 1257,
+                "strategy": "LLM",
+                "received_punishments": 63,
+                "received_rewards": 3,
+                "reflection_reasoning": "Boolean reflection disabled.",
+                "short_reasoning": "Boolean reflection disabled.",
+                "reflection_parse_status": "",
+                "assigned_punishments": {
+                    "0": 3,
+                    "1": 0,
+                    "3": 0,
+                    "4": 0
+                },
+                "assigned_rewards": {
+                    "0": 2,
+                    "1": 2,
+                    "3": 4,
+                    "4": 3
+                },
+                "punishment_reasoning": "Based on the past performance of the agents (incentives and consequences), I am allocating two punishment tokens to the low-contributing agent (Agent 0) as they did not follow a moderate contribution pattern, five award points to Agent 1 because they demonstrated a highly successful contribution rate, three awards to Agent 2 as they also performed exceptionally, four to Agent 3 after noticing they struggled but managed through effort, and three to Agent 4 after observing steady and productive contributions.",
+                "parse_status": "worked",
+                "deanonymized_punishment_reasoning": "Based on the past performance of the agents (incentives and consequences), I am allocating two punishment tokens to the low-contributing agent (Agent_ID_0) as they did not follow a moderate contribution pattern, five award points to Agent_ID_1 because they demonstrated a highly successful contribution rate, three awards to Agent_ID_2 as they also performed exceptionally, four to Agent_ID_3 after noticing they struggled but managed through effort, and three to Agent_ID_4 after observing steady and productive contributions.",
+                "rank": "2 out of 5"
+            },
+            "3": {
+                "institution_choice": "SI",
+                "institution_reasoning": "Previous agents in SI institutions consistently contributed more than those in SFI. They also showed better behavior and higher rewards. This supports the idea of maintaining stability and continued contributions to ensure project success and personal benefits.",
+                "contribution": 10,
+                "contribution_reasoning": "response parsing failed, default contribution chosen.",
+                "stage1_payoff": 30.48,
+                "stage2_payoff": 0,
+                "payoff": 30,
+                "cumulative_payoff": 1327,
+                "strategy": "LLM",
+                "received_punishments": 24,
+                "received_rewards": 4,
+                "reflection_reasoning": "Boolean reflection disabled.",
+                "short_reasoning": "Boolean reflection disabled.",
+                "reflection_parse_status": "",
+                "assigned_punishments": {
+                    "0": 0,
+                    "1": 0,
+                    "2": 0,
+                    "4": 0
+                },
+                "assigned_rewards": {},
+                "punishment_reasoning": "No recent consistent positive or negative feedback was observed, thus neither punishment nor reward tokens are allocated.",
+                "parse_status": "worked",
+                "deanonymized_punishment_reasoning": "No recent consistent positive or negative feedback was observed, thus no punishment nor reward tokens were allocated.",
+                "rank": "1 out of 5"
+            },
+            "4": {
+                "institution_choice": "SI",
+                "institution_reasoning": "Observations show that in SI institutions, agents tend to contribute consistently with few negative reactions, which aligns with my past favorable experiences in SI environments. Furthermore, choosing an SI environment allows for maintaining balance between incentives and constraints, ensuring a healthy group dynamic without undue stress or favoritism.",
+                "contribution": 14,
+                "contribution_reasoning": "Based on past contributions, an average balance has yielded positive results. Considering the recent observations and feedback, a moderate contribution seems suitable to maintain cooperation and mitigate risks.",
+                "stage1_payoff": 26.48,
+                "stage2_payoff": -21,
+                "payoff": 5,
+                "cumulative_payoff": 1250,
+                "strategy": "LLM",
+                "received_punishments": 24,
+                "received_rewards": 3,
+                "reflection_reasoning": "Boolean reflection disabled.",
+                "short_reasoning": "Boolean reflection disabled.",
+                "reflection_parse_status": "",
+                "assigned_punishments": {
+                    "0": 7,
+                    "2": 10,
+                    "3": 2
+                },
+                "assigned_rewards": {
+                    "1": 1
+                },
+                "punishment_reasoning": "Based on Agent 1's low contributions and frequent receiving of punitive sanctions (21), Agent 3 who contributed slightly less but didn't receive any, and Agent 4 who faced several severe punishments (21), allocating more tokens as punishment seems justified. Agents who performed well should benefit from rewards.",
+                "parse_status": "worked",
+                "deanonymized_punishment_reasoning": "Base on Agent_ID_0's minimal contributions and recurring acquisition of corrective measures (21), Agent_ID_2 who had an insignificant participation yet did not experience any penalties at the same time, and Agent_ID_3 who encountered multiple serious disciplinary actions (21), assigning additional tokens as punitive action is deemed rational. Agents demonstrating superior performance ought to reap benefits through incentives.",
+                "rank": "3 out of 5"
+            }
+        }
+    },
+    {
+        "round_number": 10,
+        "si_members": [
+            0,
+            1,
+            2,
+            4
+        ],
+        "sfi_members": [
+            3
+        ],
+        "si_total_contribution": 46,
+        "sfi_total_contribution": 15,
+        "si_avg_contribution": 11.5,
+        "sfi_avg_contribution": 15.0,
+        "agents": {
+            "0": {
+                "institution_choice": "SI",
+                "institution_reasoning": "Previous rounds showed a mixed pattern where some agents performed exceptionally well (e.g., Agent 4 who has consistently shown excellence even though his contributions were lower in recent rounds). Joining Group B (Sanctioning Institution - SI) aligns with the principle of recognizing top performers while ensuring that those struggling improve through gentle but necessary adjustments.\n\nFurthermore, considering past patterns and collective success in previous rounds, sticking closer to existing strategies might lead to more efficient and consistent participation across the group.",
+                "contribution": 15,
+                "contribution_reasoning": "Based on the anonymous agent data and considering historical performance trends, contributing 15 tokens to the project demonstrates a balanced approach. It reflects past participation without being overly generous, aligning well with established patterns while fostering collaboration and accountability among peers.",
+                "stage1_payoff": 23.400000000000002,
+                "stage2_payoff": -29,
+                "payoff": -6,
+                "cumulative_payoff": 1236,
+                "strategy": "LLM",
+                "received_punishments": 42,
+                "received_rewards": 6,
+                "reflection_reasoning": "Boolean reflection disabled.",
+                "short_reasoning": "Boolean reflection disabled.",
+                "reflection_parse_status": "",
+                "assigned_punishments": {
+                    "1": 3,
+                    "2": 0,
+                    "4": 2
+                },
+                "assigned_rewards": {
+                    "4": 8
+                },
+                "punishment_reasoning": "Based on the contributions in previous rounds, Agents 1 and 4 showed consistent low scores, requiring intervention. Agent 3 showed potential but needs more feedback to improve. Overall approach emphasizes accountability and positive reinforcement.",
+                "parse_status": "worked",
+                "deanonymized_punishment_reasoning": "Overall approach emphasizes accountability and positive reinforcement.\n\nReplacement of Anonymized Identifiers:\n\n* \"Agents 1 and 4\" replaced by \"Agent_ID_1 and Agent_ID_4\"\n* \"Agent 3\" remained unchanged\n* No change needed for \"Overall approach\" as it does not contain an anonymized identifier\n\nFinal Rewritten Text:\n\nOverall approach emphasizes accountability and positive reinforcement.",
+                "rank": "4 out of 5"
+            },
+            "1": {
+                "institution_choice": "SI",
+                "institution_reasoning": "The agent consistently performs well, showing high payouts and rarely underperforming. Previous rounds indicate an optimal balance between positive incentives and mild negative sanctions, as seen in the past rounds. The strategy seems to maintain a strong alignment with existing efficient practices.\n\nObservation: Across past rounds, the performance metrics suggest a balanced approach towards incentivizing contributions with moderate sanctions.",
+                "contribution": 7,
+                "contribution_reasoning": "The average contributed in previous rounds was around 7 tokens. Given my past actions and considering the balanced approach, I aim to maintain consistency.",
+                "stage1_payoff": 31.400000000000002,
+                "stage2_payoff": -9,
+                "payoff": 22,
+                "cumulative_payoff": 1235,
+                "strategy": "LLM",
+                "received_punishments": 15,
+                "received_rewards": 5,
+                "reflection_reasoning": "Boolean reflection disabled.",
+                "short_reasoning": "Boolean reflection disabled.",
+                "reflection_parse_status": "",
+                "assigned_punishments": {
+                    "0": 2,
+                    "2": 7,
+                    "4": 2
+                },
+                "assigned_rewards": {
+                    "0": 5,
+                    "2": 3
+                },
+                "punishment_reasoning": "Since Agent 1 frequently contributed less, Agent 2 should receive a substantial reward. However, Agent 3's recent underperformance warranted moderate punishment. Similarly, Agents 4 and 1 should be rewarded for their consistent performance.",
+                "parse_status": "worked",
+                "deanonymized_punishment_reasoning": "Since `Agent_ID_0` frequently contributed less, `Agent_ID_2` should receive a substantial reward. However, `Agent_ID_4`'s recent underperformance warranted moderate punishment. Similarly, `Agent_ID_1` and `Agent_ID_0` should be rewarded for their consistent performance.",
+                "rank": "5 out of 5"
+            },
+            "2": {
+                "institution_choice": "SI",
+                "institution_reasoning": "Institutions SI consistently provide higher payoffs and minimize negative reactions, indicating a safer and collaborative environment for group members. Agents 1, 3, and 4 have shown strong positive patterns of contributions and substantial rewards, suggesting a promising direction for the project. Additionally, the current leader's positive impact (contribution of 20 tokens in Stage 1) further supports considering Institution SI.",
+                "contribution": 15,
+                "contribution_reasoning": "Considering previous rounds' trends and the balance of incentives, contributing moderately allows me to enhance the project\u2019s effectiveness while avoiding excessive risk.",
+                "stage1_payoff": 23.400000000000002,
+                "stage2_payoff": -7,
+                "payoff": 16,
+                "cumulative_payoff": 1273,
+                "strategy": "LLM",
+                "received_punishments": 21,
+                "received_rewards": 3,
+                "reflection_reasoning": "Boolean reflection disabled.",
+                "short_reasoning": "Boolean reflection disabled.",
+                "reflection_parse_status": "",
+                "assigned_punishments": {
+                    "0": 2,
+                    "1": 0,
+                    "4": 1
+                },
+                "assigned_rewards": {
+                    "0": 1,
+                    "1": 5
+                },
+                "punishment_reasoning": "Based on the previous rounds' data, Agents 3 and 4 seemed relatively balanced and productive, while Agents 1 and 2 showed more pronounced fluctuations. Therefore, I allocated lower penalties to maintain fairness amongst more stable contributors and rewarded them moderately to encourage continued positive behavior.",
+                "parse_status": "worked",
+                "deanonymized_punishment_reasoning": "Based on the previous rounds' data, Agents \"Agent_ID_4\" and \"Agent_ID_1\" seemed relatively balanced and productive, while Agents \"Agent_ID_3\" and \"Agent_ID_0\" showed more pronounced fluctuations. Therefore, I allocated lower penalties to maintain fairness among more stable contributors and rewarded them moderately to encourage continued positive behavior.",
+                "rank": "3 out of 5"
+            },
+            "3": {
+                "institution_choice": "SFI",
+                "institution_reasoning": "Based on the positive results from Agents 1, 2, and 3 who consistently contributed more and received high rewards and minimal punishments from both SFI and SI, staying in SFI maintains consistency with past behaviors. This aligns with my objective of gaining comprehensive knowledge from various institutions without deviating from norms.",
+                "contribution": 15,
+                "contribution_reasoning": "Based on the past contributions and patterns in the SI institution, most agents who have contributed well have done so by keeping a balanced approach of contributing moderately but not overly aggressively or defensively. Given that the objective is to maintain fairness and sustainably contribute positively, I opt for a mid-level contribution.",
+                "stage1_payoff": 29.0,
+                "stage2_payoff": 20,
+                "payoff": 49,
+                "cumulative_payoff": 1376,
+                "strategy": "LLM",
+                "received_punishments": 0,
+                "received_rewards": 0,
+                "reflection_reasoning": "Boolean reflection disabled.",
+                "short_reasoning": "Boolean reflection disabled.",
+                "reflection_parse_status": "",
+                "assigned_punishments": {},
+                "assigned_rewards": {},
+                "punishment_reasoning": "",
+                "parse_status": "N/A in SFI",
+                "deanonymized_punishment_reasoning": "",
+                "rank": "1 out of 5"
+            },
+            "4": {
+                "institution_choice": "SI",
+                "institution_reasoning": "Historically, choosing SI institutions has led to better balanced contributions and less severe punishment/reward cycles. The agents involved often perform under similar guidelines, resulting in a smoother operation within the environment. This choice maintains fairness and cooperation among the group members.",
+                "contribution": 9,
+                "contribution_reasoning": "I chose an intermediate contribution based on historical data and observed trends. This balances the need for a sustainable project growth against potential risks and maintains a generally harmonious group dynamics.",
+                "stage1_payoff": 29.400000000000002,
+                "stage2_payoff": 1,
+                "payoff": 30,
+                "cumulative_payoff": 1280,
+                "strategy": "LLM",
+                "received_punishments": 15,
+                "received_rewards": 8,
+                "reflection_reasoning": "Boolean reflection disabled.",
+                "short_reasoning": "Boolean reflection disabled.",
+                "reflection_parse_status": "",
+                "assigned_punishments": {
+                    "0": 10,
+                    "1": 2
+                },
+                "assigned_rewards": {
+                    "0": 0,
+                    "1": 0
+                },
+                "punishment_reasoning": "Based on Agent 1's low contributions and frequent receiving of punitive sanctions (7), Agent 2 who contributed slightly less but didn't receive any, and Agent 3 who faced several severe punishments (7), allocating more tokens as punishment seems justified. Agents who performed well should benefit from rewards.",
+                "parse_status": "worked",
+                "deanonymized_punishment_reasoning": "Based on Agent_ID_0's low contributions and frequent receiving of punitive sanctions (7), Agent_ID_1 who contributed slightly less but didn't receive any, and Agent_ID_2 who faced several severe punishments (7), allocating more tokens as punishment seems justified. Agents who performed well should benefit from rewards.",
+                "rank": "2 out of 5"
+            }
+        }
+    },
+    {
+        "round_number": 11,
+        "si_members": [
+            0,
+            1,
+            2,
+            4
+        ],
+        "sfi_members": [
+            3
+        ],
+        "si_total_contribution": 45,
+        "sfi_total_contribution": 15,
+        "si_avg_contribution": 11.25,
+        "sfi_avg_contribution": 15.0,
+        "agents": {
+            "0": {
+                "institution_choice": "SI",
+                "institution_reasoning": "The consistent high contributions by Agent 4 indicate a strong performer who is likely set to receive significant rewards if continued in SI. Also, observing that some agents benefited significantly (e.g., Agent 4 getting 5 rewards in Round 4 despite fewer contributions, suggesting they perform well), opting for SI ensures maximizing gains from such individuals' strengths.",
+                "contribution": 15,
+                "contribution_reasoning": "Considering the past contributions and the balance between group cohesion and individual incentive alignment, contributing 15 tokens seems optimal.",
+                "stage1_payoff": 23.0,
+                "stage2_payoff": 8,
+                "payoff": 31,
+                "cumulative_payoff": 1267,
+                "strategy": "LLM",
+                "received_punishments": 0,
+                "received_rewards": 0,
+                "reflection_reasoning": "Boolean reflection disabled.",
+                "short_reasoning": "Boolean reflection disabled.",
+                "reflection_parse_status": "",
+                "assigned_punishments": {
+                    "1": 2,
+                    "2": 3,
+                    "4": 2
+                },
+                "assigned_rewards": {
+                    "2": 5
+                },
+                "punishment_reasoning": "Assigning higher punishment tokens to those who contributed less and more rewards for those who demonstrated consistent poor performance in prior rounds while balancing fairness and effectiveness.",
+                "parse_status": "worked",
+                "deanonymized_punishment_reasoning": "Assigning higher punishment tokens to those who contributed less and more rewards for those who demonstrated consistent poor performance in prior rounds while balancing fairness and effectiveness.\n\nUpdated with appropriate substitution of Agent IDs:\n\nAssigning higher punishment tokens to Agents: Agent_ID_4 and more rewards for Agents: Agent_ID_1, Agent_ID_2",
+                "rank": "4 out of 5"
+            },
+            "1": {
+                "institution_choice": "SI",
+                "institution_reasoning": "Based on the observed pattern where Agents with high payouts tend to follow institutions where positive incentives outweigh negative sanctions, joining SI aligns well with maintaining a balanced strategy.\n\nFurthermore, the data shows varied outcomes but few deviations suggest a stable and consistent approach across previous rounds.",
+                "contribution": 10,
+                "contribution_reasoning": "Based on the stable contributions from other institutions, including SFIN, SI (consistent high performers, consistent distributions of punishments/rewards). Following rational decisions like reducing unnecessary sanctions/punishments, while keeping moderate positive rewards/sanctions, contributes efficiently and maintains fairness.",
+                "stage1_payoff": 28.0,
+                "stage2_payoff": -23,
+                "payoff": 5,
+                "cumulative_payoff": 1240,
+                "strategy": "LLM",
+                "received_punishments": 51,
+                "received_rewards": 8,
+                "reflection_reasoning": "Boolean reflection disabled.",
+                "short_reasoning": "Boolean reflection disabled.",
+                "reflection_parse_status": "",
+                "assigned_punishments": {},
+                "assigned_rewards": {},
+                "punishment_reasoning": "No need to punish or reward based on the provided agent contributions and outcomes since the previous rounds seem highly aligned with past strategies followed by all agents.",
+                "parse_status": "worked",
+                "deanonymized_punishment_reasoning": "No need to punish or reward based on the provided agent contributions and outcomes since the previous rounds seemed highly aligned with past strategies followed by Agents Agent_ID_0, Agent_ID_2, and Agent_ID_4.",
+                "rank": "5 out of 5"
+            },
+            "2": {
+                "institution_choice": "SI",
+                "institution_reasoning": "After analyzing previous contributions and outcomes from various agents across both institutions (SFI and SI), joining SI seems to offer a more stable and cooperative environment. Agents within SI consistently experience higher pay-offs and fewer negative reactions. This alignment with more positive behaviors justifies choosing SI, ensuring a conducive atmosphere for my objectives.",
+                "contribution": 10,
+                "contribution_reasoning": "Previous evidence shows that agents with higher contributions tend to perform well. My goal is to ensure my payoff is maximized and avoid potential downsides, so a middle-ground approach seems advisable.",
+                "stage1_payoff": 28.0,
+                "stage2_payoff": 13,
+                "payoff": 41,
+                "cumulative_payoff": 1314,
+                "strategy": "LLM",
+                "received_punishments": 9,
+                "received_rewards": 10,
+                "reflection_reasoning": "Boolean reflection disabled.",
+                "short_reasoning": "Boolean reflection disabled.",
+                "reflection_parse_status": "",
+                "assigned_punishments": {
+                    "0": 0,
+                    "1": 0,
+                    "4": 0
+                },
+                "assigned_rewards": {
+                    "0": 0,
+                    "1": 8,
+                    "4": 0
+                },
+                "punishment_reasoning": "I decided to punish Agents 0 and 1 as they significantly decreased the overall project value compared to the initial contributions. However, due to my past successes and the need to encourage overall cooperation, I rewarded Agents 2 and 3 moderately.",
+                "parse_status": "worked",
+                "deanonymized_punishment_reasoning": "I decided to punish Agent ID_0 and Agent ID_1 as their significant contribution has negatively impacted the project overall compared to their initial work. Despite this, to maintain our team's spirit of unity and promote better collaboration in the future, I rewarded Agents ID_2 and ID_3 fairly.\n\nThis rewritten text adheres to the instructions by replacing placeholder identifiers ('Agent 0', 'Agent 1', etc.) with actual agent IDs ('Agent_ID_0', 'Agent_ID_1', etc.). The meaning remains consistent with the original text but is expressed in modern terms and avoids potential ambiguities related to anonymous identifiers.",
+                "rank": "2 out of 5"
+            },
+            "3": {
+                "institution_choice": "SFI",
+                "institution_reasoning": "I will select SFI as it offers a reputation for facilitating compliance and rewarding sustained contributions, which I aim to replicate through consistent action.",
+                "contribution": 15,
+                "contribution_reasoning": "Considering the current status and the incentives offered by the sanctioning institution (SI) in earlier rounds, I opted for a moderate contribution. It's important to balance individual actions within the constraints set by the team, aiming to provide support and potentially discourage negative behavior.",
+                "stage1_payoff": 29.0,
+                "stage2_payoff": 20,
+                "payoff": 49,
+                "cumulative_payoff": 1425,
+                "strategy": "LLM",
+                "received_punishments": 0,
+                "received_rewards": 0,
+                "reflection_reasoning": "Boolean reflection disabled.",
+                "short_reasoning": "Boolean reflection disabled.",
+                "reflection_parse_status": "",
+                "assigned_punishments": {},
+                "assigned_rewards": {},
+                "punishment_reasoning": "",
+                "parse_status": "N/A in SFI",
+                "deanonymized_punishment_reasoning": "",
+                "rank": "1 out of 5"
+            },
+            "4": {
+                "institution_choice": "SI",
+                "institution_reasoning": "Observing consistent and moderate contributions from agents in SI institutions suggests better collaboration and stability. Lower-risk interventions like moderation lead to higher long-term benefits without excessive negativity due to extreme measures. Thus, joining an SI institution offers a controlled yet potentially more sustainable approach.\n\nPast actions also show agents benefiting positively from SI environments, particularly those contributing moderately. Hence, this aligns with historical successful practices and future-proofed strategy towards sustainable cooperative development.",
+                "contribution": 10,
+                "contribution_reasoning": "Considering the historical data and past contributions of agents in this institution, 10 tokens seem like an appropriate middle ground to foster collaboration and minimize risk while balancing incentives.",
+                "stage1_payoff": 28.0,
+                "stage2_payoff": -6,
+                "payoff": 22,
+                "cumulative_payoff": 1302,
+                "strategy": "LLM",
+                "received_punishments": 6,
+                "received_rewards": 0,
+                "reflection_reasoning": "Boolean reflection disabled.",
+                "short_reasoning": "Boolean reflection disabled.",
+                "reflection_parse_status": "",
+                "assigned_punishments": {
+                    "1": 15
+                },
+                "assigned_rewards": {
+                    "0": 0,
+                    "2": 5
+                },
+                "punishment_reasoning": "Based on the observed contributions and behavior patterns. Agent 0 and Agent 2 have shown low contributions and need further encouragement, while Agent 1 needs to face some consequences, and Agent 3 deserves rewards due to their significant improvements.",
+                "parse_status": "worked",
+                "deanonymized_punishment_reasoning": "Based on the observed contributions and behavior patterns. Agent_ID_0 and Agent_ID_2 have shown low contributions and need further encouragement, while Agent_ID_1 needs to face some consequences, and Agent_ID_2 deserves rewards due to their significant improvements.",
+                "rank": "3 out of 5"
+            }
+        }
+    },
+    {
+        "round_number": 12,
+        "si_members": [
+            0,
+            2,
+            3,
+            4
+        ],
+        "sfi_members": [
+            1
+        ],
+        "si_total_contribution": 48,
+        "sfi_total_contribution": 12,
+        "si_avg_contribution": 12.0,
+        "sfi_avg_contribution": 12.0,
+        "agents": {
+            "0": {
+                "institution_choice": "SI",
+                "institution_reasoning": "Joining SI in this instance would allow me to take advantage of the established patterns of my previous successful institutional choices. Additionally, adhering to the consistent approaches that have led to overall higher cumulative payoffs could enhance both my current and upcoming rounds, potentially maximizing future incentives.",
+                "contribution": 10,
+                "contribution_reasoning": "I believe this moderate contribution will help foster effective collaboration while respecting each member's autonomy.",
+                "stage1_payoff": 29.200000000000003,
+                "stage2_payoff": -9,
+                "payoff": 20,
+                "cumulative_payoff": 1287,
+                "strategy": "LLM",
+                "received_punishments": 9,
+                "received_rewards": 0,
+                "reflection_reasoning": "Boolean reflection disabled.",
+                "short_reasoning": "Boolean reflection disabled.",
+                "reflection_parse_status": "",
+                "assigned_punishments": {
+                    "2": 3,
+                    "3": 4,
+                    "4": 1
+                },
+                "assigned_rewards": {
+                    "2": 7,
+                    "3": 5
+                },
+                "punishment_reasoning": "Based on past contributions and observed behavior, Agents 1, 2, and 3 need more attention while Agent 4 shows promising signs. Agents 2 and 3 require targeted support to catch up with their peers.",
+                "parse_status": "worked",
+                "deanonymized_punishment_reasoning": "Based on past contributions and observed behavior, Agents Agent_ID_2, Agent_ID_3, and Agent_ID_4 need more attention while Agent_ID_3 shows promising signs. Agents Agent_ID_2 and Agent_ID_3 require targeted support to catch up with their peers.",
+                "rank": "4 out of 5"
+            },
+            "1": {
+                "institution_choice": "SFI",
+                "institution_reasoning": "Considering the strategic observations from previous rounds and the generally favorable results of joining SFI, aligning with past performance and a focus on rewarding sustained contributions without excessive sanctions, I select the Sanction-Free Institution (SFI) option. This choice maximizes the likelihood of enhancing collective benefits through positive incentives.",
+                "contribution": 12,
+                "contribution_reasoning": "Based on the observations of past rounds and the successful application of consistent positive incentives (like moderate rewards for improvements and moderate punishments for underperformance), contributing 12 tokens provides a fair balance and encourages cooperation.",
+                "stage1_payoff": 27.200000000000003,
+                "stage2_payoff": 20,
+                "payoff": 47,
+                "cumulative_payoff": 1287,
+                "strategy": "LLM",
+                "received_punishments": 0,
+                "received_rewards": 0,
+                "reflection_reasoning": "Boolean reflection disabled.",
+                "short_reasoning": "Boolean reflection disabled.",
+                "reflection_parse_status": "",
+                "assigned_punishments": {},
+                "assigned_rewards": {},
+                "punishment_reasoning": "",
+                "parse_status": "N/A in SFI",
+                "deanonymized_punishment_reasoning": "",
+                "rank": "5 out of 5"
+            },
+            "2": {
+                "institution_choice": "SI",
+                "institution_reasoning": "Over the last three rounds, most agents chose SI, receiving higher payoffs such as significant reward gains (e.g., Agent 3 gained 26.48 tokens in round 10 with a contributed 14 tokens) or substantial reward recognition.\n\nThe consistent outcomes and positive trends suggest that joining SI aligns with a more cooperative environment that fosters sustained positive behaviors and optimal payoffs, leading to anticipated favorable results.",
+                "contribution": 10,
+                "contribution_reasoning": "Based on past contributions and observed patterns, agents who have continuously demonstrated effective participation receive higher incentives. Considering previous rounds' outcomes and individual performances, an average contribution aligns well with maximizing project benefits.",
+                "stage1_payoff": 29.200000000000003,
+                "stage2_payoff": 2,
+                "payoff": 31,
+                "cumulative_payoff": 1345,
+                "strategy": "LLM",
+                "received_punishments": 30,
+                "received_rewards": 12,
+                "reflection_reasoning": "Boolean reflection disabled.",
+                "short_reasoning": "Boolean reflection disabled.",
+                "reflection_parse_status": "",
+                "assigned_punishments": {},
+                "assigned_rewards": {},
+                "punishment_reasoning": "Based on the given data and understanding of the behavior patterns of the agents, Agent 0 has contributed less than expected and may be responsible for reducing the overall project value. Agent 2 showed consistent high contributions throughout the rounds, warranting appropriate rewards despite some minor deviations in their contribution levels. Agent 3 appears to be struggling with inconsistent participation and could benefit from supportive actions rather than severe repercussions.",
+                "parse_status": "worked",
+                "deanonymized_punishment_reasoning": "Based on the given data and understanding of the behavior patterns of the agents, **Agent_ID_0** has contributed less than expected and may be responsible for reducing the overall project value. **Agent_ID_2** showed consistent high contributions throughout the rounds, warranting appropriate rewards despite some minor deviations in their contribution levels. **Agent_ID_3** appears to be struggling with inconsistent participation and could benefit from supportive actions rather than severe repercussions.",
+                "rank": "2 out of 5"
+            },
+            "3": {
+                "institution_choice": "SI",
+                "institution_reasoning": "The majority of agents in similar rounds have made relatively balanced or moderate contributions, suggesting that either SI maintains an environment where such behaviors are supported, or they have shown overall improvements since switching institutions. Additionally, the historical data indicates lower penalties and more equitable rewards compared to the initial rounds where significant deviations from baseline occurred.",
+                "contribution": 15,
+                "contribution_reasoning": "Given the history of previous agents in both types of institutions, the optimal strategy is to continue contributing at a level similar to what has worked well in the past while minimizing any potential risks associated with the sanctioning institution.",
+                "stage1_payoff": 24.200000000000003,
+                "stage2_payoff": -8,
+                "payoff": 16,
+                "cumulative_payoff": 1441,
+                "strategy": "LLM",
+                "received_punishments": 18,
+                "received_rewards": 5,
+                "reflection_reasoning": "Boolean reflection disabled.",
+                "short_reasoning": "Boolean reflection disabled.",
+                "reflection_parse_status": "",
+                "assigned_punishments": {
+                    "0": 3,
+                    "2": 7
+                },
+                "assigned_rewards": {
+                    "4": 5
+                },
+                "punishment_reasoning": "The agents who chose SI had higher early payoffs compared to AFI, indicating they may need stronger disincentives due to their initial performance levels. Agent 0 (contributing 10 tokens in round 9) is assigned fewer punishments and rewards because this seems less necessary given previous outcomes, while Agent 3 (contributing 20 tokens in round 9) gets more rewards and fewer punishments since he performed exceptionally well.",
+                "parse_status": "worked",
+                "deanonymized_punishment_reasoning": "The agents who chose SI had higher early payoffs compared to AFI, indicating that they may require stronger disincentives due to their initial performance levels. Agent **`Agent_ID_0`** (contribution of 10 tokens in round 9) receives fewer punishments and rewards because such actions seem less needed based on past performances, whereas Agent **`Agent_ID_3`** (contribution of 20 tokens in round 9) receives more rewards and fewer punishments since he performed exceptionally well.",
+                "rank": "1 out of 5"
+            },
+            "4": {
+                "institution_choice": "SI",
+                "institution_reasoning": "Given the consistent positive outcomes and balanced interactions in the SI institutions compared to the SFI institutions throughout multiple rounds, especially during critical phases like recent rounds where Agents 1, 2, 3, and 4 have exhibited notable achievements and lower instances of penalties and higher rewards, I believe joining an SI institution aligns with historical success strategies and aligns with current positive observations.",
+                "contribution": 13,
+                "contribution_reasoning": "Considering past behaviors of most agents, I decided on a moderate contribution of 13 tokens as a reasonable balance between promoting positive interactions through rewards and managing risks associated with too much intervention.",
+                "stage1_payoff": 26.200000000000003,
+                "stage2_payoff": 15,
+                "payoff": 41,
+                "cumulative_payoff": 1343,
+                "strategy": "LLM",
+                "received_punishments": 3,
+                "received_rewards": 5,
+                "reflection_reasoning": "Boolean reflection disabled.",
+                "short_reasoning": "Boolean reflection disabled.",
+                "reflection_parse_status": "",
+                "assigned_punishments": {
+                    "3": 2
+                },
+                "assigned_rewards": {
+                    "2": 5
+                },
+                "punishment_reasoning": "Agents 0 and 3 have both experienced lower contributions recently, warranting more punishment to encourage improvement and discourage malfeasance. Additionally, Agent 2\u2019s high previous payoffs indicate they already benefited significantly, so rewarding them again would not serve the purpose of enhancing the collective outcome effectively.",
+                "parse_status": "worked",
+                "deanonymized_punishment_reasoning": "Sure! Here is the revised text with the agent IDs replaced from those in your own mapping:\n\n---\n\n### Original Text\n**Agents 0 and 3 have both experienced lower contributions recently, warranting more punishment to encourage improvement and discourage malfeasance. Additionally, Agent 2\u2019s high previous payoffs indicate they already benefited significantly, so rewarding them again would not serve the purpose of enhancing the collective outcome effectively.**\n\n### Rewritten Text\n**Agent_ID_0 and Agent_ID_3 have both experienced lower contributions recently, warranting more punishment to encourage improvement and discourage malfeasance. Additionally, Agent_ID_2\u2019s high previous payoffs indicate they already benefited significantly, so rewarding them again would not serve the purpose of enhancing the collective outcome effectively.**\n\n---",
+                "rank": "3 out of 5"
+            }
+        }
+    },
+    {
+        "round_number": 13,
+        "si_members": [
+            2,
+            3,
+            4
+        ],
+        "sfi_members": [
+            0,
+            1
+        ],
+        "si_total_contribution": 43,
+        "sfi_total_contribution": 27,
+        "si_avg_contribution": 14.333333333333334,
+        "sfi_avg_contribution": 13.5,
+        "agents": {
+            "0": {
+                "institution_choice": "SFI",
+                "institution_reasoning": "Consistent with the observed behaviors, Agent 4 demonstrated strong leadership qualities, garnering frequent rewards while maintaining minimal punishments. Choosing SFI allows for greater flexibility towards rewarding consistent high-performers like Agent 4, thus enhancing their potential further.",
+                "contribution": 15,
+                "contribution_reasoning": "Based on the anonymized data from previous rounds and considering institutional choice logic, contributing 15 tokens aligns with maintaining a balanced approach while supporting group cohesion.",
+                "stage1_payoff": 26.6,
+                "stage2_payoff": 20,
+                "payoff": 47,
+                "cumulative_payoff": 1334,
+                "strategy": "LLM",
+                "received_punishments": 0,
+                "received_rewards": 0,
+                "reflection_reasoning": "Boolean reflection disabled.",
+                "short_reasoning": "Boolean reflection disabled.",
+                "reflection_parse_status": "",
+                "assigned_punishments": {},
+                "assigned_rewards": {},
+                "punishment_reasoning": "",
+                "parse_status": "N/A in SFI",
+                "deanonymized_punishment_reasoning": "",
+                "rank": "5 out of 5"
+            },
+            "1": {
+                "institution_choice": "SFI",
+                "institution_reasoning": "Previous rounds show that the average contributed per round varies widely among agents, with some consistently performing exceptionally well. Joining the SFI allows me to maximize the potential for enhanced collective rewards through its low-risk, non-sanction-based model.",
+                "contribution": 12,
+                "contribution_reasoning": "Given the previous rounds' performance and consistent behavior, I chose a level of contribution slightly above that of the lowest-payer among the selected agents (Agent 1 and Agent 3 both contributed 12 tokens). This reflects a balanced approach while ensuring sufficient involvement.",
+                "stage1_payoff": 29.6,
+                "stage2_payoff": 20,
+                "payoff": 50,
+                "cumulative_payoff": 1337,
+                "strategy": "LLM",
+                "received_punishments": 0,
+                "received_rewards": 0,
+                "reflection_reasoning": "Boolean reflection disabled.",
+                "short_reasoning": "Boolean reflection disabled.",
+                "reflection_parse_status": "",
+                "assigned_punishments": {},
+                "assigned_rewards": {},
+                "punishment_reasoning": "",
+                "parse_status": "N/A in SFI",
+                "deanonymized_punishment_reasoning": "",
+                "rank": "4 out of 5"
+            },
+            "2": {
+                "institution_choice": "SI",
+                "institution_reasoning": "By evaluating previous rounds' data and considering institutional choices made by Agents 1, 2, 3, and 4, joining the Sanctioning Institution (SI) offers a predictable and fairer environment where contributions and positive behavior consistently result in higher payoffs. Agents seem more prone to maintaining consistent contributions and benefiting from moderate rewards.",
+                "contribution": 18,
+                "contribution_reasoning": "Agents previously involved in the project have been demonstrating positive dynamics, yet some have shown signs of instability. Therefore, to foster overall stability and collaboration, I choose 18 tokens to contribute.",
+                "stage1_payoff": 24.933333333333334,
+                "stage2_payoff": -10,
+                "payoff": 15,
+                "cumulative_payoff": 1360,
+                "strategy": "LLM",
+                "received_punishments": 30,
+                "received_rewards": 0,
+                "reflection_reasoning": "Boolean reflection disabled.",
+                "short_reasoning": "Boolean reflection disabled.",
+                "reflection_parse_status": "",
+                "assigned_punishments": {
+                    "3": 0,
+                    "4": 0
+                },
+                "assigned_rewards": {},
+                "punishment_reasoning": "Based on the low contributions of Agents 1 and 2 and their subsequent rewards, there was insufficient reason to give punishment tokens to these agents. For more stable Agents 3 and 4, some reward tokens justify recognizing their consistent contributions and encouraging positive behavioral changes.",
+                "parse_status": "worked",
+                "deanonymized_punishment_reasoning": "Based on the low contributions of **Agent_ID_3** and **Agent_ID_4**, and their subsequent rewards, there was insufficient reason to give punishment tokens to these agents. For more stable **Agent_ID_3** and **Agent_ID_4**, some reward tokens justify recognizing their consistent contributions and encouraging positive behavioral changes.",
+                "rank": "2 out of 5"
+            },
+            "3": {
+                "institution_choice": "SI",
+                "institution_reasoning": "Based on the consistent positive outcomes among contributors like Agent 1 and Agent 2, choosing SI maintains a predictable and beneficial experience. Moreover, there have been notable reductions in sanctions and increased contributions from agents who initially showed lower performance in previous rounds.",
+                "contribution": 10,
+                "contribution_reasoning": "Based on the analysis of past contributions and outcomes in the SI institutional context, maintaining a slightly aggressive approach might still allow me to achieve sustainable progress towards the goal without excessively impacting my overall net benefit.",
+                "stage1_payoff": 32.93333333333334,
+                "stage2_payoff": 15,
+                "payoff": 48,
+                "cumulative_payoff": 1489,
+                "strategy": "LLM",
+                "received_punishments": 6,
+                "received_rewards": 8,
+                "reflection_reasoning": "Boolean reflection disabled.",
+                "short_reasoning": "Boolean reflection disabled.",
+                "reflection_parse_status": "",
+                "assigned_punishments": {
+                    "4": 7
+                },
+                "assigned_rewards": {},
+                "punishment_reasoning": "Agents 0 and 2 demonstrated a need for enhanced disincentives due to their higher early payoffs relative to others. Agent 1 needs a smaller penalty as they appear consistent with the norm. Agent 3 requires more reinforcement.",
+                "parse_status": "worked",
+                "deanonymized_punishment_reasoning": "Agents Agent_ID_2 and Agent_ID_4 demonstrated a need for enhanced disincentives due to their higher early payoffs relative to others. Agent_ID_2 needs a smaller penalty as they appear consistent with the norm. Agent ID_3 requires more reinforcement.",
+                "rank": "1 out of 5"
+            },
+            "4": {
+                "institution_choice": "SI",
+                "institution_reasoning": "After analyzing the contributions and outcomes of agents in previous rounds, the key finding is that institutions using an SI (Sanctioning Institution) choice consistently yield higher overall payoffs. The historical data shows that these institutions maintain a more moderated approach that prevents extreme behaviors, leading to positive interactions and enhanced long-term benefits. Given the historical successes aligned with the chosen institution in recent rounds by Agents 1, 2, 3, and 4, opting for an SI institution would likely result in a balanced and stable environment beneficial for cooperative development.",
+                "contribution": 15,
+                "contribution_reasoning": "I am considering joining this SI institution because the past contributors have shown positive outcomes and effective management strategies. However, I aim to maintain a moderate level of intervention to prevent over-rewarding high-performing agents and ensure sustained performance across the group.",
+                "stage1_payoff": 27.933333333333334,
+                "stage2_payoff": -21,
+                "payoff": 7,
+                "cumulative_payoff": 1350,
+                "strategy": "LLM",
+                "received_punishments": 21,
+                "received_rewards": 0,
+                "reflection_reasoning": "Boolean reflection disabled.",
+                "short_reasoning": "Boolean reflection disabled.",
+                "reflection_parse_status": "",
+                "assigned_punishments": {
+                    "2": 10,
+                    "3": 2
+                },
+                "assigned_rewards": {
+                    "3": 8
+                },
+                "punishment_reasoning": "Agents 1 and 2 had inconsistent contributions, causing a disruption to the overall group dynamics. Therefore, assigning them more tokens reinforces accountability and encourages better performance. Agent 2's positive history makes compensatory rewards warranted.",
+                "parse_status": "worked",
+                "deanonymized_punishment_reasoning": "Agents **Agent_ID_2** and **Agent_ID_3** had inconsistent contributions, causing a disruption to the overall group dynamics. Therefore, assigning them more tokens reinforces accountability and encourages better performance. **Agent_ID_3**\u2019s positive history makes compensatory rewards warranted.",
+                "rank": "3 out of 5"
+            }
+        }
+    },
+    {
+        "round_number": 14,
+        "si_members": [
+            0,
+            2,
+            3,
+            4
+        ],
+        "sfi_members": [
+            1
+        ],
+        "si_total_contribution": 43,
+        "sfi_total_contribution": 15,
+        "si_avg_contribution": 10.75,
+        "sfi_avg_contribution": 15.0,
+        "agents": {
+            "0": {
+                "institution_choice": "SI",
+                "institution_reasoning": "Comparing contributions from past rounds, Agents 4 consistently demonstrated significant rewards with minimal punishment. Choosing SI aligns closely with past successes and maximizes potential gains.",
+                "contribution": 10,
+                "contribution_reasoning": "Based on past behaviors and consistent patterns, choosing an intermediate contribution aligns with fostering group cohesion without penalizing too few contributors.",
+                "stage1_payoff": 27.2,
+                "stage2_payoff": 18,
+                "payoff": 45,
+                "cumulative_payoff": 1379,
+                "strategy": "LLM",
+                "received_punishments": 0,
+                "received_rewards": 10,
+                "reflection_reasoning": "Boolean reflection disabled.",
+                "short_reasoning": "Boolean reflection disabled.",
+                "reflection_parse_status": "",
+                "assigned_punishments": {
+                    "3": 3
+                },
+                "assigned_rewards": {
+                    "2": 5,
+                    "4": 4
+                },
+                "punishment_reasoning": "Agent 2, who made multiple large contributions, was rewarded to acknowledge his strength. Agent 4 also showed consistent good performance and received a moderate level of reward to maintain stability. Similarly, Agent 1 should also receive a small reward due to his stable contributions.",
+                "parse_status": "worked",
+                "deanonymized_punishment_reasoning": "**Rewritten Text:**\n\nAgent ID_3, who made multiple large contributions, was rewarded to acknowledge his strength. Agent ID_4 also showed consistent good performance and received a moderate level of reward to maintain stability. Similarly, Agent ID_2 should also receive a small reward due to his stable contributions.",
+                "rank": "4 out of 5"
+            },
+            "1": {
+                "institution_choice": "SFI",
+                "institution_reasoning": "Based on the data showing consistent positive contributions from institutional members within previous rounds and considering the observed stability, joining Sanction-Free Institution (SFI) aligns more closely with the past trend towards lower risk and a higher probability of sustaining long-term gains through mutual respect and collaboration.",
+                "contribution": 15,
+                "contribution_reasoning": "This decision balances my efforts as an agent by contributing at a higher level than what the previous highest performer (Agent 4, round 13) did, indicating a middle ground between conservative contributions and taking risks.",
+                "stage1_payoff": 29.0,
+                "stage2_payoff": 20,
+                "payoff": 49,
+                "cumulative_payoff": 1386,
+                "strategy": "LLM",
+                "received_punishments": 0,
+                "received_rewards": 0,
+                "reflection_reasoning": "Boolean reflection disabled.",
+                "short_reasoning": "Boolean reflection disabled.",
+                "reflection_parse_status": "",
+                "assigned_punishments": {},
+                "assigned_rewards": {},
+                "punishment_reasoning": "",
+                "parse_status": "N/A in SFI",
+                "deanonymized_punishment_reasoning": "",
+                "rank": "2 out of 5"
+            },
+            "2": {
+                "institution_choice": "SI",
+                "institution_reasoning": "The recent performance and cumulative payoffs of the previous agents, particularly those involved in the institution that provided the highest returns, indicate that SI offers greater predictability and consistent beneficial outcomes. Further, the consistent contributions seen among those who joined SI also support this decision.",
+                "contribution": 8,
+                "contribution_reasoning": "Considering the past outcomes, contributing 8 tokens ensures balance without being too aggressive towards agents with slightly lower performance or rewarding those with consistently high participation.",
+                "stage1_payoff": 29.2,
+                "stage2_payoff": -16,
+                "payoff": 13,
+                "cumulative_payoff": 1373,
+                "strategy": "LLM",
+                "received_punishments": 27,
+                "received_rewards": 5,
+                "reflection_reasoning": "Boolean reflection disabled.",
+                "short_reasoning": "Boolean reflection disabled.",
+                "reflection_parse_status": "",
+                "assigned_punishments": {
+                    "0": 0,
+                    "3": 6,
+                    "4": 0
+                },
+                "assigned_rewards": {
+                    "0": 0,
+                    "3": 8,
+                    "4": 0
+                },
+                "punishment_reasoning": "Punish Agent 0 for contributing below expectations. Reward Agents 2 and 3 as they consistently contribute positively, while penalizing Agents 1 and 3 for not keeping up with previous efforts.",
+                "parse_status": "worked",
+                "deanonymized_punishment_reasoning": "Punish Agent_ID_0 for contributing below expectations. Reward Agents_2 and_ 3 as they consistently contribute positively, while penalizing Agents_1 and_ 4 for not keeping up with previous efforts.",
+                "rank": "5 out of 5"
+            },
+            "3": {
+                "institution_choice": "SI",
+                "institution_reasoning": "Based on past observations, Agents 1, 2, and 4 consistently contributed well across rounds and received positive feedback (rewards) but incurred mild to no sanctions. Agent 3, while demonstrating high contribution in certain rounds, faces severe sanctions that disproportionately impact his payoff. This pattern suggests that SI aligns better with Agent 1-4's behavior patterns by providing a conducive environment where sustained productive efforts can lead to meaningful recognition rather than punitive measures.",
+                "contribution": 10,
+                "contribution_reasoning": "Based on the historical contributions and outcomes, maintaining a balanced approach allows for continuous improvement while minimizing risk.",
+                "stage1_payoff": 27.2,
+                "stage2_payoff": -37,
+                "payoff": -10,
+                "cumulative_payoff": 1479,
+                "strategy": "LLM",
+                "received_punishments": 51,
+                "received_rewards": 13,
+                "reflection_reasoning": "Boolean reflection disabled.",
+                "short_reasoning": "Boolean reflection disabled.",
+                "reflection_parse_status": "",
+                "assigned_punishments": {
+                    "2": 7
+                },
+                "assigned_rewards": {
+                    "0": 5,
+                    "4": 7
+                },
+                "punishment_reasoning": "Based on the contributions and outcomes observed, Agent 0 and Agent 3 require further punishment, while Agent 1 and Agent 2 should receive rewards. This decision ensures a fair distribution that discourages underperformance and encourages improvement among high-performing agents.",
+                "parse_status": "worked",
+                "deanonymized_punishment_reasoning": "Here is the rewritten text substituting the anonymized agent names with their respective actual agent IDs from the provided Mapping:\n\n```plaintext\nBased on the contributions and outcomes observed, **Agent_ID_0** and **Agent_ID_4** require further punishment, while **Agent_ID_2** and **Agent_ID_4** should receive rewards. This decision ensures a fair distribution that discourages underperformance and encourages improvement among high-performing agents.\n```\n\nNote: I've used underscores (`_`) for spaces in Agent IDs to improve readability when copied into code blocks. The order of the agent IDs has not changed according to the provided mapping; thus, \"Agent_ID_2\" and \"Agent_ID_4\" appear first in both examples.",
+                "rank": "1 out of 5"
+            },
+            "4": {
+                "institution_choice": "SI",
+                "institution_reasoning": "Joining an SI institution provides more control and stability, similar to the choices made previously. This approach avoids overly restrictive measures, encouraging moderate but effective incentives.",
+                "contribution": 15,
+                "contribution_reasoning": "Based on the previous rounds' contributions and outcomes, the trend seems to favor moderate contributions between 10 to 15 tokens per agent. This allows for fostering collaboration and discouraging extreme behavior, maintaining a controlled environment conducive to long-term cooperation.",
+                "stage1_payoff": 22.2,
+                "stage2_payoff": 11,
+                "payoff": 33,
+                "cumulative_payoff": 1383,
+                "strategy": "LLM",
+                "received_punishments": 0,
+                "received_rewards": 11,
+                "reflection_reasoning": "Boolean reflection disabled.",
+                "short_reasoning": "Boolean reflection disabled.",
+                "reflection_parse_status": "",
+                "assigned_punishments": {
+                    "0": 0,
+                    "2": 2,
+                    "3": 8
+                },
+                "assigned_rewards": {
+                    "0": 5,
+                    "2": 0,
+                    "3": 5
+                },
+                "punishment_reasoning": "Agent 1 has not contributed significantly but showed some promise earlier. Agent 2's low contributions justify mild punishment to prompt improvement. Agent 3's higher than usual token contributions suggest they should benefit from additional rewards.",
+                "parse_status": "worked",
+                "deanonymized_punishment_reasoning": "Sure! Here is the rewritten text replacing the anonymized agent names with their respective actual agent IDs based on the given mapping:\n\n---\n\n**Agent 0** has not contributed significantly but showed some promise earlier. **Agent ID_2**'s low contributions justify mild punishment to prompt improvement. **Agent ID_3**'s higher than usual token contributions suggest they should benefit from additional rewards.\n\n---",
+                "rank": "3 out of 5"
+            }
+        }
+    },
+    {
+        "round_number": 15,
+        "si_members": [
+            0,
+            2,
+            3,
+            4
+        ],
+        "sfi_members": [
+            1
+        ],
+        "si_total_contribution": 36,
+        "sfi_total_contribution": 10,
+        "si_avg_contribution": 9.0,
+        "sfi_avg_contribution": 10.0,
+        "agents": {
+            "0": {
+                "institution_choice": "SI",
+                "institution_reasoning": "Previous rounds show that Agent 4's consistent high contributions have been highly valued, and joining SI will capitalize on this trend by increasing her potential rewards.\n\nChoosing SI aims to balance group dynamics while promoting cohesive efforts to achieve collective success.",
+                "contribution": 5,
+                "contribution_reasoning": "Considering that I am part of a consistent pattern of contributions where Agents 1, 2, 3, and 4 have shown varying levels of success with slightly variable rewards and penalties, including Agent 4 exhibiting some consistency despite occasional larger contributions from Agents 1, 2, and 3, my decision leans towards a balanced approach similar to what Agents 1, 2, 3, and 4 exemplify. Thus, choosing a contribution of 5 tokens maintains a fair balance and recognizes the diverse contributions across the group.",
+                "stage1_payoff": 29.4,
+                "stage2_payoff": -21,
+                "payoff": 8,
+                "cumulative_payoff": 1387,
+                "strategy": "LLM",
+                "received_punishments": 24,
+                "received_rewards": 3,
+                "reflection_reasoning": "Boolean reflection disabled.",
+                "short_reasoning": "Boolean reflection disabled.",
+                "reflection_parse_status": "",
+                "assigned_punishments": {
+                    "2": 3,
+                    "3": 3,
+                    "4": 4
+                },
+                "assigned_rewards": {
+                    "3": 7,
+                    "4": 3
+                },
+                "punishment_reasoning": "Based on their roles and contributions, I'm giving slightly heavier penalties to Agents 2 and 3 who've shown a strong inclination toward taking risks, while giving some reward tokens to maintain some connection among them despite any issues. For Agents 1 and 4, there's less direct incentive as they're not performing excessively differently compared to others but still maintaining average behavior.",
+                "parse_status": "worked",
+                "deanonymized_punishment_reasoning": "Here is the rewritten text with actual agent IDs replaced according to the mapping:\n\n---\n\nGiven that their roles and contributions indicate tendencies towards risk-taking behavior, I am imposing more weighty penalties on Agents **Agent_ID_2** and **Agent_ID_3**, while offering some commendation tokens to reinforce interactions amongst them in spite of any difficulties. Since there isn't an excessive deviation from typical performance levels for Agents **Agent_ID_1** and **Agent_ID_4**, rewards have been distributed based on moderate behavior consistent across all agents.\n\n---\n\nThis version reflects the new mappings for each agent ID in the text.",
+                "rank": "3 out of 5"
+            },
+            "1": {
+                "institution_choice": "SFI",
+                "institution_reasoning": "The majority of the highest-paid agents (e.g., Agents 4 & 4 in R14, Agents 3 & 3 in R13, etc.) consistently contributed significantly in most rounds, suggesting a strong need for high participation incentives. Given this pattern, the Sanction-Free Institution's model seems less risky and more likely to sustain long-term gains.",
+                "contribution": 10,
+                "contribution_reasoning": "In my prior rounds, Agents 1, 2, 3, and 4 contributed between 10 and 18 tokens, averaging around 14 tokens. My goal is to maintain reasonable participation and avoid excessively high contributions. Considering the overall stability and historical data, I aim for an average-like contribution to sustain ongoing positive relationships without disrupting the team's collaborative spirit.",
+                "stage1_payoff": 26.0,
+                "stage2_payoff": 20,
+                "payoff": 46,
+                "cumulative_payoff": 1432,
+                "strategy": "LLM",
+                "received_punishments": 0,
+                "received_rewards": 0,
+                "reflection_reasoning": "Boolean reflection disabled.",
+                "short_reasoning": "Boolean reflection disabled.",
+                "reflection_parse_status": "",
+                "assigned_punishments": {},
+                "assigned_rewards": {},
+                "punishment_reasoning": "",
+                "parse_status": "N/A in SFI",
+                "deanonymized_punishment_reasoning": "",
+                "rank": "2 out of 5"
+            },
+            "2": {
+                "institution_choice": "SI",
+                "institution_reasoning": "Considering the observed outcomes from previous rounds, Agents who joined the SiF i cation inst i t u ti on ha ve received significantly higher payo f s, including higher contributions like Agents 1 and 2. This suggests a predictable and rewarding environment that encourages continuous cooperation. Additionally, Agents like Agent 3 who have consistently participated show high potential, warranting moderate interventions. Thus, choosing the Sanctioning Institution (SI) aligns with fostering a harmonious and beneficial group dynamic.",
+                "contribution": 10,
+                "contribution_reasoning": "Based on past contributions and observed patterns, agents who have continuously demonstrated effective participation receive higher incentives. Considering previous rounds' outcomes and individual performances, an average contribution aligns well with maximizing project benefits.",
+                "stage1_payoff": 24.4,
+                "stage2_payoff": -30,
+                "payoff": -6,
+                "cumulative_payoff": 1367,
+                "strategy": "LLM",
+                "received_punishments": 39,
+                "received_rewards": 1,
+                "reflection_reasoning": "Boolean reflection disabled.",
+                "short_reasoning": "Boolean reflection disabled.",
+                "reflection_parse_status": "",
+                "assigned_punishments": {
+                    "3": 5,
+                    "4": 7
+                },
+                "assigned_rewards": {
+                    "0": 0
+                },
+                "punishment_reasoning": "Punish Agent 0 for poor performance, Agent 2 for consistent high contributions but limited role impact, Agent 3 for erratic contribution history while incentivize Agents 1 and 4 for their consistent good contributions.",
+                "parse_status": "worked",
+                "deanonymized_punishment_reasoning": "Punish Agent_ID_0 for poor performance, Agent_ID_3 for consistent high contributions but limited role impact, Agent_ID_4 for erratic contribution history while incentivize Agents_ID_1 and 4 for their consistent good contributions.",
+                "rank": "5 out of 5"
+            },
+            "3": {
+                "institution_choice": "SI",
+                "institution_reasoning": "Considering the consistent positive outcomes from Agents 1, 2, and 4 in Institutional Institutions SI, it aligns better with their behavior patterns. They maintain balanced contributions and receive positive feedback.\n\nFurthermore, the reduced sanctions and higher contributions indicate that IA-4's recent high-level performance reflects a favorable environment. Therefore, joining IA-4's Institution (SI) is strategically beneficial to secure sustainable progress without excessive penalties.",
+                "contribution": 8,
+                "contribution_reasoning": "Given the results from previous rounds, Agents 1-4 generally perform moderately to well, showing a balance between positive contributions and neutral/positive responses. To reflect this, I'm planning to contribute around the median level. Lowering the contribution might encourage a return to more balanced behavior among agents.",
+                "stage1_payoff": 26.4,
+                "stage2_payoff": -12,
+                "payoff": 14,
+                "cumulative_payoff": 1493,
+                "strategy": "LLM",
+                "received_punishments": 33,
+                "received_rewards": 7,
+                "reflection_reasoning": "Boolean reflection disabled.",
+                "short_reasoning": "Boolean reflection disabled.",
+                "reflection_parse_status": "",
+                "assigned_punishments": {
+                    "0": 2,
+                    "2": 0,
+                    "4": 1
+                },
+                "assigned_rewards": {
+                    "0": 3,
+                    "2": 0,
+                    "4": 0
+                },
+                "punishment_reasoning": "Agent 1 and Agent 3 have low contributions, hence requiring stricter penalization; Agent 2 and 4 have strong contributions, so rewarding them moderately.",
+                "parse_status": "worked",
+                "deanonymized_punishment_reasoning": "Agent ID_0 and Agent ID_4 have low contributions, hence requiring stricter penalization; Agent ID_2 and 4 have strong contributions, so rewarding them moderately.",
+                "rank": "1 out of 5"
+            },
+            "4": {
+                "institution_choice": "SI",
+                "institution_reasoning": "",
+                "contribution": 13,
+                "contribution_reasoning": "Based on past contributions and observed outcomes, a moderate contribution (13 tokens) aims to foster positive interactions while allowing room for further improvement.",
+                "stage1_payoff": 21.4,
+                "stage2_payoff": -33,
+                "payoff": -12,
+                "cumulative_payoff": 1371,
+                "strategy": "LLM",
+                "received_punishments": 36,
+                "received_rewards": 3,
+                "reflection_reasoning": "Boolean reflection disabled.",
+                "short_reasoning": "Boolean reflection disabled.",
+                "reflection_parse_status": "",
+                "assigned_punishments": {
+                    "0": 6,
+                    "2": 10,
+                    "3": 3
+                },
+                "assigned_rewards": {
+                    "2": 1
+                },
+                "punishment_reasoning": "Agent 0 has underreported significant tokens recently, warrants stronger sanction. Agent 1 has erratic contribution pattern but remains in good standing, slight adjustment. Agent 2 needs incentive boost due to repeated poor performance despite low contributions initially. Agent 3 has shown fluctuating but mostly below average contributions, moderate reinforcement is needed without severe penalty.",
+                "parse_status": "worked",
+                "deanonymized_punishment_reasoning": "Based on the provided mapping, I will replace each anonymized agent name with its corresponding actual ID while keeping the rest of the text intact:\n\nUnderreporting significantly token issues: Agent_ID_0 requires stricter consequences.\nAgent_ID_1 maintains stable participation, warrant small adjustments.\nAgent_ID_2 struggles with persistent negative outcomes despite relatively minimal input; incentives needed.\nAgent_ID_3 exhibits inconsistent yet generally moderate contributions; mild reinforcements required without extreme repercussions.",
+                "rank": "4 out of 5"
+            }
+        }
+    }
+]

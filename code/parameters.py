@@ -8,7 +8,7 @@ These parameters are based on the experimental design described in:
 """
 
 # Simulation Settings
-NUM_AGENTS = 7        # Total number of participants in the experiment
+NUM_AGENTS = 5        # Total number of participants in the experiment
 NUM_ROUNDS = 15        # Total number of periods (rounds) in the experiment
 SEED = 42               # Random seed for reproducibility (optional)
 
@@ -21,6 +21,12 @@ ENDOWMENT_STAGE_2 = 20  # Tokens endowed to each agent at the beginning of Stage
 PUBLIC_GOOD_MULTIPLIER = 1.6  # The multiplication factor for the sum of contributions
 MIN_CONTRIBUTION = 0          # Minimum amount an agent can contribute to the public good
 MAX_CONTRIBUTION = ENDOWMENT_STAGE_1  # Maximum amount an agent can contribute (entire endowment)
+# Randomness in Stage 2 Decisions
+RANDOMNESS_RANGE_PAYOFF = 0.1    # Randomness in Stage 2 Decisions (0.1 = +/- 10% variation in payoffs), disabled in agent.py atm
+
+# Reflection on/off
+REFLECTION_BOOL = True         # If True, agents reflect on past rounds before making decisions
+REFLECTION_TYPE = 'dir'  # Default reflection type if none specified
 
 # Punishment and Reward Settings (Applicable in Sanctioning Institution)
 MAX_PUNISHMENT_TOKENS = 20        # Maximum number of tokens an agent can assign in Stage 2
@@ -47,11 +53,12 @@ MPCR_BASE = PUBLIC_GOOD_MULTIPLIER  # Base MPCR value when VARIABLE_MPCR is Fals
 
 # Information Settings
 ANONYMITY = True                  # Agents remain anonymous; no tracking of identities across rounds
-DISPLAY_PAST_ACTIONS = 5          # Number of past rounds shown to agents (if implementing history display)
+DISPLAY_PAST_ACTIONS = 3          # Number of past rounds shown to agents (if implementing history display)
 
 # Miscellaneous Settings
 SAVE_RESULTS = True               # Whether to save the results to a file after the simulation
 RESULTS_FILENAME = 'simulation_results.json'  # Default filename for saving results
+FOLDER_RESULTS = "new_results"        # Folder to save results inside results
 
 # Debugging and Logging Settings
 VERBOSE = True                   # If True, print detailed logs during the simulation

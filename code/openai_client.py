@@ -102,7 +102,7 @@ class OpenAIClient:
             # backoff will retry
             raise e
         except OpenAIError as e:
-            if _is_quota_error(e):
+            if self._is_quota_error(e):
                 raise RuntimeError("OpenAI quota exceeded (insufficient_quota).") from e
             raise Exception(f"OpenAI error: {str(e)}") from e
 

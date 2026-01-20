@@ -84,7 +84,7 @@ class Environment:
         for agent in self.si.members:
             stage1_payoff = self.si.stage1_payoffs.get(agent.agent_id, 0)
             stage2_payoff = agent.get_stage2_payoff()
-            total_round_payoff = stage1_payoff + stage2_payoff
+            total_round_payoff = int(round(stage1_payoff + stage2_payoff))
             agent.update_payoff(total_round_payoff)
             # Optional: Print or log agent's payoff details for debugging
             if parameters.VERBOSE:
@@ -96,7 +96,7 @@ class Environment:
             stage1_payoff = self.sfi.stage1_payoffs.get(agent.agent_id, 0)
             # In SFI, Stage 2 payoff is just the tokens remaining from Stage 2 endowment
             stage2_payoff = parameters.ENDOWMENT_STAGE_2
-            total_round_payoff = stage1_payoff + stage2_payoff
+            total_round_payoff = int(round(stage1_payoff + stage2_payoff))
             agent.update_payoff(total_round_payoff)
             if parameters.VERBOSE:
                 print(f"Agent {agent.agent_id} in SFI - Stage 1 Payoff: {stage1_payoff}, "
@@ -143,10 +143,23 @@ class Environment:
                 stage2_payoff = parameters.ENDOWMENT_STAGE_2
 
             # Total round payoff
-            total_round_payoff = stage1_payoff + stage2_payoff
+            total_round_payoff = int(round(stage1_payoff + stage2_payoff))
 
             # Retrieve rank
             rank = agent_ranks[agent.agent_id]
+
+            if agent.institution_choice == 'SFI':
+                parse_status = "N/A in SFI"
+            else:
+                parse_status = agent.parse_status
+
+            print(
+                "SNAPSHOT",
+                "agent", agent.agent_id,
+                "assigned_punishments", agent.assigned_punishments,
+                "assigned_rewards", agent.assigned_rewards,
+                "parse_status", parse_status
+            )
 
             # Prepare agent data with detailed assigned punishments and rewards
             agent_data = {
@@ -162,11 +175,13 @@ class Environment:
                 'received_punishments': agent.received_punishments,
                 'received_rewards': agent.received_rewards,
                 'reflection_reasoning': agent.reflection_reasoning,
-                'main_attribution': agent.main_attribution,
+                'short_reasoning': agent.short_reasoning,
+                'reflection_parse_status': agent.reflection_parse_status,
                 # Keep the breakdown of assigned punishments and rewards
                 'assigned_punishments': agent.assigned_punishments,
                 'assigned_rewards': agent.assigned_rewards,
                 'punishment_reasoning': agent.punishment_reasoning,
+                'parse_status': parse_status,
                 'deanonymized_punishment_reasoning': agent.deanonymized_punishment_reasoning,
                 'rank': f"{rank} out of {total_agents}"
             }
@@ -227,23 +242,44 @@ class Environment:
         # Optionally, save data for analysis
         self.results.append(round_data)
 
-    def save_results_to_filename(self, filename, model_name, num_agents, num_rounds):
+    def save_results_to_filename(self, filename, seed, reflection_type):
         """
         Saves the simulation results to a specified file with parameters in the filename.
         """
         if parameters.SAVE_RESULTS:
             import json
+            import os
+
+            # Ensure 'results' directory exists
+            results_dir = os.path.join("results", parameters.FOLDER_RESULTS)
+            os.makedirs(results_dir, exist_ok=True)
 
             # Construct dynamic filename
-            base_filename = "simulation_results"
-            model_component = f"_{model_name.replace('/', '_')}" if model_name else "" # Replace '/' for filename safety
-            agents_component = f"_{num_agents}agents"
-            rounds_component = f"_{num_rounds}rounds"
-            full_filename = f"REFLECTION{base_filename}{model_component}{agents_component}{rounds_component}.json"
+            base_filename = "results"
+            # model_component = f"_{model_name.replace('/', '_')}" if model_name else "" # Replace '/' for filename safety
+            # agents_component = f"_{num_agents}agents"
+            # rounds_component = f"_{num_rounds}rounds"
+            # full_filename = f"{base_filename}{model_component}{agents_component}{rounds_component}.json"
+            seed_component = f"_seed{seed}"
+            reflection_type_component = f"_{reflection_type}"
+            full_filename = f"{base_filename}{seed_component}{reflection_type_component}.json"
 
             # If a filename is provided via command line, prioritize it, otherwise use the constructed name
             final_filename = filename if filename else full_filename
 
-            with open(final_filename, 'w') as f:
+            # Prepend the results directory
+            final_path = os.path.join(results_dir, final_filename)
+
+            # print("\nABOUT TO WRITE RESULTS FILE")
+            # round0 = self.results[0]
+            # agent0 = round0["agents"][0]
+
+            # print("BEFORE DUMP agent0 assigned_punishments:", agent0.get("assigned_punishments"))
+            # print("BEFORE DUMP agent0 assigned_rewards:", agent0.get("assigned_rewards"))
+            # ap = agent0.get("assigned_punishments")
+            # ar = agent0.get("assigned_rewards")
+            # print("id(assigned_punishments):", id(ap), " id(assigned_rewards):", id(ar))
+            # Save the JSON file
+            with open(final_path, 'w') as f:
                 json.dump(self.results, f, indent=4)
             print(f"\nSimulation results saved to '{final_filename}'.")
